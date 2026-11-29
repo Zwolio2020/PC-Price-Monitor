@@ -1,84 +1,21 @@
 {
-  "generated": 1795969713,
+  "generated": 1795970170,
   "lastSuccess": "29.11.2026, 17:28",
   "run": {
-    "at": 1795969713,
-    "attempted": 11,
-    "success": 8,
-    "status": "partial"
+    "at": 1795970170,
+    "attempted": 0,
+    "success": 0,
+    "status": "cached"
   },
-  "checks": [
-    {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Komputronik",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Komputronik",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "Hard-PC",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    }
-  ],
+  "checks": [],
   "models": {
     "my_cpu": {
       "valid": true,
-      "price": 1319.37,
+      "price": 1324.03,
       "groups": [
         "AB",
         "EURO",
+        "foxkomputer",
         "morelenet",
         "proline",
         "sferis",
@@ -126,6 +63,16 @@
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
           "checkedAt": 1795967174,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 1366,
+          "url": "https://foxkomputer.pl/AMD-Procesor-Ryzen-7-7800X3D-4-2-GHz-100-100000910-TRAY-p156440",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
+          "checkedAt": 1795967174,
+          "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
@@ -210,10 +157,11 @@
     },
     "my_gpu": {
       "valid": true,
-      "price": 4459.85,
+      "price": 4486.53,
       "groups": [
         "AB",
         "EURO",
+        "foxkomputer",
         "komputronik",
         "morelenet",
         "sferis",
@@ -259,6 +207,16 @@
           "sourceUrl": "https://cenypc.pl/karty-graficzne/asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g",
           "checkedAt": 1795967143,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 4700,
+          "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/karty-graficzne/asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g",
+          "checkedAt": 1795967143,
+          "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
@@ -338,9 +296,10 @@
     },
     "my_ram": {
       "valid": true,
-      "price": 2479.28,
+      "price": 2494.25,
       "groups": [
         "AB",
+        "foxkomputer",
         "morelenet",
         "proline",
         "sferis",
@@ -372,6 +331,16 @@
           "sourceUrl": "https://cenypc.pl/pamieci-ram/goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc",
           "checkedAt": 1795967184,
           "group": "AB"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 2399.99,
+          "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/pamieci-ram/goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc",
+          "checkedAt": 1795967184,
+          "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
@@ -416,9 +385,9 @@
           "group": "techlord"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 2399.99,
-          "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
+          "shop": "al.to",
+          "price": 2599,
+          "url": "https://www.al.to/p/1182225-pamiec-ram-ddr5-goodram-32gb--2x16gb--6400mhz-cl32-irdm-black-v-silver.html",
           "sourceAt": 1795932240,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc",
@@ -523,9 +492,10 @@
     },
     "my_ssd": {
       "valid": true,
-      "price": 857.06,
+      "price": 871.48,
       "groups": [
         "AB",
+        "foxkomputer",
         "morelenet",
         "techlord",
         "TERG",
@@ -557,6 +527,16 @@
           "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
           "checkedAt": 1795967194,
           "group": "AB"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 958,
+          "url": "https://foxkomputer.pl/Lexar-Dysk-SSD-NQ790-1TB-NVMe-4x4-2280-7000-6000MB-s-p147332",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
+          "checkedAt": 1795967194,
+          "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
@@ -623,7 +603,7 @@
       "valid": false,
       "price": null,
       "groups": [
-        "XKOM"
+        "foxkomputer"
       ],
       "shops": [
         "FoxKomputer"
@@ -640,7 +620,7 @@
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
           "checkedAt": 1795969707,
-          "group": "XKOM"
+          "group": "foxkomputer"
         }
       ],
       "errors": [
@@ -697,9 +677,9 @@
       "price": 180.5,
       "groups": [
         "EURO",
+        "foxkomputer",
         "techlord",
-        "TERG",
-        "XKOM"
+        "TERG"
       ],
       "shops": [
         "TechLord",
@@ -721,6 +701,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 265,
+          "url": "https://foxkomputer.pl/MSI-Obudowa-MSI-MAG-FORGE-100M-ATX-Midi-z-oknem-bez-zasilacza-p39514",
+          "sourceAt": 1795931940,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
+          "checkedAt": 1795967199,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "TechLord",
           "price": 139,
           "url": "https://techlord.pl/msi-mag-forge-100m-czarna-p-29669.html",
@@ -739,16 +729,6 @@
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
           "checkedAt": 1795967199,
           "group": "TERG"
-        },
-        {
-          "shop": "FoxKomputer",
-          "price": 265,
-          "url": "https://foxkomputer.pl/MSI-Obudowa-MSI-MAG-FORGE-100M-ATX-Midi-z-oknem-bez-zasilacza-p39514",
-          "sourceAt": 1795931940,
-          "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1795967199,
-          "group": "XKOM"
         }
       ],
       "errors": []
@@ -759,6 +739,7 @@
       "groups": [
         "AB",
         "EURO",
+        "foxkomputer",
         "morelenet",
         "proline",
         "sferis",
@@ -810,6 +791,16 @@
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
           "checkedAt": 1795967174,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 1366,
+          "url": "https://foxkomputer.pl/AMD-Procesor-Ryzen-7-7800X3D-4-2-GHz-100-100000910-TRAY-p156440",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
+          "checkedAt": 1795967174,
+          "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
@@ -904,6 +895,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 4700,
+          "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/karty-graficzne/asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g",
+          "checkedAt": 1795967143,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Komputronik",
           "price": 4557,
           "url": "https://www.komputronik.pl/product/1035773/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb.html",
@@ -976,6 +977,16 @@
           "group": "AB"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 2399.99,
+          "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/pamieci-ram/goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc",
+          "checkedAt": 1795967184,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Morele.net",
           "price": 2299,
           "url": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
@@ -1018,9 +1029,9 @@
           "group": "techlord"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 2399.99,
-          "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
+          "shop": "al.to",
+          "price": 2599,
+          "url": "https://www.al.to/p/1182225-pamiec-ram-ddr5-goodram-32gb--2x16gb--6400mhz-cl32-irdm-black-v-silver.html",
           "sourceAt": 1795932240,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc",
@@ -1090,6 +1101,16 @@
           "group": "AB"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 958,
+          "url": "https://foxkomputer.pl/Lexar-Dysk-SSD-NQ790-1TB-NVMe-4x4-2280-7000-6000MB-s-p147332",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
+          "checkedAt": 1795967194,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Morele.net",
           "price": 699,
           "url": "https://www.morele.net/dysk-ssd-lexar-nq790-1tb-m-2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng-13847905/?sprzedawca=m",
@@ -1151,7 +1172,7 @@
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
           "checkedAt": 1795969707,
-          "group": "XKOM"
+          "group": "foxkomputer"
         },
         {
           "shop": "CTI Store",
@@ -1189,6 +1210,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 265,
+          "url": "https://foxkomputer.pl/MSI-Obudowa-MSI-MAG-FORGE-100M-ATX-Midi-z-oknem-bez-zasilacza-p39514",
+          "sourceAt": 1795931940,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
+          "checkedAt": 1795967199,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "TechLord",
           "price": 139,
           "url": "https://techlord.pl/msi-mag-forge-100m-czarna-p-29669.html",
@@ -1207,16 +1238,6 @@
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
           "checkedAt": 1795967199,
           "group": "TERG"
-        },
-        {
-          "shop": "FoxKomputer",
-          "price": 265,
-          "url": "https://foxkomputer.pl/MSI-Obudowa-MSI-MAG-FORGE-100M-ATX-Midi-z-oknem-bez-zasilacza-p39514",
-          "sourceAt": 1795931940,
-          "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1795967199,
-          "group": "XKOM"
         }
       ],
       "errors": [
@@ -1268,6 +1289,7 @@
       "groups": [
         "AB",
         "EURO",
+        "foxkomputer",
         "komputronik",
         "morelenet",
         "sferis",
@@ -1321,6 +1343,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 1216,
+          "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR4-IRDM-PRO-32-3600-2x16GB-18-22-22-czarna-p153017",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/pamieci-ram/goodram-irdm-pro-deep-black-ddr4-32-gb-3600mhz-cl18-irp-k3600d4v64l18-32gdc",
+          "checkedAt": 1795967131,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Komputronik",
           "price": 1274,
           "url": "https://www.komputronik.pl/product/734379/goodram-irdm-pro-32gb-2x16gb-3600mhz-ddr4-cl18-dimm-deep-black.html",
@@ -1371,9 +1403,9 @@
           "group": "TERG"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 1216,
-          "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR4-IRDM-PRO-32-3600-2x16GB-18-22-22-czarna-p153017",
+          "shop": "al.to",
+          "price": 1599,
+          "url": "https://www.al.to/p/647620-pamiec-ram-ddr4-goodram-32gb--2x16gb--3600mhz-cl18-irdm-pro-deep-black.html",
           "sourceAt": 1795932240,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/goodram-irdm-pro-deep-black-ddr4-32-gb-3600mhz-cl18-irp-k3600d4v64l18-32gdc",
@@ -1411,6 +1443,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 1320,
+          "url": "https://foxkomputer.pl/G-SKILL-Pamiec-do-PC-DDR4-32GB-2x16GB-RipjawsV-3600MHz-CL18-XMP2-czarna-p139597",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl18-f4-3600c18d-32gvk",
+          "checkedAt": 1795967133,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Morele.net",
           "price": 1049,
           "url": "https://www.morele.net/pamiec-g-skill-ripjaws-v-ddr4-32-gb-3600mhz-cl18-f4-3600c18d-32gvk-6337760/?sprzedawca=m",
@@ -1441,9 +1483,9 @@
           "group": "TERG"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 1320,
-          "url": "https://foxkomputer.pl/G-SKILL-Pamiec-do-PC-DDR4-32GB-2x16GB-RipjawsV-3600MHz-CL18-XMP2-czarna-p139597",
+          "shop": "al.to",
+          "price": 1349,
+          "url": "https://www.al.to/p/655049-pamiec-ram-ddr4-g-skill-32gb--2x16gb--3600mhz-cl18-ripjawsv.html",
           "sourceAt": 1795932240,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl18-f4-3600c18d-32gvk",
@@ -1469,6 +1511,16 @@
           "sourceUrl": "https://cenypc.pl/pamieci-ram/patriot-viper-steel-ddr4-32-gb-3200mhz-cl16-pvs432g320c6k",
           "checkedAt": 1795967134,
           "group": "AB"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 1247,
+          "url": "https://foxkomputer.pl/Patriot-Memory-Zestaw-pamieci-Patriot-Memory-Viper-PVS432G320C6K-DDR4-2-x-16-GB-3200-MHz-CL16-p154645",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/pamieci-ram/patriot-viper-steel-ddr4-32-gb-3200mhz-cl16-pvs432g320c6k",
+          "checkedAt": 1795967134,
+          "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
@@ -1521,9 +1573,9 @@
           "group": "vobis"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 1247,
-          "url": "https://foxkomputer.pl/Patriot-Memory-Zestaw-pamieci-Patriot-Memory-Viper-PVS432G320C6K-DDR4-2-x-16-GB-3200-MHz-CL16-p154645",
+          "shop": "al.to",
+          "price": 1249,
+          "url": "https://www.al.to/p/497386-pamiec-ram-ddr4-patriot-32gb--2x16gb--3200mhz-cl16-viper-steel.html",
           "sourceAt": 1795932240,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/patriot-viper-steel-ddr4-32-gb-3200mhz-cl16-pvs432g320c6k",
@@ -1559,6 +1611,16 @@
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-aegis-ddr4-32-gb-3000mhz-cl16-f4-3000c16d-32gisb",
           "checkedAt": 1795967136,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 1213,
+          "url": "https://foxkomputer.pl/G-SKILL-Pamiec-G-SKILL-Aegis-F4-3000C16D-32GISB-DDR4-DIMM-2-x-16-GB-3000-MHz-CL16-p155024",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-aegis-ddr4-32-gb-3000mhz-cl16-f4-3000c16d-32gisb",
+          "checkedAt": 1795967136,
+          "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
@@ -1611,9 +1673,9 @@
           "group": "TERG"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 1213,
-          "url": "https://foxkomputer.pl/G-SKILL-Pamiec-G-SKILL-Aegis-F4-3000C16D-32GISB-DDR4-DIMM-2-x-16-GB-3000-MHz-CL16-p155024",
+          "shop": "al.to",
+          "price": 1309,
+          "url": "https://www.al.to/p/427809-pamiec-ram-ddr4-g-skill-32gb--2x16gb--3000mhz-cl16-aegis.html",
           "sourceAt": 1795932240,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-aegis-ddr4-32-gb-3000mhz-cl16-f4-3000c16d-32gisb",
@@ -1639,6 +1701,7 @@
       "groups": [
         "AB",
         "EURO",
+        "foxkomputer",
         "morelenet",
         "proline",
         "sferis",
@@ -1688,6 +1751,16 @@
           "sourceUrl": "https://cenypc.pl/pamieci-ram/patriot-viper-venom-rgb-ddr5-32-gb-6000mhz-cl30-pvvr532g600c30k",
           "checkedAt": 1795967137,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 2598,
+          "url": "https://foxkomputer.pl/Patriot-Memory-Patriot-Viper-Venom-RGB-DDR5-2x16GB-6000MHz-CL30-XMP3-p150357",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/pamieci-ram/patriot-viper-venom-rgb-ddr5-32-gb-6000mhz-cl30-pvvr532g600c30k",
+          "checkedAt": 1795967137,
+          "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
@@ -1740,9 +1813,9 @@
           "group": "TERG"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 2598,
-          "url": "https://foxkomputer.pl/Patriot-Memory-Patriot-Viper-Venom-RGB-DDR5-2x16GB-6000MHz-CL30-XMP3-p150357",
+          "shop": "al.to",
+          "price": 2899,
+          "url": "https://www.al.to/p/1258923-pamiec-ram-ddr5-patriot-32gb-2x16gb--6000mt-s--cl30-venom-rgb.html",
           "sourceAt": 1795932240,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/patriot-viper-venom-rgb-ddr5-32-gb-6000mhz-cl30-pvvr532g600c30k",
@@ -1778,6 +1851,16 @@
           "sourceUrl": "https://cenypc.pl/pamieci-ram/goodram-irdm-rgb-ddr5-32-gb-6000mhz-cl30-irg-60d5l30s-32gdc",
           "checkedAt": 1795967139,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 2399.99,
+          "url": "https://foxkomputer.pl/Pamiec-GoodRam-IRDM-RGB-DDR5-32-GB-6000MHz-CL30-IRG-60D5L30S-32GDC-OEM-p157190",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/pamieci-ram/goodram-irdm-rgb-ddr5-32-gb-6000mhz-cl30-irg-60d5l30s-32gdc",
+          "checkedAt": 1795967139,
+          "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
@@ -1830,9 +1913,9 @@
           "group": "TERG"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 2399.99,
-          "url": "https://foxkomputer.pl/Pamiec-GoodRam-IRDM-RGB-DDR5-32-GB-6000MHz-CL30-IRG-60D5L30S-32GDC-OEM-p157190",
+          "shop": "al.to",
+          "price": 3146.8,
+          "url": "https://www.al.to/p/1216992-pamiec-ram-ddr5-goodram-32gb--2x16gb--6000mhz-cl30-irdm-rgb.html",
           "sourceAt": 1795932240,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/goodram-irdm-rgb-ddr5-32-gb-6000mhz-cl30-irg-60d5l30s-32gdc",
@@ -1868,6 +1951,16 @@
           "sourceUrl": "https://cenypc.pl/pamieci-ram/goodram-irdm-ddr5-32-gb-6000mhz-cl30-ir-6000d564l30s-32gdc",
           "checkedAt": 1795967140,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 2399.99,
+          "url": "https://foxkomputer.pl/Pamiec-GoodRam-IRDM-DDR5-32-GB-6000MHz-CL30-IR-6000D564L30S-32GDC-p157191",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/pamieci-ram/goodram-irdm-ddr5-32-gb-6000mhz-cl30-ir-6000d564l30s-32gdc",
+          "checkedAt": 1795967140,
+          "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
@@ -1930,9 +2023,9 @@
           "group": "TERG"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 2399.99,
-          "url": "https://foxkomputer.pl/Pamiec-GoodRam-IRDM-DDR5-32-GB-6000MHz-CL30-IR-6000D564L30S-32GDC-p157191",
+          "shop": "al.to",
+          "price": 2599,
+          "url": "https://www.al.to/p/1182223-pamiec-ram-ddr5-goodram-32gb--2x16gb--6000mhz-cl30-irdm-black-v-silver.html",
           "sourceAt": 1795932240,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/goodram-irdm-ddr5-32-gb-6000mhz-cl30-ir-6000d564l30s-32gdc",
@@ -1964,6 +2057,7 @@
         "vobis",
         "XKOM",
         "zadowolenie",
+        "foxkomputer",
         "komputronik",
         "sferis"
       ],
@@ -2089,6 +2183,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 4700,
+          "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/karty-graficzne/asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g",
+          "checkedAt": 1795967143,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Komputronik",
           "price": 4557,
           "url": "https://www.komputronik.pl/product/1035773/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb.html",
@@ -2157,6 +2261,16 @@
           "sourceUrl": "https://cenypc.pl/karty-graficzne/asus-prime-radeon-rx-9070-xt-oc-16gb-gddr6-prime-rx9070xt-o16g",
           "checkedAt": 1795967144,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 5306,
+          "url": "https://foxkomputer.pl/ASUS-Karta-graf-ASUS-PRIME-RX9070XT-O16G-p155443",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/karty-graficzne/asus-prime-radeon-rx-9070-xt-oc-16gb-gddr6-prime-rx9070xt-o16g",
+          "checkedAt": 1795967144,
+          "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
@@ -2229,6 +2343,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 5676,
+          "url": "https://foxkomputer.pl/Sapphire-Karta-graf-SAPPHIRE-PULSE-RX-9070-XT-GAMING-16GB-p155793",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pulse-radeon-rx-9070-xt-16gb-gddr6-11348-03-20g",
+          "checkedAt": 1795967145,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Komputronik",
           "price": 5048,
           "url": "https://www.komputronik.pl/product/959971/karta-graficzna-sapphire-radeon-rx-9070-xt-pulse-16gb-gddr6.html",
@@ -2297,6 +2421,7 @@
       "groups": [
         "AB",
         "EURO",
+        "foxkomputer",
         "komputronik",
         "morelenet",
         "proline",
@@ -2346,6 +2471,16 @@
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-dlss4-gv-n506teagleoc-ice-16gd",
           "checkedAt": 1795967147,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 4071,
+          "url": "https://foxkomputer.pl/Gigabyte-Karta-graficzna-GeForce-RTX-5060-Ti-EAGLE-OC-IC-E-16G-128BIT-GDDR7-HDMI-3DP-p155341",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-dlss4-gv-n506teagleoc-ice-16gd",
+          "checkedAt": 1795967147,
+          "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
@@ -2408,9 +2543,9 @@
           "group": "vobis"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 4071,
-          "url": "https://foxkomputer.pl/Gigabyte-Karta-graficzna-GeForce-RTX-5060-Ti-EAGLE-OC-IC-E-16G-128BIT-GDDR7-HDMI-3DP-p155341",
+          "shop": "al.to",
+          "price": 4199,
+          "url": "https://www.al.to/p/1330996-karta-graficzna-nvidia-gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-dlss5.html",
           "sourceAt": 1795932240,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-dlss4-gv-n506teagleoc-ice-16gd",
@@ -2446,6 +2581,16 @@
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5070-gaming-oc-12gb-gddr7-dlss4-gv-n5070gaming-oc-12gd",
           "checkedAt": 1795967148,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 5151,
+          "url": "https://foxkomputer.pl/Gigabyte-Karta-graficzna-Gigabyte-GeForce-RTX-5070-GAMING-OC-12GB-p151736",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5070-gaming-oc-12gb-gddr7-dlss4-gv-n5070gaming-oc-12gd",
+          "checkedAt": 1795967148,
+          "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
@@ -2516,6 +2661,16 @@
           "sourceUrl": "https://cenypc.pl/karty-graficzne/msi-geforce-rtx-5080-ventus-3x-oc-16gb-gddr7-256bit-dlss-4-geforce-rtx-5080-16g-ventus-3x-oc-black",
           "checkedAt": 1795967150,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 9799.99,
+          "url": "https://foxkomputer.pl/Karta-graficzna-MSI-GeForce-RTX-5080-Ventus-3X-OC-Black-16GB-GDDR7-DLSS4-p152638",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/karty-graficzne/msi-geforce-rtx-5080-ventus-3x-oc-16gb-gddr7-256bit-dlss-4-geforce-rtx-5080-16g-ventus-3x-oc-black",
+          "checkedAt": 1795967150,
+          "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
@@ -2598,6 +2753,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 2735,
+          "url": "https://foxkomputer.pl/ASUS-Karta-graf-ASUS-Dual-GeForce-RTX-3060-V2-OC-Ed-12G-p152225",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/karty-graficzne/asus-dual-geforce-rtx-3060-gaming-oc-12gb-gddr6-dual-rtx3060-o12g-v2",
+          "checkedAt": 1795967151,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Komputronik",
           "price": 2179,
           "url": "https://www.komputronik.pl/product/725697/asus-geforce-rtx-3060-dual-12gb-oc-v2.html",
@@ -2656,6 +2821,7 @@
       "groups": [
         "AB",
         "EURO",
+        "foxkomputer",
         "komputronik",
         "morelenet",
         "proline",
@@ -2707,6 +2873,16 @@
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-5-9600x-39-ghz-32-mb-box-100-100001405wof",
           "checkedAt": 1795967152,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 785,
+          "url": "https://foxkomputer.pl/AMD-Procesor-Ryzen-5-9600X-5-4GH-100-100001405WOF-p154809",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-5-9600x-39-ghz-32-mb-box-100-100001405wof",
+          "checkedAt": 1795967152,
+          "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
@@ -2809,6 +2985,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 1244,
+          "url": "https://foxkomputer.pl/AMD-Procesor-AMD-Ryzen-7-9700X-Box-p145886",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-9700x-38-ghz-32-mb-box-100-100001404wof",
+          "checkedAt": 1795967154,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Komputronik",
           "price": 1259,
           "url": "https://www.komputronik.pl/product/922176/procesor-amd-ryzen-7-9700x.html",
@@ -2899,6 +3085,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 1397,
+          "url": "https://foxkomputer.pl/AMD-Procesor-AMD-Ryzen-7-7800X3D-BOX-p145884",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-box-100-100000910wof",
+          "checkedAt": 1795967155,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Komputronik",
           "price": 1365,
           "url": "https://www.komputronik.pl/product/823803/amd-ryzen-7-7800x3d.html",
@@ -2987,6 +3183,16 @@
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-9800x3d-47-ghz-96-mb-box-100-100001084wof",
           "checkedAt": 1795967156,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 1812,
+          "url": "https://foxkomputer.pl/AMD-Procesor-AMD-Ryzen-7-9800X3D-BOX-p145888",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-9800x3d-47-ghz-96-mb-box-100-100001084wof",
+          "checkedAt": 1795967156,
+          "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
@@ -3087,6 +3293,7 @@
       "groups": [
         "AB",
         "EURO",
+        "foxkomputer",
         "komputronik",
         "morelenet",
         "proline",
@@ -3134,6 +3341,16 @@
           "sourceUrl": "https://cenypc.pl/procesory/intel-core-i5-14400-25-ghz-20-mb-box-bx8071514400",
           "checkedAt": 1795967158,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 780,
+          "url": "https://foxkomputer.pl/Intel-Procesor-Intel-Core-i5-14400-4-7-GHz-9-5MB-LGA1700-p145710",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/procesory/intel-core-i5-14400-25-ghz-20-mb-box-bx8071514400",
+          "checkedAt": 1795967158,
+          "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
@@ -3236,6 +3453,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 599.99,
+          "url": "https://foxkomputer.pl/Intel-Core-i5-12400F-2-5GHz-BOX-BX8071512400F-p144593",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/procesory/intel-core-i5-12400f-25-ghz-18-mb-box-bx8071512400f",
+          "checkedAt": 1795967159,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Komputronik",
           "price": 659,
           "url": "https://www.komputronik.pl/product/743522/intel-core-i5-12400f.html",
@@ -3286,9 +3513,9 @@
           "group": "TERG"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 599.99,
-          "url": "https://foxkomputer.pl/Intel-Core-i5-12400F-2-5GHz-BOX-BX8071512400F-p144593",
+          "shop": "al.to",
+          "price": 659,
+          "url": "https://www.al.to/p/702238-procesory-intel-core-i5-intel-core-i5-12400f.html",
           "sourceAt": 1795932240,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-core-i5-12400f-25-ghz-18-mb-box-bx8071512400f",
@@ -3324,6 +3551,16 @@
           "sourceUrl": "https://cenypc.pl/procesory/intel-core-i5-14400f-25-ghz-20-mb-box-bx8071514400f",
           "checkedAt": 1795967161,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 666,
+          "url": "https://foxkomputer.pl/Intel-Procesor-Intel-Core-i5-14400F-4-7-GHz-9-5-MB-LGA1700-p154061",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/procesory/intel-core-i5-14400f-25-ghz-20-mb-box-bx8071514400f",
+          "checkedAt": 1795967161,
+          "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
@@ -3376,9 +3613,9 @@
           "group": "TERG"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 666,
-          "url": "https://foxkomputer.pl/Intel-Procesor-Intel-Core-i5-14400F-4-7-GHz-9-5-MB-LGA1700-p154061",
+          "shop": "al.to",
+          "price": 669,
+          "url": "https://www.al.to/p/1208062-procesory-intel-core-i5-intel-core-i5-14400f.html",
           "sourceAt": 1795932240,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-core-i5-14400f-25-ghz-20-mb-box-bx8071514400f",
@@ -3414,6 +3651,16 @@
           "sourceUrl": "https://cenypc.pl/procesory/intel-core-i5-12400-25-ghz-18-mb-box-bx8071512400",
           "checkedAt": 1795967162,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 752,
+          "url": "https://foxkomputer.pl/Intel-PROCESOR-Intel-Core-i5-12400-18M-Cache-to-4-40GHz-p150414",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/procesory/intel-core-i5-12400-25-ghz-18-mb-box-bx8071512400",
+          "checkedAt": 1795967162,
+          "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
@@ -3484,6 +3731,7 @@
       "groups": [
         "AB",
         "EURO",
+        "foxkomputer",
         "komputronik",
         "mediamarkt",
         "morelenet",
@@ -3537,6 +3785,16 @@
           "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9v1t0bw",
           "checkedAt": 1795967163,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 840,
+          "url": "https://foxkomputer.pl/Samsung-Dysk-SSD-Samsung-990-1TB-PCIe-4-0-NVMe-M-2-MZ-V9V1T0BW-p157483",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9v1t0bw",
+          "checkedAt": 1795967163,
+          "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
@@ -3649,6 +3907,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 635,
+          "url": "https://foxkomputer.pl/Kingston-NV3-M-2-Pcie-4-0-NVMe-1TB-SNV3S1000G-p149288",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/kingston-snv3s-1tb-m2-2280-pci-e-x4-gen4-nvme-snv3s-1000g",
+          "checkedAt": 1795967165,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Komputronik",
           "price": 699,
           "url": "https://www.komputronik.pl/product/923993/dysk-kingston-nv3-m-2-pcie-4-0-nvme-1tb.html",
@@ -3749,6 +4017,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 742,
+          "url": "https://foxkomputer.pl/Adata-Dysk-SSD-LEGEND-860-1TB-PCIe-4x4-6000-4000-MB-s-M-2-p15516",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/adata-legend-860-1tb-m2-2280-pci-e-x4-gen4-nvme-sleg-860-1000gcs",
+          "checkedAt": 1795967166,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Komputronik",
           "price": 669,
           "url": "https://www.komputronik.pl/product/948639/dysk-adata-legend-860-m-2-nvme-pcie4x4-1tb.html",
@@ -3839,6 +4117,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 1118,
+          "url": "https://foxkomputer.pl/Lexar-Dysk-SSD-NM790-1TB-2280-PCIeGen4x4-7200-6500MB-s-p144714",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nm790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnm790x001t-rnnng",
+          "checkedAt": 1795967167,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Morele.net",
           "price": 942.49,
           "url": "https://www.morele.net/dysk-ssd-lexar-nm790-1tb-m-2-2280-pci-e-x4-gen4-nvme-lnm790x001t-rnnng-12848183/?sprzedawca=m",
@@ -3907,6 +4195,7 @@
       "groups": [
         "AB",
         "EURO",
+        "foxkomputer",
         "komputronik",
         "morelenet",
         "proline",
@@ -3958,6 +4247,16 @@
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b650-eagle-ax",
           "checkedAt": 1795967169,
           "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 595,
+          "url": "https://foxkomputer.pl/Gigabyte-Plyta-glowna-B650-EAGLE-AX-AM5-4DDR5-HDMI-DP-ATX-p149100",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b650-eagle-ax",
+          "checkedAt": 1795967169,
+          "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
@@ -4050,6 +4349,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 920,
+          "url": "https://foxkomputer.pl/MSI-Plyta-MSI-MAG-B760-TOMAHAWK-WIFI-B760-DDR5-SATA3-M-2-USB3-2-WiFi-BT-PCIe5-0-s-1700-ATX-p154494",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-mag-b760-tomahawk-wifi",
+          "checkedAt": 1795967170,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Morele.net",
           "price": 760.85,
           "url": "https://www.morele.net/plyta-glowna-msi-mag-b760-tomahawk-wifi-12812543/?sprzedawca=m",
@@ -4128,6 +4437,16 @@
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b850m-gaming-x-wifi6e",
           "checkedAt": 1795967172,
           "group": "empik"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 817,
+          "url": "https://foxkomputer.pl/Gigabyte-Plyra-glowna-B850M-GAMING-X-WIFI6E-p151879",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b850m-gaming-x-wifi6e",
+          "checkedAt": 1795967172,
+          "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
@@ -4220,6 +4539,16 @@
           "group": "EURO"
         },
         {
+          "shop": "FoxKomputer",
+          "price": 1320,
+          "url": "https://foxkomputer.pl/Asus-Plyta-glowna-ROG-STRIX-B860-F-GAMING-WIFI-s1851-4DDR5-ATX-p15742",
+          "sourceAt": 1795932240,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-b860-f-gaming-wifi-90mb1jg0-m0eay0",
+          "checkedAt": 1795967173,
+          "group": "foxkomputer"
+        },
+        {
           "shop": "Komputronik",
           "price": 1362,
           "url": "https://www.komputronik.pl/product/951065/plyta-glowna-asus-rog-strix-b860-f-gaming-wifi.html",
@@ -4250,9 +4579,9 @@
           "group": "TERG"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 1320,
-          "url": "https://foxkomputer.pl/Asus-Plyta-glowna-ROG-STRIX-B860-F-GAMING-WIFI-s1851-4DDR5-ATX-p15742",
+          "shop": "al.to",
+          "price": 1338,
+          "url": "https://www.al.to/p/1307456-plyta-glowna-socket-1851-asus-rog-strix-b860-f-gaming-wifi.html",
           "sourceAt": 1795932240,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-b860-f-gaming-wifi-90mb1jg0-m0eay0",
