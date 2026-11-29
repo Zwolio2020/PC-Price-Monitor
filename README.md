@@ -1,2 +1,68 @@
-# PC-Price-Monitor
-Polskie ceny podzespołów, historia i dane dla widżetów MY PC oraz PC MARKET.
+# PC Price Monitor
+
+Zbieranie polskich cen dla widżetów MY PC i PC MARKET, bez płatnego API. Pakiet przygotowany 29.11.2026. Nie zawiera plików wyglądu KWGT v8; podłączenie ich wymaga odczytania tych konkretnych plików.
+
+## Co zostało uruchomione
+
+Rzeczywisty odczyt 53 adresów dla 39 dokładnych modeli. Po poprawce parsera Morele 48 adresów daje poprawne dane, a pięć adresów x-kom zwraca HTTP 403. Dostępnych jest 8/8 części MY PC, ich suma i osiem indeksów PC MARKET. Źródła, błędy oraz wybrane oferty są w `public/source-status.json`. To wynik testu z tego dnia, nie gwarancja przyszłej dostępności sklepów.
+
+Bezpośrednie źródła: Morele, Komputronik, Hard-PC, FoxKomputer, CTI Store. CenyPC dostarcza oferty wielu sklepów, w tym x-kom; pochodzenie pośrednie jest jawnie oznaczone `via: CenyPC`. Nie obchodzimy blokad x-kom. KR System potwierdza specyfikację zestawu 81267; ceny gotowego zestawu nie dodajemy do sumy części. Ceneo i Skąpiec nie są podłączone: nie mamy działającego dostępu partnerskiego i nie udajemy takiej integracji.
+
+Hard-PC: porównujemy cenę widoczną z JSON-LD i sprawdzamy EAN oraz dostępność. Jego stare pole microdata `priceValidUntil=2021` nie datuje tego odczytu. Datą obserwacji strony sklepu jest rzeczywista chwila pobrania, nie data ostatniej zmiany ceny.
+
+## Metoda i historia
+
+Cena modelu to średnia arytmetyczna najniższych ofert w grupach sklepów. Jedna oferta lub grupa nie dostaje dodatkowej wagi dlatego, że występuje bezpośrednio i w porównywarce. Łączymy Media Expert/Avans/Electro, x-kom/al.to/Neonet, EURO/OleOle oraz Alsen/Kakto. Wymagamy co najmniej trzech grup, a dla dokładnego chłodzenia i zasilacza dwóch. Bez dostawy, kuponów, rat, ofert używanych, Amazon i Allegro.
+
+Indeksy opierają się na stałych 31 modelach: po cztery na kategorię, poza DDR5, gdzie są trzy. Wagi modeli są równe. Indeks 100 to początek tej historii; nie jest średnią ceną dowolnego produktu w Polsce. Jest to przekrój wielu sklepów, nie komplet całego rynku.
+
+Nowa metoda średniej ma nową historię `state.json`. Nie mieszamy jej ze starszą historią median v3/v4 ani z danymi demonstracyjnymi. Przy zwykłej aktualizacji kodu zachowaj własny `state.json` i odpowiadającą mu konfigurację. Zmiana koszyka lub metody jest wykrywana podpisem i wymaga świadomego rozpoczęcia nowej historii.
+
+Zakresy: 1H, 1D, 7D, 1M=30 dni, 6M=180 dni do ostatniego rzeczywistego pomiaru. Brak bazy oznacza `brak historii`. Zmiana zestawu grup sklepów między bazą a końcem również ukrywa procent jako nieporównywalny. Zielony to spadek, czerwony wzrost, szary brak porównywalnej historii lub zero.
+
+`public/data.json` zawiera ceny, procenty, daty, wskaźniki braków oraz maksymalnie 60 rzeczywistych punktów na serię i okres. Redukcja punktów zachowuje końce i minimum/maksimum, bez interpolowania nowych pomiarów. Pliki PNG są w `public/chart/<seria>/<okres>.png`. Linie nie łączą luk ponad 30 minut w 1H i 26 godzin w dłuższych okresach ani punktów o różnych grupach ofert. Oryginalne, nieredukowane pomiary są w `state.json` i są przechowywane przez 190 dni.
+
+Ponowny odczyt tej samej dobowej obserwacji porównywarki nie tworzy nowego punktu. Udany nowy odczyt strony sklepu może utworzyć pomiar o tej samej cenie — cena nie musi się zmieniać, żeby źródło działało. Częstość punktów zależy od rzeczywistych odczytów; nie obiecujemy 15 punktów w godzinę ze źródła dobowego.
+
+## Uruchomienie lokalne
+
+Wymagany Node.js 22 lub nowszy, sprawdzono Node.js 24. Brak dodatkowych bibliotek do instalowania.
+
+```sh
+npm test
+node collect.mjs
+```
+
+Program wykonuje jeden przebieg, zapisuje historię i kończy pracę. To nie jest serwer HTTP. Samo posiadanie paczki nie uruchamia monitorowania w tle.
+
+## Uruchomienie w GitHub Actions
+
+Przygotowany plik `.github/workflows/prices.yml` uruchamia standardowy runner `ubuntu-latest` co 15 minut, w minutach 7, 22, 37 i 52, oraz ręcznie przez Actions → Aktualizacja cen PC → Run workflow. Po poprawnych testach pobiera ceny i zapisuje dane w jednym commicie. Pierwszy przebieg trzeba uruchomić ręcznie, aby zweryfikować dostęp do sklepów z serwera GitHuba. Lokalne powodzenie nie dowodzi dostępności z chmury.
+
+Repozytorium ma zawierać kod, konfigurację modeli, `state.json`, `public/` i testy wraz z małymi plikami `tests/fixtures`. Nie dodawaj `.env`, tokenów, haseł ani innych swoich plików. Wariant publiczny ujawnia listę modeli komputera, kod i zebrane publiczne ceny. Nie ingeruje w repozytorium Provincjusza.
+
+Standardowe runnery w repozytorium publicznym są bezpłatne według [dokumentacji GitHuba](https://docs.github.com/en/billing/concepts/product-billing/github-actions). Nie używamy większych runnerów, płatnych dodatków ani przechowywania płatnych artefaktów. [Harmonogram GitHub Actions](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) może się opóźniać, pomijać uruchomienia i wyłącza się po 60 dniach bez aktywności repozytorium. Nie jest gwarancją pracy co 15 minut.
+
+W programie bezpośrednie strony sklepów mają odstęp 15 minut, CenyPC zwykle 24 godziny, a starzejące się dane wywołują wcześniejszy odczyt. Zwykły błąd ponawiamy po godzinie, HTTP 403/429 po sześciu godzinach. Dane porównywarki starsze niż 36 godzin i bezpośrednie starsze niż dwie godziny wypadają z obliczeń. Cały przebieg ma budżet siedmiu minut; niewykonane adresy zostaną podjęte przy kolejnym uruchomieniu.
+
+Gdy repozytorium będzie publiczne, przykładowy adres bazowy danych to:
+
+```text
+https://raw.githubusercontent.com/NAZWA_KONTA/NAZWA_REPOZYTORIUM/main/public
+```
+
+To szablon adresu, nie uruchomiona usługa. GitHub Raw ma własny cache, więc minuta pobrania w telefonie nie musi być minutą publikacji. Nie wpisuj adresu przykładowego do widżetu jako działającego źródła.
+
+## Podłączenie KWGT v8
+
+Najpierw trzeba otrzymać oba pliki `.kwgt` v8 i sprawdzić nazwy ich globalnych, formuł i pól wykresu. Wygląd oraz działające przyciski mają pozostać zachowane. Nie dostarczamy przerobionej v4.1 pod nazwą v8 i nie deklarujemy, że samo `feed` wystarczy dla nieodczytanej wersji.
+
+Format `data.json` zachowuje starsze pola `my_cpu_value`, `my_cpu_7D_pct`, `my_cpu_7D_color` i analogiczne dla pozostałych części, sumy i kategorii. Dodaje 1H, punkty, stan kolektora i oddzielne daty ostatniej próby i sukcesu. Dopasowanie do v8 i test w KWGT na Androidzie pozostają do wykonania. MacroDroid jest opcjonalny, nie został skonfigurowany na telefonie.
+
+## Wyniki testów i granice
+
+24 testy przechodzą: średnia, duplikaty grup, brak źródła i produktu, waluty, EAN/MPN, sprzedawca marketplace, warianty ProductGroup, wygasła cena, restart, baza godzinowa, zgodność zakresu PNG, awaria i ochrona historii przed zmianą metody. Daty i ceny syntetyczne używane są tylko w tymczasowych katalogach testowych.
+
+Nie uruchomiono jeszcze zadania w nowym repozytorium GitHuba, nie potwierdzono publicznego adresu danych, nie połączono v8 ani nie wykonano testu w Androidzie. Dołączone bieżące dane i PNG pochodzą z rzeczywistych odczytów; to początek historii, a nie gotowa historia 7D/1M/6M.
+
+Dokumenty dotyczące grupowania: [historia x-kom / Neonet](https://www.x-kom.pl/kariera/historia-x-komu), [sieci Grupy AB](https://www.ab.pl/press_news_story/grupa-ab-podsumowuje-pierwszy-kwartal-2025-roku/). Pełne adresy produktów są w `config.json`.
