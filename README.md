@@ -82,3 +82,11 @@ Nie wykonano importu, renderowania, dotknięć ani testu odświeżania w KWGT na
 Dokumentacja formuł: [WG](https://docs.kustom.rocks/docs/reference/functions/wg/), [TC](https://docs.kustom.rocks/docs/reference/functions/tc/), [MU](https://docs.kustom.rocks/docs/reference/functions/mu/).
 
 Dokumenty dotyczące grupowania: [historia x-kom / Neonet](https://www.x-kom.pl/kariera/historia-x-komu), [sieci Grupy AB](https://www.ab.pl/press_news_story/grupa-ab-podsumowuje-pierwszy-kwartal-2025-roku/). Pełne adresy produktów są w `config.json`.
+
+## Poprawka v8.2 po próbie na telefonie
+
+Użytkownik zgłosił wolne przełączanie, rozjeżdżanie ceny i nakładające się daty osi. Nowe presety v8.2 ONLINE korzystają z kwgt-fast-my.json i kwgt-fast-market.json. Dwa wspólne odczyty wg zwracają krótki tekst podsumowania i widocznego okna; elementy widżetu korzystają lokalnie z tc(split). Nie przechowujemy całego JSON w globalnej tekstowej. Adres aktualizacji zmienia się co 15 minut zamiast co minutę; wybór części i okresu nie zmienia adresu pobieranego pliku. Cache KWGT i GitHuba nadal obowiązuje.
+
+Cena i procent mają osobne pola o stałej szerokości i jednej linii. Cztery etykiety czasu leżą na stałych, rozdzielonych miejscach i opisują równomierne chwile wybranego okna. Punkty nadal zajmują rzeczywiste położenia czasowe. Data oraz wartość wybranego punktu są w jednym wierszu, a drugi wiersz nie powtarza daty. Fioletowe okresy i pełne pola dotyku zachowano.
+
+33 testy Node przechodzą. Weryfikacja podzbioru formuł obejmuje 1 670 400 ocen oraz regresję skupionych dat i wydzielonych pól ceny/procentu. Zmniejszenie liczby wyrażeń internetowych jest potwierdzone strukturalnie; czas przełączenia i wygląd nowej wersji w Androidzie nie są zmierzone. Nie obiecujemy natychmiastowej reakcji bez próby na telefonie. Metoda cen i historia nie zmieniają się.
