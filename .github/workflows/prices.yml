@@ -3,7 +3,7 @@ name: Aktualizacja cen PC
 on:
   workflow_dispatch:
   schedule:
-    - cron: '8,23,38,53 * * * *'
+    - cron: '1,16,31,46 * * * *'
 
 permissions:
   contents: write
