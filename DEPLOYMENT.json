@@ -1,0 +1,33 @@
+{
+  "verifiedAt": "2026-11-29T16:38:54.226Z",
+  "repository": "https://github.com/Zwolio2020/PC-Price-Monitor",
+  "feed": "https://raw.githubusercontent.com/Zwolio2020/PC-Price-Monitor/main/public",
+  "testedSourceCommit": "6ee69e9d36602fb2afb2eead0fed98c44dfb0368",
+  "method": "mean-group-min-v2-exact-shop-names",
+  "testsPassed": 27,
+  "workflowRuns": [
+    {
+      "id": 46284158599,
+      "trigger": "workflow_dispatch",
+      "conclusion": "success"
+    },
+    {
+      "id": 46284926429,
+      "trigger": "workflow_dispatch",
+      "conclusion": "success"
+    }
+  ],
+  "schedule": {
+    "cron": "7,22,37,52 * * * *",
+    "firstScheduledRunObserved": false,
+    "guaranteed": false
+  },
+  "myParts": 7,
+  "marketCategories": 8,
+  "kwgtV8Connected": false,
+  "androidTested": false,
+  "missing": [
+    "Two KWGT v8 files",
+    "Second currently available cooler retailer accessible from cloud"
+  ]
+}

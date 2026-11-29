@@ -1,38 +1,42 @@
-WYNIK PODŁĄCZENIA ŹRÓDEŁ — 29.11.2026
+PC PRICE MONITOR — STAN WDROŻENIA 29.11.2026
 
-Ostatni rzeczywisty udany odczyt: 29.11.2026, 16:49, czas polski.
-Części MY PC: 8/8 części. Suma średnich: 10 976,87 zł.
-Indeksy PC MARKET: 8/8, koszyk 31 modeli.
-Sprawdzone adresy: 53; poprawne dane: 48; blokada HTTP 403 x-kom: 5.
-Oferty x-kom są dostępne pośrednio z CenyPC, bez obchodzenia blokady.
+Repozytorium: https://github.com/Zwolio2020/PC-Price-Monitor
+Dane: https://raw.githubusercontent.com/Zwolio2020/PC-Price-Monitor/main/public/data.json
+Harmonogram: co 15 minut, o minutach 7, 22, 37, 52.
+Dwa ręczne przebiegi na GitHubie zakończyły się sukcesem, w tym migracja historii.
+Pierwszego przebiegu wyzwolonego samym harmonogramem jeszcze nie zaobserwowano.
+GitHub może opóźniać lub pomijać uruchomienia; nie gwarantujemy dokładności interwału.
 
-CPU: 1319,37 zł | 16 sklepów • 9 grup
-GPU: 4459,85 zł | 15 sklepów • 8 grup
-RAM: 2513,00 zł | 12 sklepów • 8 grup
+AKTUALNY WYNIK CHMURY
+MY PC: 7/8 części; PC MARKET: 8/8 kategorii.
+Ostatni udany odczyt źródła: 29.11.2026, 17:28, czas polski.
+Ostatnia publikacja pakietu: 29.11.2026, 17:36:10.
+CPU: 1324,03 zł | 16 sklepów • 10 grup
+GPU: 4486,53 zł | 15 sklepów • 9 grup
+RAM: 2494,25 zł | 11 sklepów • 8 grup
 BOARD: 1006,45 zł | 8 sklepów • 4 grup
-SSD: 857,06 zł | 12 sklepów • 6 grup
-COOLER: 259,50 zł | 2 sklepów • 2 grup
+SSD: 871,48 zł | 12 sklepów • 7 grup
+COOLER: brak danych | 1 sklepów • 1 grup
 PSU: 381,14 zł | 2 sklepów • 2 grup
 CASE: 180,50 zł | 5 sklepów • 4 grup
+SUMA: brak danych.
 
-24 testy automatyczne zakończone powodzeniem.
-Dodatkowo sprawdzono sumę części i wszystkie 85 plików PNG: format, sumy kontrolne CRC i rozpakowanie obrazu.
-Wypróbowano restart bez nowych pomiarów, bazę 1H i awarię sklepu; dane syntetyczne są wyłącznie w katalogach testowych.
+Chłodzenie Royal Pretor 130 Black ma tylko jedną dostępną ofertę FoxKomputer.
+Hard-PC blokuje serwer GitHuba. Nie zastępujemy średniej rynkowej pojedynczą ceną, dlatego ukryta jest też suma.
+Komputronik i x-kom blokują część odczytów bezpośrednich; ich świeże oferty dostępne w CenyPC pozostają opisane jako pośrednie.
+Sprawdzono również Buy-IT (brak dostępności), Proshop (blokada), DistriNode (brak dostępności), Techberg (sprzeczne oznaczenie Ultra/Black). Tych ofert nie włączono.
 
-TO NIE JEST JESZCZE GOTOWE POŁĄCZENIE TELEFONU
-Przygotowano program, prawdziwe odczyty, historię, JSON, PNG i harmonogram GitHub Actions.
-Utworzono publiczne repozytorium https://github.com/Zwolio2020/PC-Price-Monitor
-Pierwszy przebieg chmurowy 46284158599 zakończył się sukcesem: testy, pobranie i publikacja.
-Dane: https://raw.githubusercontent.com/Zwolio2020/PC-Price-Monitor/main/public/data.json
-W chmurze wystąpiły dodatkowe blokady Komputronika i Hard-PC: 7/8 części i 8/8 indeksów.
-Chłodzenie ma tylko jedną dostępną ofertę FoxKomputer; dlatego jego średnia i suma są ukryte.
-Pierwsza lokalna suma podana wyżej jest zapisem wcześniejszego testu, nie bieżącą ceną z chmury.
-Korekta grupowania FoxKomputer: stara historia obliczeń zostaje zarchiwizowana, nowa baza bez tego błędu.
-Po poprawce przechodzi 27 testów. Bieżący stan i ograniczenia opisuje README.md.
-Nie otrzymano plików KWGT v8. Podany link prowadził do opisu dostępności danych, nie do plików.
-Wyglądu i przycisków v8 nie zmieniano. Wpięcie danych wymaga odczytania MyPC-v8.kwgt i PCMarket-v8.kwgt.
-Historia startuje od rzeczywistych pomiarów z 29.11.2026; nie zawiera wymyślonych danych 7D/1M/6M.
-Źródła dobowe nie dostarczają historii godzinowej przez sam częstszy odczyt.
-Pojedynczy punkt jest pokazywany jako kropka; brak bazy okresu nadal oznacza brak procentu.
+WERYFIKACJA
+27 testów przeszło lokalnie i w drugim przebiegu chmurowym.
+Publiczny JSON i pięć PNG dla różnych części i wszystkich pięciu okresów zwracają HTTP 200.
+Obrazy mają poprawne sumy CRC i dają się rozpakować.
+Pobrana wersja repozytorium przeszła te same 27 testów.
+FoxKomputer jest niezależną grupą względem x-kom. Stare obliczenia sprzed poprawki są w archive/, poza aktywną historią.
+Nowe indeksy zaczynają od 100. Nie fabrykujemy danych dla okresów bez historii ani dobowych cen godzinowych.
 
-Instrukcja uruchomienia i ograniczenia: README.md.
+POZOSTAŁO
+Nie otrzymano plików MyPC-v8.kwgt i PCMarket-v8.kwgt — nie podłączono ich formuł ani nie zmieniono wyglądu.
+Do końcowego połączenia potrzebne są oba pliki v8. Nie testowano ich na Androidzie ani konfiguracji MacroDroid.
+
+Przy aktualizacji zachowaj własny state.json i config.json. Nie zastępuj późniejszej historii kopią z tej paczki.
+Szczegóły: README.md; parametry wdrożenia: DEPLOYMENT.json.
