@@ -39,7 +39,7 @@ Program wykonuje jeden przebieg, zapisuje historię i kończy pracę. To nie jes
 
 ## Uruchomienie w GitHub Actions
 
-Przygotowany plik `.github/workflows/prices.yml` uruchamia standardowy runner `ubuntu-latest` co 15 minut, w minutach 7, 22, 37 i 52, oraz ręcznie przez Actions → Aktualizacja cen PC → Run workflow. Po poprawnych testach pobiera ceny i zapisuje dane w jednym commicie. Pierwszy przebieg trzeba uruchomić ręcznie, aby zweryfikować dostęp do sklepów z serwera GitHuba. Lokalne powodzenie nie dowodzi dostępności z chmury.
+Plik .github/workflows/prices.yml wykonuje zbieranie na standardowym runnerze ubuntu-latest po workflow_dispatch. Uruchamia go automatycznie cron-job.org co 15 minut (minuty 11, 26, 41, 56, Europe/Warsaw). Wbudowany schedule GitHuba usunięto po braku samoczynnych przebiegów i potwierdzeniu działającego zewnętrznego harmonogramu. Pozostawiono ręczny przycisk Run workflow do diagnostyki.
 
 Repozytorium ma zawierać kod, konfigurację modeli, `state.json`, `public/` i testy wraz z małymi plikami `tests/fixtures`. Nie dodawaj `.env`, tokenów, haseł ani innych swoich plików. Wariant publiczny ujawnia listę modeli komputera, kod i zebrane publiczne ceny. Nie ingeruje w repozytorium Provincjusza.
 
@@ -75,7 +75,7 @@ Na telefonie: skopiuj oba pliki .kwgt do Pobrane albo Kustom/widgets. Dodaj KWGT
 
 32 testy Node obejmują parsery, średnie grup sklepów, błędy źródeł, zgodność modeli, historię i migracje, daty procentów, restart oraz eksport trzech okien v8. Lokalny sprawdzacz używanego podzbioru formuł wykonał 1 701 000 ocen dla wszystkich stron, części/kategorii, okresów, okien i wyborów punktu. To kontrola składni i powiązań z JSON, nie wykonanie w silniku KWGT.
 
-Integrację v8 opublikował poprawny przebieg [46288084361](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46288084361); dwa natywne pliki JSON zweryfikowano przez HTTP 200 dla 17 serii. Wcześniejszy przebieg: [46286053969](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46286053969). Pierwszego przebiegu wyzwolonego samym harmonogramem jeszcze nie zaobserwowano. Harmonogram 15 minut nie jest gwarancją takiego odstępu: opóźnienia GitHuba, cache Raw, cykl KWGT i uśpienie Androida mogą wydłużyć aktualizację. CenyPC ma zwykle pomiary dobowe; nie ma gwarancji gęstego wykresu 1H. Brak historii 7D/1M/6M jest poprawnym wynikiem na początku działania.
+Integrację v8 opublikował poprawny przebieg [46288084361](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46288084361); dwa natywne pliki JSON zweryfikowano przez HTTP 200 dla 17 serii. Wcześniejszy przebieg: [46286053969](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46286053969). Pierwszy samoczynny przebieg przez cron-job.org został potwierdzony; szczegóły poniżej. Harmonogram 15 minut nie jest gwarancją takiego odstępu: opóźnienia GitHuba, cache Raw, cykl KWGT i uśpienie Androida mogą wydłużyć aktualizację. CenyPC ma zwykle pomiary dobowe; nie ma gwarancji gęstego wykresu 1H. Brak historii 7D/1M/6M jest poprawnym wynikiem na początku działania.
 
 Nie wykonano importu, renderowania, dotknięć ani testu odświeżania w KWGT na Androidzie. Struktura i połączenie z publicznym JSON są sprawdzane na komputerze. Dopiero test na telefonie potwierdzi wygląd i rzeczywisty cykl odświeżania w danej konfiguracji.
 
@@ -90,3 +90,14 @@ Użytkownik zgłosił wolne przełączanie, rozjeżdżanie ceny i nakładające 
 Cena i procent mają osobne pola o stałej szerokości i jednej linii. Cztery etykiety czasu leżą na stałych, rozdzielonych miejscach i opisują równomierne chwile wybranego okna. Punkty nadal zajmują rzeczywiste położenia czasowe. Data oraz wartość wybranego punktu są w jednym wierszu, a drugi wiersz nie powtarza daty. Fioletowe okresy i pełne pola dotyku zachowano.
 
 33 testy Node przechodzą. Weryfikacja podzbioru formuł obejmuje 1 670 400 ocen oraz regresję skupionych dat i wydzielonych pól ceny/procentu. Zmniejszenie liczby wyrażeń internetowych jest potwierdzone strukturalnie; czas przełączenia i wygląd nowej wersji w Androidzie nie są zmierzone. Nie obiecujemy natychmiastowej reakcji bez próby na telefonie. Metoda cen i historia nie zmieniają się.
+
+
+## Automatyczne zbieranie cen — stan zweryfikowany
+
+29.11.2026 podłączono cron-job.org. Zadanie 8972805 ma harmonogram 11,26,41,56 * * * *, Europe/Warsaw, i jest włączone. Test dał HTTP 204 i poprawny przebieg [46314486760](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46314486760). Sam zegar następnie uruchomił zadanie o 29.11.2026 22:56:00, co potwierdzono w historii cron-job.org. Żądanie zakończyło się HTTP 204, a przebieg [46314910642](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46314910642) przeszedł testy, pobieranie i publikację. Publiczne dane obu widżetów zostały ponownie sprawdzone.
+
+W GitHubie te przebiegi mają techniczny typ workflow_dispatch i mogą być opisane jako Manually run, ponieważ usługa wywołuje endpoint API; nie oznacza to ręcznego kliknięcia przez użytkownika. Dowodem automatu jest historia wykonania cron-job.org i zgodny czas przebiegu GitHuba. Komputer użytkownika nie musi działać. Nie trzeba ponownie importować widżetów.
+
+Osobny token jest ograniczony do repozytorium PC-Price-Monitor, z Actions: read/write i wymaganym Metadata: read. Zapisano go wyłącznie w panelu cron-job.org, bez kopiowania do kodu, paczki lub czatu. Wygasa 27.02.2027; przed tą datą trzeba go odnowić w GitHubie i podmienić w panelu cron-job.org. Odwołanie tokenu lub jego wygaśnięcie zatrzyma zewnętrzne uruchamianie. Szablon job-template.json celowo jest wyłączony i ma wyłącznie znacznik zastępczy tokenu.
+
+Automatyzacja nie gwarantuje zmiany cen przy każdym przebiegu, dostępności wszystkich sklepów ani odświeżenia telefonu w tej samej sekundzie. Porównywarka nadal dostarcza zwykle obserwacje dobowe. Blokady źródeł, cache i uśpienie Androida zachowują dotychczasowe ograniczenia. Nie zmieniono metody cen ani historii.
