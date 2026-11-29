@@ -4525,7 +4525,7 @@
       "offers": []
     },
     "https://www.komputronik.pl/product/1035773/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb.html": {
-      "lastAttempt": 1795969692,
+      "lastAttempt": 1795992081,
       "status": 403,
       "error": "HTTP 403",
       "code": null,
@@ -4674,7 +4674,7 @@
       ]
     },
     "https://www.komputronik.pl/product/862737/ram-goodram-irdm-32gb-2x16gb-6400mhz-ddr5-cl32-dimm-.html": {
-      "lastAttempt": 1795969698,
+      "lastAttempt": 1795992082,
       "status": 403,
       "error": "HTTP 403",
       "code": null,
@@ -5044,7 +5044,7 @@
       ]
     },
     "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m": {
-      "lastAttempt": 1795990299,
+      "lastAttempt": 1795992084,
       "status": 200,
       "error": null,
       "offers": [
@@ -5052,12 +5052,12 @@
           "shop": "Morele.net",
           "price": 369,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1795990299,
-          "observedAt": 1795990299,
+          "sourceAt": 1795992084,
+          "observedAt": 1795992084,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1795990299
+          "checkedAt": 1795992084
         }
       ]
     }
@@ -5367,6 +5367,13 @@
         "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
         "token": "79b5327fd25c84b66bf31762cf37b734a7e4a9d9e4d37273be9c386d39fce042",
         "observedMin": 1795990299
+      },
+      {
+        "t": 1795992085,
+        "v": 381.14,
+        "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
+        "token": "1bff072e608d8c9f383193337c4f2c67aae146b25037e93fd7c8415628036507",
+        "observedMin": 1795991197
       }
     ],
     "my_case": [
@@ -5536,6 +5543,13 @@
         "basis": "57f0def56c47e1a80f28baaec82565bbd700c0e11fabd8c898b9467a75dfc401",
         "token": "6246996e783ca9351853677bf6eb8ded0bb80001541b92e6599abc0ff1cdb086",
         "observedMin": 1795931940
+      },
+      {
+        "t": 1795992085,
+        "v": 10964.37,
+        "basis": "57f0def56c47e1a80f28baaec82565bbd700c0e11fabd8c898b9467a75dfc401",
+        "token": "6992a6f902398c59a03b835768146d4a6c35bf81d07aeee1a1bb7330c8e568c1",
+        "observedMin": 1795931940
       }
     ]
   },
@@ -5589,12 +5603,12 @@
     ]
   },
   "run": {
-    "at": 1795991198,
-    "attempted": 7,
-    "success": 7,
-    "status": "ok"
+    "at": 1795992085,
+    "attempted": 3,
+    "success": 1,
+    "status": "partial"
   },
-  "lastSuccess": 1795991197,
+  "lastSuccess": 1795992084,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",
