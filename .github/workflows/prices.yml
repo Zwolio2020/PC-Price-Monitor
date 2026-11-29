@@ -24,8 +24,8 @@ jobs:
           node-version: '24'
       - name: Sprawdzenie obliczeń i parserów
         run: npm test
-      - name: Jednorazowa korekta grupowania sklepów z zachowaniem archiwum
-        run: node migrate.mjs --group-fix-v2
+      - name: Akceptacja jednej oferty chłodzenia z zachowaniem historii
+        run: node migrate.mjs --single-cooler
       - name: Pobranie cen i wygenerowanie danych
         run: node collect.mjs
       - name: Zachowanie historii i publikacja danych
