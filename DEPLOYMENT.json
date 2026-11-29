@@ -1,10 +1,10 @@
 {
-  "verifiedAt": "2026-11-29T16:38:54.226Z",
+  "verifiedAt": "2026-11-29T16:46:45.222Z",
   "repository": "https://github.com/Zwolio2020/PC-Price-Monitor",
   "feed": "https://raw.githubusercontent.com/Zwolio2020/PC-Price-Monitor/main/public",
   "testedSourceCommit": "6ee69e9d36602fb2afb2eead0fed98c44dfb0368",
   "method": "mean-group-min-v2-exact-shop-names",
-  "testsPassed": 27,
+  "testsPassed": 30,
   "workflowRuns": [
     {
       "id": 46284158599,
@@ -15,6 +15,11 @@
       "id": 46284926429,
       "trigger": "workflow_dispatch",
       "conclusion": "success"
+    },
+    {
+      "id": 46285723212,
+      "trigger": "workflow_dispatch",
+      "conclusion": "success"
     }
   ],
   "schedule": {
@@ -22,12 +27,17 @@
     "firstScheduledRunObserved": false,
     "guaranteed": false
   },
-  "myParts": 7,
+  "myParts": 8,
   "marketCategories": 8,
   "kwgtV8Connected": false,
   "androidTested": false,
   "missing": [
-    "Two KWGT v8 files",
-    "Second currently available cooler retailer accessible from cloud"
-  ]
+    "Two KWGT v8 files"
+  ],
+  "coolerPolicy": {
+    "shop": "FoxKomputer",
+    "minimumGroups": 1,
+    "label": "1 sklep • FoxKomputer",
+    "explicitlyApproved": true
+  }
 }

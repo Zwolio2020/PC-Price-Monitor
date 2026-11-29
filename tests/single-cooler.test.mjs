@@ -19,7 +19,7 @@ test('eight-part total accepts only Fox cooler, labels it and disappears if that
  for(const key of my){const shops=key==='cooler'?['FoxKomputer']:['A','B','C'];c.parts[key]={priceKey:key,name:key};c.products[key]={minGroups:key==='cooler'?1:3,sources:shops.map(shop=>({shop,url:'https://example.test/'+key+'/'+shop,staleSeconds:7200}))};
   for(const source of c.products[key].sources)state.sources[source.url]={offers:[{shop:source.shop,price:key==='cooler'?219.99:100,sourceAt:t,checkedAt:t}]};
  }
- state.sources['https://unused-hard.test']={offers:[{shop:'Hard-PC',price:1,sourceAt:t,checkedAt:t}]};
- let items=snapshot(c,state,t),data=payload(c,state,items,t);assert.equal(data.my_total_price,919.99);assert.equal(data.my_cooler_price,219.99);assert.equal(data.my_cooler_coverage,'1 sklep • FoxKomputer');assert.ok(data.my_total_coverage.includes('8/8 części'));assert.ok(data.my_total_coverage.includes('chłodzenie: 1 sklep'));
+ state.sources['https://unused-hard.test']={error:'HTTP 403',offers:[{shop:'Hard-PC',price:1,sourceAt:t,checkedAt:t}]};
+ let items=snapshot(c,state,t),data=payload(c,state,items,t);assert.equal(data.my_total_price,919.99);assert.equal(data.my_cooler_price,219.99);assert.equal(data.my_cooler_coverage,'1 sklep • FoxKomputer');assert.ok(data.my_total_coverage.includes('8/8 części'));assert.ok(data.my_total_coverage.includes('chłodzenie: 1 sklep'));assert.notEqual(data.collector_status,'partial');
  state.sources[c.products.cooler.sources[0].url]={error:'HTTP 503',lastAttempt:t+1};items=snapshot(c,state,t+1);data=payload(c,state,items,t+1);assert.equal(data.my_cooler_valid,0);assert.equal(data.my_total_valid,0);
 });

@@ -4,21 +4,21 @@ Zbieranie polskich cen dla widżetów MY PC i PC MARKET, bez płatnego API. Paki
 
 ## Co zostało uruchomione
 
-Rzeczywisty odczyt 53 adresów dla 39 dokładnych modeli. Lokalny test dawał 8/8 części, ale pierwszy przebieg na GitHubie ujawnił dodatkowe blokady HTTP 403 Komputronika i Hard-PC. W chmurze dostępnych jest 7/8 części MY PC i osiem indeksów PC MARKET. Chłodzenie ma jedną dostępną ofertę FoxKomputer, więc średnia i suma zestawu są ukryte. Nie obniżamy wymaganego pokrycia do jednej oferty. Źródła, błędy oraz wybrane oferty są w `public/source-status.json`. Bieżący stan może się zmieniać; ten opis dotyczy weryfikacji z 29.11.2026.
+W chmurze dostępnych jest 8/8 części MY PC, suma zestawu i osiem indeksów PC MARKET. Zgodnie ze zgodą użytkownika z 29.11.2026 chłodzenie korzysta wyłącznie z jednej oferty FoxKomputer; jest oznaczone jako cena jednego sklepu, a nie średnia wielu sprzedawców. Po wyłączeniu Hard-PC aktywna konfiguracja obejmuje 52 adresy dla 39 modeli. Źródła, błędy oraz wybrane oferty są w `public/source-status.json`. Dostępność danych może się zmieniać; nie ukrywamy błędów źródeł.
 
-Bezpośrednie źródła: Morele, Komputronik, Hard-PC, FoxKomputer, CTI Store. CenyPC dostarcza oferty wielu sklepów, w tym x-kom; pochodzenie pośrednie jest jawnie oznaczone `via: CenyPC`. Nie obchodzimy blokad x-kom. KR System potwierdza specyfikację zestawu 81267; ceny gotowego zestawu nie dodajemy do sumy części. Ceneo i Skąpiec nie są podłączone: nie mamy działającego dostępu partnerskiego i nie udajemy takiej integracji.
+Bezpośrednie źródła: Morele, Komputronik, FoxKomputer i CTI Store; Komputronik blokuje odczyt z serwera GitHuba, więc jego oferty są wówczas brane z CenyPC. Porównywarka dostarcza oferty wielu sklepów, w tym x-kom; pochodzenie pośrednie jest jawnie oznaczone `via: CenyPC`. Nie obchodzimy blokad. KR System potwierdza specyfikację zestawu 81267; ceny gotowego zestawu nie dodajemy do sumy części. Ceneo i Skąpiec nie są podłączone: nie mamy działającego dostępu partnerskiego i nie udajemy takiej integracji.
 
 Hard-PC: porównujemy cenę widoczną z JSON-LD i sprawdzamy EAN oraz dostępność. Jego stare pole microdata `priceValidUntil=2021` nie datuje tego odczytu. Datą obserwacji strony sklepu jest rzeczywista chwila pobrania, nie data ostatniej zmiany ceny.
 
 ## Metoda i historia
 
-Cena modelu to średnia arytmetyczna najniższych ofert w grupach sklepów. Jedna oferta lub grupa nie dostaje dodatkowej wagi dlatego, że występuje bezpośrednio i w porównywarce. Łączymy Media Expert/Avans/Electro, x-kom/al.to/Neonet, EURO/OleOle oraz Alsen/Kakto. Wymagamy co najmniej trzech grup, a dla dokładnego chłodzenia i zasilacza dwóch. Bez dostawy, kuponów, rat, ofert używanych, Amazon i Allegro.
+Cena modelu to średnia arytmetyczna najniższych ofert w grupach sklepów. Jedna oferta lub grupa nie dostaje dodatkowej wagi dlatego, że występuje bezpośrednio i w porównywarce. Łączymy Media Expert/Avans/Electro, x-kom/al.to/Neonet, EURO/OleOle oraz Alsen/Kakto. Wymagamy co najmniej trzech grup, dla zasilacza dwóch, a dla chłodzenia wyłącznie jednej zweryfikowanej oferty FoxKomputer. Wyjątek chłodzenia jest jawny w polach pokrycia i etykiecie podstawy ceny; suma również go wskazuje. Bez dostawy, kuponów, rat, ofert używanych, Amazon i Allegro.
 
 Indeksy opierają się na stałych 31 modelach: po cztery na kategorię, poza DDR5, gdzie są trzy. Wagi modeli są równe. Indeks 100 to początek tej historii; nie jest średnią ceną dowolnego produktu w Polsce. Jest to przekrój wielu sklepów, nie komplet całego rynku.
 
 Nowa metoda średniej ma nową historię `state.json`. Nie mieszamy jej ze starszą historią median v3/v4 ani z danymi demonstracyjnymi. Przy zwykłej aktualizacji kodu zachowaj własny `state.json` i odpowiadającą mu konfigurację. Zmiana koszyka lub metody jest wykrywana podpisem i wymaga świadomego rozpoczęcia nowej historii.
 
-Korekta z 29.11.2026: nazwy grup sklepów są dopasowywane w całości. FoxKomputer nie jest x-komem. Jawna migracja `node migrate.mjs --group-fix-v2` zachowuje surowe odczyty i archiwizuje stare obliczenia, a nowe szeregi oraz bazy indeksów rozpoczyna bez mieszania z błędnym grupowaniem. Migracja jest wykonywana przez harmonogram i odmawia akceptowania innych zmian koszyka.
+Korekta z 29.11.2026: nazwy grup sklepów są dopasowywane w całości. FoxKomputer nie jest x-komem. Wykonana migracja `node migrate.mjs --group-fix-v2` zachowała surowe odczyty i zarchiwizowała stare obliczenia poza aktywną historią. Kolejna jawna migracja `node migrate.mjs --single-cooler`, wykonywana przez harmonogram, dopuszcza wyłącznie zatwierdzoną zmianę źródła chłodzenia i zachowuje historie pozostałych części oraz indeksów. Odmawia akceptowania innych zmian koszyka.
 
 Zakresy: 1H, 1D, 7D, 1M=30 dni, 6M=180 dni do ostatniego rzeczywistego pomiaru. Brak bazy oznacza `brak historii`. Zmiana zestawu grup sklepów między bazą a końcem również ukrywa procent jako nieporównywalny. Zielony to spadek, czerwony wzrost, szary brak porównywalnej historii lub zero.
 
@@ -63,7 +63,7 @@ Format `data.json` zachowuje starsze pola `my_cpu_value`, `my_cpu_7D_pct`, `my_c
 
 ## Wyniki testów i granice
 
-27 testów przechodzi: średnia, duplikaty grup, niezależność FoxKomputer, brak źródła i produktu, waluty, EAN/MPN, sprzedawca marketplace, warianty ProductGroup, wygasła cena, restart, baza godzinowa, zgodność zakresu PNG, awaria, bezpieczna migracja i ochrona historii przed zmianą metody. Daty i ceny syntetyczne używane są tylko w tymczasowych katalogach testowych.
+30 testów przechodzi: średnia, duplikaty grup, niezależność FoxKomputer, brak źródła i produktu, waluty, EAN/MPN, sprzedawca marketplace, warianty ProductGroup, wygasła cena, restart, baza godzinowa, zgodność zakresu PNG, awaria, bezpieczne migracje, zachowanie historii przy wyjątku chłodzenia, pełna suma i wykluczenie nieaktywnych źródeł ze stanu aktualizacji. Daty i ceny syntetyczne używane są tylko w tymczasowych katalogach testowych.
 
 Dwa ręczne przebiegi zakończyły się sukcesem; drugi [46284926429](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46284926429) potwierdził 27 testów i bezpieczną migrację. Pierwszego przebiegu wyzwolonego samym harmonogramem jeszcze nie zaobserwowano. Pierwszy przebieg chmurowy [46284158599](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46284158599) przeszedł testy, pobranie i publikację. Publiczny JSON oraz pięć obrazów obejmujących różne części i wszystkie okresy dają HTTP 200; PNG zweryfikowano przez CRC i rozpakowanie obrazu. Wynik źródeł jest częściowy, zgodnie z opisem powyżej. Nie połączono jeszcze v8 ani nie wykonano testu w Androidzie. To początek prawdziwej historii, a nie gotowa historia 7D/1M/6M.
 
