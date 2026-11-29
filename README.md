@@ -59,6 +59,8 @@ To szablon adresu. Uruchomione repozytorium to [Zwolio2020/PC-Price-Monitor](htt
 
 Odczytano rzeczywiste MyPC-v8.kwgt i PCMarket-v8.kwgt użytkownika. Warianty MyPC-v8-online.kwgt i PCMarket-v8-online.kwgt zachowują format KWGT 3.82 (release 382619510, version 18), rozmiar 600×600, wszystkie elementy wizualne i układ v8. Zachowano oryginalne miniatury. Usunięto zbędne dosłowne znaki ukośnika przed cudzysłowami w formułach i dopasowano nazwy kategorii do danych.
 
+Okresy wyróżniono osobnymi fioletowymi tłami: aktywny jasnofioletowy z ciemnym napisem, pozostałe ciemnofioletowe; wybór części/kategorii pozostał niebieski.
+
 Dotyk przycisków przeniesiono z napisów na osobne przezroczyste prostokąty nad całą zawartością: zakładki 220×40, okresy 88×26, kategorie 88×24, okna historii 110×24 jednostki Kustom. Prostokąty kategorii, okresów i okien mają zerowe wymiary na stronie specyfikacji; nie przechwytują jej dotknięć. Pola sąsiednich przycisków nie nachodzą na siebie w sprawdzonym modelu geometrii. Rozmiar w dp zależy od skali i launchera; wygodę dotyku trzeba potwierdzić na telefonie.
 
 Widżety pobierają bezpośrednio przez wg(URL,json,path) pliki kwgt-my.json i kwgt-market.json z public/. Nie przenoszą dużego surowego JSON przez tekstową globalną. Adres jest już wpisany w globalnej feed. MacroDroid nie jest potrzebny, nie został skonfigurowany i nie jest wymagany do uruchomienia tego wariantu.
@@ -71,9 +73,9 @@ Na telefonie: skopiuj oba pliki .kwgt do Pobrane albo Kustom/widgets. Dodaj KWGT
 
 ## Wyniki testów i granice
 
-32 testy Node obejmują parsery, średnie grup sklepów, błędy źródeł, zgodność modeli, historię i migracje, daty procentów, restart oraz eksport trzech okien v8. Lokalny sprawdzacz używanego podzbioru formuł wykonał 1 662 750 ocen dla wszystkich stron, części/kategorii, okresów, okien i wyborów punktu. To kontrola składni i powiązań z JSON, nie wykonanie w silniku KWGT.
+32 testy Node obejmują parsery, średnie grup sklepów, błędy źródeł, zgodność modeli, historię i migracje, daty procentów, restart oraz eksport trzech okien v8. Lokalny sprawdzacz używanego podzbioru formuł wykonał 1 701 000 ocen dla wszystkich stron, części/kategorii, okresów, okien i wyborów punktu. To kontrola składni i powiązań z JSON, nie wykonanie w silniku KWGT.
 
-Ręczne przebiegi chmurowe przeszły testy i publikację; przykład przed integracją v8: [46286053969](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46286053969). Pierwszego przebiegu wyzwolonego samym harmonogramem jeszcze nie zaobserwowano. Harmonogram 15 minut nie jest gwarancją takiego odstępu: opóźnienia GitHuba, cache Raw, cykl KWGT i uśpienie Androida mogą wydłużyć aktualizację. CenyPC ma zwykle pomiary dobowe; nie ma gwarancji gęstego wykresu 1H. Brak historii 7D/1M/6M jest poprawnym wynikiem na początku działania.
+Integrację v8 opublikował poprawny przebieg [46288084361](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46288084361); dwa natywne pliki JSON zweryfikowano przez HTTP 200 dla 17 serii. Wcześniejszy przebieg: [46286053969](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46286053969). Pierwszego przebiegu wyzwolonego samym harmonogramem jeszcze nie zaobserwowano. Harmonogram 15 minut nie jest gwarancją takiego odstępu: opóźnienia GitHuba, cache Raw, cykl KWGT i uśpienie Androida mogą wydłużyć aktualizację. CenyPC ma zwykle pomiary dobowe; nie ma gwarancji gęstego wykresu 1H. Brak historii 7D/1M/6M jest poprawnym wynikiem na początku działania.
 
 Nie wykonano importu, renderowania, dotknięć ani testu odświeżania w KWGT na Androidzie. Struktura i połączenie z publicznym JSON są sprawdzane na komputerze. Dopiero test na telefonie potwierdzi wygląd i rzeczywisty cykl odświeżania w danej konfiguracji.
 
