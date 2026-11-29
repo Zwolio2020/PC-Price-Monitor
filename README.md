@@ -4,7 +4,7 @@ Zbieranie polskich cen dla widżetów MY PC i PC MARKET, bez płatnego API. Paki
 
 ## Co zostało uruchomione
 
-Rzeczywisty odczyt 53 adresów dla 39 dokładnych modeli. Po poprawce parsera Morele 48 adresów daje poprawne dane, a pięć adresów x-kom zwraca HTTP 403. Dostępnych jest 8/8 części MY PC, ich suma i osiem indeksów PC MARKET. Źródła, błędy oraz wybrane oferty są w `public/source-status.json`. To wynik testu z tego dnia, nie gwarancja przyszłej dostępności sklepów.
+Rzeczywisty odczyt 53 adresów dla 39 dokładnych modeli. Lokalny test dawał 8/8 części, ale pierwszy przebieg na GitHubie ujawnił dodatkowe blokady HTTP 403 Komputronika i Hard-PC. W chmurze dostępnych jest 7/8 części MY PC i osiem indeksów PC MARKET. Chłodzenie ma jedną dostępną ofertę FoxKomputer, więc średnia i suma zestawu są ukryte. Nie obniżamy wymaganego pokrycia do jednej oferty. Źródła, błędy oraz wybrane oferty są w `public/source-status.json`. Bieżący stan może się zmieniać; ten opis dotyczy weryfikacji z 29.11.2026.
 
 Bezpośrednie źródła: Morele, Komputronik, Hard-PC, FoxKomputer, CTI Store. CenyPC dostarcza oferty wielu sklepów, w tym x-kom; pochodzenie pośrednie jest jawnie oznaczone `via: CenyPC`. Nie obchodzimy blokad x-kom. KR System potwierdza specyfikację zestawu 81267; ceny gotowego zestawu nie dodajemy do sumy części. Ceneo i Skąpiec nie są podłączone: nie mamy działającego dostępu partnerskiego i nie udajemy takiej integracji.
 
@@ -17,6 +17,8 @@ Cena modelu to średnia arytmetyczna najniższych ofert w grupach sklepów. Jedn
 Indeksy opierają się na stałych 31 modelach: po cztery na kategorię, poza DDR5, gdzie są trzy. Wagi modeli są równe. Indeks 100 to początek tej historii; nie jest średnią ceną dowolnego produktu w Polsce. Jest to przekrój wielu sklepów, nie komplet całego rynku.
 
 Nowa metoda średniej ma nową historię `state.json`. Nie mieszamy jej ze starszą historią median v3/v4 ani z danymi demonstracyjnymi. Przy zwykłej aktualizacji kodu zachowaj własny `state.json` i odpowiadającą mu konfigurację. Zmiana koszyka lub metody jest wykrywana podpisem i wymaga świadomego rozpoczęcia nowej historii.
+
+Korekta z 29.11.2026: nazwy grup sklepów są dopasowywane w całości. FoxKomputer nie jest x-komem. Jawna migracja `node migrate.mjs --group-fix-v2` zachowuje surowe odczyty i archiwizuje stare obliczenia, a nowe szeregi oraz bazy indeksów rozpoczyna bez mieszania z błędnym grupowaniem. Migracja jest wykonywana przez harmonogram i odmawia akceptowania innych zmian koszyka.
 
 Zakresy: 1H, 1D, 7D, 1M=30 dni, 6M=180 dni do ostatniego rzeczywistego pomiaru. Brak bazy oznacza `brak historii`. Zmiana zestawu grup sklepów między bazą a końcem również ukrywa procent jako nieporównywalny. Zielony to spadek, czerwony wzrost, szary brak porównywalnej historii lub zero.
 
@@ -51,7 +53,7 @@ Gdy repozytorium będzie publiczne, przykładowy adres bazowy danych to:
 https://raw.githubusercontent.com/NAZWA_KONTA/NAZWA_REPOZYTORIUM/main/public
 ```
 
-To szablon adresu, nie uruchomiona usługa. GitHub Raw ma własny cache, więc minuta pobrania w telefonie nie musi być minutą publikacji. Nie wpisuj adresu przykładowego do widżetu jako działającego źródła.
+To szablon adresu. Uruchomione repozytorium to [Zwolio2020/PC-Price-Monitor](https://github.com/Zwolio2020/PC-Price-Monitor), a działający adres bazowy to `https://raw.githubusercontent.com/Zwolio2020/PC-Price-Monitor/main/public`. GitHub Raw ma własny cache, więc minuta pobrania w telefonie nie musi być minutą publikacji. Nie wpisuj do widżetu adresu z przykładowymi nazwami konta i repozytorium.
 
 ## Podłączenie KWGT v8
 
@@ -61,8 +63,8 @@ Format `data.json` zachowuje starsze pola `my_cpu_value`, `my_cpu_7D_pct`, `my_c
 
 ## Wyniki testów i granice
 
-24 testy przechodzą: średnia, duplikaty grup, brak źródła i produktu, waluty, EAN/MPN, sprzedawca marketplace, warianty ProductGroup, wygasła cena, restart, baza godzinowa, zgodność zakresu PNG, awaria i ochrona historii przed zmianą metody. Daty i ceny syntetyczne używane są tylko w tymczasowych katalogach testowych.
+27 testów przechodzi: średnia, duplikaty grup, niezależność FoxKomputer, brak źródła i produktu, waluty, EAN/MPN, sprzedawca marketplace, warianty ProductGroup, wygasła cena, restart, baza godzinowa, zgodność zakresu PNG, awaria, bezpieczna migracja i ochrona historii przed zmianą metody. Daty i ceny syntetyczne używane są tylko w tymczasowych katalogach testowych.
 
-Nie uruchomiono jeszcze zadania w nowym repozytorium GitHuba, nie potwierdzono publicznego adresu danych, nie połączono v8 ani nie wykonano testu w Androidzie. Dołączone bieżące dane i PNG pochodzą z rzeczywistych odczytów; to początek historii, a nie gotowa historia 7D/1M/6M.
+Pierwszy przebieg chmurowy [46284158599](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46284158599) przeszedł testy, pobranie i publikację. Publiczny JSON oraz pięć obrazów obejmujących różne części i wszystkie okresy dają HTTP 200; PNG zweryfikowano przez CRC i rozpakowanie obrazu. Wynik źródeł jest częściowy, zgodnie z opisem powyżej. Nie połączono jeszcze v8 ani nie wykonano testu w Androidzie. To początek prawdziwej historii, a nie gotowa historia 7D/1M/6M.
 
 Dokumenty dotyczące grupowania: [historia x-kom / Neonet](https://www.x-kom.pl/kariera/historia-x-komu), [sieci Grupy AB](https://www.ab.pl/press_news_story/grupa-ab-podsumowuje-pierwszy-kwartal-2025-roku/). Pełne adresy produktów są w `config.json`.

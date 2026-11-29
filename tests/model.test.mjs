@@ -9,6 +9,7 @@ test('average is arithmetic mean of group minima, not median',()=>{
  const p=aggregate({sources,minGroups:3},states,t+1);assert.equal(p.price,276.67);assert.equal(p.groups.length,3);assert.equal(p.selected.filter(x=>x.shop==='Morele.net')[0].price,130);
 });
 test('related brands have a single group weight',()=>{assert.equal(shopGroup('x-kom'),shopGroup('Neonet'));assert.equal(shopGroup('Media Expert'),shopGroup('Avans'));assert.equal(shopGroup('RTV EURO AGD'),shopGroup('OleOle'));assert.equal(shopGroup('Alsen'),shopGroup('Kakto'))});
+test('similar substrings do not merge unrelated retailers',()=>{assert.notEqual(shopGroup('FoxKomputer'),shopGroup('x-kom'));assert.notEqual(shopGroup('Electrocity'),shopGroup('Electro'));assert.equal(shopGroup('FoxKomputer'),'foxkomputer')});
 test('no price with insufficient, stale or failed sources',()=>{
  const p={minGroups:2,sources:[{url:'a',staleSeconds:7200}]};for(const state of [{offers:[]},{offers:[{shop:'A',price:1,sourceAt:t-8000,checkedAt:t}]},{error:'503',offers:[{shop:'A',price:1,sourceAt:t,checkedAt:t}]}])assert.equal(aggregate(p,{a:state},t).valid,false);
 });
