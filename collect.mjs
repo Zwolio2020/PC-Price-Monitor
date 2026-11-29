@@ -1,5 +1,6 @@
 import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';
 import {parseSource} from './lib/providers.mjs';import {emptyState,signature,snapshot,payload,periodView,stamp} from './lib/model.mjs';import {chart} from './lib/chart.mjs';
+import {kwgtPayload} from './lib/kwgt-v8.mjs';
 const root=path.dirname(fileURLToPath(import.meta.url));
 export function nextDue(source,state){if(!state)return 0;if(state.error)return state.lastAttempt+(state.status===403||state.status===429?21600:3600);const oldest=state.offers?.length?Math.min(...state.offers.map(o=>o.sourceAt)):state.lastAttempt;return Math.max(state.lastAttempt+60,Math.min(state.lastAttempt+source.intervalSeconds,oldest+source.staleSeconds*5/6))}
 const save=(file,data)=>{fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file+'.tmp',JSON.stringify(data,null,2));fs.renameSync(file+'.tmp',file)};
@@ -28,7 +29,9 @@ export async function run({dir=root,request=fetch,force=false,clock=()=>Math.flo
   const view=periodView(state.series[id]||[],t,seconds),file=path.join(pub,'chart',id,period+'.png');fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,chart(data[id+'_valid']?state.series[id]||[]:[],view.end??t,seconds,data[id+'_valid']?view.delta:null,seconds<=3600?1800:93600));
  }
  save(path.join(pub,'source-status.json'),{generated:t,lastSuccess:stamp(state.lastSuccess),run:state.run,checks:details,models:Object.fromEntries(Object.entries(items).map(([id,p])=>[id,{valid:p.valid,price:p.price,groups:p.groups,shops:p.shops,sourceAt:p.sourceAt,selected:p.selected,errors:p.errors}]))});
- save(path.join(pub,'data.json'),data);save(statePath,state);
+ save(path.join(pub,'data.json'),data);
+ for(const group of ['my','market'])save(path.join(pub,'kwgt-'+group+'.json'),kwgtPayload(c,state,data,group));
+ save(statePath,state);
  console.log(data.status,JSON.stringify(state.run));return {state,data,items};
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))run({force:process.argv.includes('--force'),limit:process.argv.includes('--export-only')?0:Infinity}).catch(e=>{console.error(e);process.exitCode=1});

@@ -1,6 +1,6 @@
 # PC Price Monitor
 
-Zbieranie polskich cen dla widżetów MY PC i PC MARKET, bez płatnego API. Pakiet przygotowany 29.11.2026. Nie zawiera plików wyglądu KWGT v8; podłączenie ich wymaga odczytania tych konkretnych plików.
+Zbieranie polskich cen dla widżetów MY PC i PC MARKET, bez płatnego API. Pakiet przygotowany 29.11.2026. Obsługuje rzeczywiste pliki MyPC-v8.kwgt i PCMarket-v8.kwgt przez osobne pliki JSON. Importowalne wersje ONLINE są dostarczane oddzielnie.
 
 ## Co zostało uruchomione
 
@@ -8,7 +8,7 @@ W chmurze dostępnych jest 8/8 części MY PC, suma zestawu i osiem indeksów PC
 
 Bezpośrednie źródła: Morele, Komputronik, FoxKomputer i CTI Store; Komputronik blokuje odczyt z serwera GitHuba, więc jego oferty są wówczas brane z CenyPC. Porównywarka dostarcza oferty wielu sklepów, w tym x-kom; pochodzenie pośrednie jest jawnie oznaczone `via: CenyPC`. Nie obchodzimy blokad. KR System potwierdza specyfikację zestawu 81267; ceny gotowego zestawu nie dodajemy do sumy części. Ceneo i Skąpiec nie są podłączone: nie mamy działającego dostępu partnerskiego i nie udajemy takiej integracji.
 
-Hard-PC: porównujemy cenę widoczną z JSON-LD i sprawdzamy EAN oraz dostępność. Jego stare pole microdata `priceValidUntil=2021` nie datuje tego odczytu. Datą obserwacji strony sklepu jest rzeczywista chwila pobrania, nie data ostatniej zmiany ceny.
+Hard-PC nie jest aktywnym źródłem chłodzenia.
 
 ## Metoda i historia
 
@@ -57,14 +57,26 @@ To szablon adresu. Uruchomione repozytorium to [Zwolio2020/PC-Price-Monitor](htt
 
 ## Podłączenie KWGT v8
 
-Najpierw trzeba otrzymać oba pliki `.kwgt` v8 i sprawdzić nazwy ich globalnych, formuł i pól wykresu. Wygląd oraz działające przyciski mają pozostać zachowane. Nie dostarczamy przerobionej v4.1 pod nazwą v8 i nie deklarujemy, że samo `feed` wystarczy dla nieodczytanej wersji.
+Odczytano rzeczywiste MyPC-v8.kwgt i PCMarket-v8.kwgt użytkownika. Warianty MyPC-v8-online.kwgt i PCMarket-v8-online.kwgt zachowują format KWGT 3.82 (release 382619510, version 18), rozmiar 600×600, wszystkie elementy wizualne i układ v8. Zachowano oryginalne miniatury. Usunięto zbędne dosłowne znaki ukośnika przed cudzysłowami w formułach i dopasowano nazwy kategorii do danych.
 
-Format `data.json` zachowuje starsze pola `my_cpu_value`, `my_cpu_7D_pct`, `my_cpu_7D_color` i analogiczne dla pozostałych części, sumy i kategorii. Dodaje 1H, punkty, stan kolektora i oddzielne daty ostatniej próby i sukcesu. Dopasowanie do v8 i test w KWGT na Androidzie pozostają do wykonania. MacroDroid jest opcjonalny, nie został skonfigurowany na telefonie.
+Dotyk przycisków przeniesiono z napisów na osobne przezroczyste prostokąty nad całą zawartością: zakładki 220×40, okresy 88×26, kategorie 88×24, okna historii 110×24 jednostki Kustom. Prostokąty kategorii, okresów i okien mają zerowe wymiary na stronie specyfikacji; nie przechwytują jej dotknięć. Pola sąsiednich przycisków nie nachodzą na siebie w sprawdzonym modelu geometrii. Rozmiar w dp zależy od skali i launchera; wygodę dotyku trzeba potwierdzić na telefonie.
+
+Widżety pobierają bezpośrednio przez wg(URL,json,path) pliki kwgt-my.json i kwgt-market.json z public/. Nie przenoszą dużego surowego JSON przez tekstową globalną. Adres jest już wpisany w globalnej feed. MacroDroid nie jest potrzebny, nie został skonfigurowany i nie jest wymagany do uruchomienia tego wariantu.
+
+Wykres v8 ma do 15 rzeczywistych punktów. Ich poziome położenie odpowiada rzeczywistym odstępom czasu, pionowe wartościom i widocznej skali. Przy krótkiej historii wybrany punkt jest ograniczany do ostatniego dostępnego. Pełny pokazuje wybrany okres, detal jego ostatnią ćwiartkę, starsze poprzedni sąsiedni okres, a nowsze przywraca pełny bieżący. Puste miejsca nie są wypełniane. Bieżąca cena i procent dotyczą pełnego wybranego okresu także w trybie starsze/detal; etykiety osi i opis wybranego punktu dotyczą widocznego okna. Wykresy nie zawierają interpolowanych linii.
+
+W wąskiej komórce zmiany znak — oznacza brak porównywalnej historii lub aktualnej ceny; wyjaśnia to stopka. Zero i brak historii są szare. Spadek jest zielony, wzrost czerwony, wybrany punkt biały. Chłodzenie ma jawnie wskazany jeden sklep FoxKomputer. Data pod wykresem dotyczy źródłowych ofert wybranej serii; data po dotknięciu punktu dotyczy obliczonego pomiaru.
+
+Na telefonie: skopiuj oba pliki .kwgt do Pobrane albo Kustom/widgets. Dodaj KWGT 4×4 → Importuj → wybierz konkretny .kwgt → wybierz zaimportowany preset → Zapisz. Samych plików .kwgt nie rozpakowuj. Wymagane są dostęp KWGT do Internetu, działające dotknięcia i możliwość importu własnych presetów w posiadanej wersji aplikacji. Zewnętrzny ZIP z pakietem można rozpakować, ale do importu wskazuje się plik .kwgt, nie folder.
 
 ## Wyniki testów i granice
 
-30 testów przechodzi: średnia, duplikaty grup, niezależność FoxKomputer, brak źródła i produktu, waluty, EAN/MPN, sprzedawca marketplace, warianty ProductGroup, wygasła cena, restart, baza godzinowa, zgodność zakresu PNG, awaria, bezpieczne migracje, zachowanie historii przy wyjątku chłodzenia, pełna suma i wykluczenie nieaktywnych źródeł ze stanu aktualizacji. Daty i ceny syntetyczne używane są tylko w tymczasowych katalogach testowych.
+32 testy Node obejmują parsery, średnie grup sklepów, błędy źródeł, zgodność modeli, historię i migracje, daty procentów, restart oraz eksport trzech okien v8. Lokalny sprawdzacz używanego podzbioru formuł wykonał 1 662 750 ocen dla wszystkich stron, części/kategorii, okresów, okien i wyborów punktu. To kontrola składni i powiązań z JSON, nie wykonanie w silniku KWGT.
 
-Dwa ręczne przebiegi zakończyły się sukcesem; drugi [46284926429](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46284926429) potwierdził 27 testów i bezpieczną migrację. Pierwszego przebiegu wyzwolonego samym harmonogramem jeszcze nie zaobserwowano. Pierwszy przebieg chmurowy [46284158599](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46284158599) przeszedł testy, pobranie i publikację. Publiczny JSON oraz pięć obrazów obejmujących różne części i wszystkie okresy dają HTTP 200; PNG zweryfikowano przez CRC i rozpakowanie obrazu. Wynik źródeł jest częściowy, zgodnie z opisem powyżej. Nie połączono jeszcze v8 ani nie wykonano testu w Androidzie. To początek prawdziwej historii, a nie gotowa historia 7D/1M/6M.
+Ręczne przebiegi chmurowe przeszły testy i publikację; przykład przed integracją v8: [46286053969](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46286053969). Pierwszego przebiegu wyzwolonego samym harmonogramem jeszcze nie zaobserwowano. Harmonogram 15 minut nie jest gwarancją takiego odstępu: opóźnienia GitHuba, cache Raw, cykl KWGT i uśpienie Androida mogą wydłużyć aktualizację. CenyPC ma zwykle pomiary dobowe; nie ma gwarancji gęstego wykresu 1H. Brak historii 7D/1M/6M jest poprawnym wynikiem na początku działania.
+
+Nie wykonano importu, renderowania, dotknięć ani testu odświeżania w KWGT na Androidzie. Struktura i połączenie z publicznym JSON są sprawdzane na komputerze. Dopiero test na telefonie potwierdzi wygląd i rzeczywisty cykl odświeżania w danej konfiguracji.
+
+Dokumentacja formuł: [WG](https://docs.kustom.rocks/docs/reference/functions/wg/), [TC](https://docs.kustom.rocks/docs/reference/functions/tc/), [MU](https://docs.kustom.rocks/docs/reference/functions/mu/).
 
 Dokumenty dotyczące grupowania: [historia x-kom / Neonet](https://www.x-kom.pl/kariera/historia-x-komu), [sieci Grupy AB](https://www.ab.pl/press_news_story/grupa-ab-podsumowuje-pierwszy-kwartal-2025-roku/). Pełne adresy produktów są w `config.json`.
