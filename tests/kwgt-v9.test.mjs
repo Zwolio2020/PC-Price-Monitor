@@ -1,0 +1,26 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {bucketStart,shiftBucket,intervalWindow,intervalPayload,segmentPaths,INTERVALS} from '../lib/kwgt-v9.mjs';
+const sec=s=>Date.parse(s)/1000;
+test('native line polygons are green on decrease, red on increase, gray unchanged; never bridge a missing bucket or changed basis',()=>{
+ const points=[{slot:0,v:100,basis:'a'},{slot:1,v:90,basis:'a'},{slot:2,v:95,basis:'a'},{slot:3,v:95,basis:'a'},{slot:5,v:90,basis:'a'},{slot:6,v:80,basis:'b'}],paths=segmentPaths(points,70,110);
+ for(const kind of ['down','up','flat']){assert.equal((paths[kind].match(/Z/g)||[]).length,1);assert.match(paths[kind],/^M[-\d.]+ [-\d.]+L/);}
+ assert.deepEqual(segmentPaths([points[0]],70,110),{down:'M0 0',up:'M0 0',flat:'M0 0'});
+});
+test('Warsaw calendar buckets respect DST, Monday weeks, varying month lengths',()=>{
+ const spring=bucketStart(sec('2026-03-29T12:00Z'),'1D');assert.equal(new Date(spring*1000).toISOString(),'2026-03-28T23:00:00.000Z');assert.equal(shiftBucket(spring,'1D',1)-spring,23*3600);
+ const fall=bucketStart(sec('2026-10-25T12:00Z'),'1D');assert.equal(shiftBucket(fall,'1D',1)-fall,25*3600);
+ assert.equal(new Date(bucketStart(sec('2026-11-29T20:00Z'),'7D')*1000).toISOString(),'2026-11-22T23:00:00.000Z');
+ assert.equal(new Date(shiftBucket(bucketStart(sec('2026-03-20T12:00Z'),'1M'),'1M',-1)*1000).toISOString(),'2026-01-31T23:00:00.000Z');
+ const hour1=bucketStart(sec('2026-10-25T00:30Z'),'1H'),hour2=bucketStart(sec('2026-10-25T01:30Z'),'1H');assert.notEqual(hour1,hour2);
+});
+test('one last real observation per bucket, no invented empty days, current point may update, older pages do not overlap',()=>{
+ const now=sec('2026-11-30T12:00Z'),series=[{t:now-4*86400,v:100,basis:'a'},{t:now-4*86400+3600,v:99,basis:'a'},{t:now-2*86400,v:98,basis:'a'},{t:now,v:97,basis:'a'},{t:now+1,v:1,basis:'a'}];
+ const v=intervalWindow(series,now,'1D');assert.equal(v.points.length,3);assert.equal(v.points[0].v,99);assert.equal(v.points.at(-1).v,97);assert.deepEqual(v.points.map(p=>p.slot),[10,12,14]);assert.equal(v.delta,100*(97/99-1));
+ assert.equal(intervalWindow(series,now,'1D',1).points.length,0);assert.equal(intervalWindow(series,now,'1D',0).start,intervalWindow(series,now,'1D',1).finish);
+ assert.equal(intervalWindow([...series,{t:now-1,v:1,basis:'b'}].filter(p=>p.t!==now),now,'1D').delta,null);
+});
+test('monthly chart never pads history and v9 feed preserves raw series, exposes all selectors and fixed frame fields',()=>{
+ const t=sec('2026-11-30T12:00Z'),c={my:['cpu'],categories:{ram4:{members:['x']}}},state={series:{my_cpu:[{t,v:100,basis:'a'}],my_total:[{t,v:100,basis:'a'}],market_ram4:[{t,v:100,basis:'a'}]}},before=structuredClone(state),data={generated:t,my_cpu_valid:1,my_cpu_value:'100 zł',my_cpu_observed:'date',my_total_valid:1,my_total_value:'100 zł',market_ram4_valid:1,market_ram4_value:'100 pkt'};
+ for(const group of ['my','market']){const out=intervalPayload(c,state,data,group);assert.equal(out.feed_version,9);for(const item of group==='my'?['cpu','total']:['ram4'])for(const interval of INTERVALS)for(let w=0;w<3;w++){const f=out[item+'_'+interval+'_w'+w].split('|');assert.equal(f.length,70);assert.equal(+f[5],w===0?1:0);if(w===0){assert.equal(f[2],'—');assert.equal(f[18],'1');assert.match(f[64],/Bieżący/);}for(let i=0;i<15;i++){assert.ok(+f[18+i*3]>=0&&+f[18+i*3]<=1);assert.ok(+f[19+i*3]>=0&&+f[19+i*3]<=1);}}}
+ assert.deepEqual(state,before);
+});

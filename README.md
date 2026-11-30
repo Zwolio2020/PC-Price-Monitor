@@ -4,7 +4,7 @@ Zbieranie polskich cen dla widżetów MY PC i PC MARKET, bez płatnego API. Paki
 
 ## Co zostało uruchomione
 
-W chmurze dostępnych jest 8/8 części MY PC, suma zestawu i osiem indeksów PC MARKET. Zgodnie ze zgodą użytkownika z 29.11.2026 chłodzenie korzysta wyłącznie z jednej oferty FoxKomputer; jest oznaczone jako cena jednego sklepu, a nie średnia wielu sprzedawców. Po wyłączeniu Hard-PC aktywna konfiguracja obejmuje 52 adresy dla 39 modeli. Źródła, błędy oraz wybrane oferty są w `public/source-status.json`. Dostępność danych może się zmieniać; nie ukrywamy błędów źródeł.
+W chmurze dostępnych jest 8/8 części MY PC, suma zestawu i osiem indeksów PC MARKET. Zgodnie ze zgodą użytkownika z 29.11.2026 chłodzenie korzysta wyłącznie z jednej oferty FoxKomputer; jest oznaczone jako cena jednego sklepu, a nie średnia wielu sprzedawców. Po wyłączeniu Hard-PC aktywna konfiguracja obejmuje 141 unikalnych adresów dla 128 modeli (120 PC MARKET + 8 MY PC). Źródła, błędy oraz wybrane oferty są w `public/source-status.json`. Dostępność danych może się zmieniać; nie ukrywamy błędów źródeł.
 
 Bezpośrednie źródła: Morele, Komputronik, FoxKomputer i CTI Store; Komputronik blokuje odczyt z serwera GitHuba, więc jego oferty są wówczas brane z CenyPC. Porównywarka dostarcza oferty wielu sklepów, w tym x-kom; pochodzenie pośrednie jest jawnie oznaczone `via: CenyPC`. Nie obchodzimy blokad. KR System potwierdza specyfikację zestawu 81267; ceny gotowego zestawu nie dodajemy do sumy części. Ceneo i Skąpiec nie są podłączone: nie mamy działającego dostępu partnerskiego i nie udajemy takiej integracji.
 
@@ -14,7 +14,7 @@ Hard-PC nie jest aktywnym źródłem chłodzenia.
 
 Cena modelu to średnia arytmetyczna najniższych ofert w grupach sklepów. Jedna oferta lub grupa nie dostaje dodatkowej wagi dlatego, że występuje bezpośrednio i w porównywarce. Łączymy Media Expert/Avans/Electro, x-kom/al.to/Neonet, EURO/OleOle oraz Alsen/Kakto. Wymagamy co najmniej trzech grup, dla zasilacza dwóch, a dla chłodzenia wyłącznie jednej zweryfikowanej oferty FoxKomputer. Wyjątek chłodzenia jest jawny w polach pokrycia i etykiecie podstawy ceny; suma również go wskazuje. Bez dostawy, kuponów, rat, ofert używanych, Amazon i Allegro.
 
-Indeksy opierają się na stałych 31 modelach: po cztery na kategorię, poza DDR5, gdzie są trzy. Wagi modeli są równe. Indeks 100 to początek tej historii; nie jest średnią ceną dowolnego produktu w Polsce. Jest to przekrój wielu sklepów, nie komplet całego rynku.
+Od 30.11.2026 indeksy opierają się na stałych 120 modelach: po 15 na każdą z ośmiu kategorii. Lista i ślad weryfikacji są w `research/market120.csv` oraz `research/market120-validation.json`. Dodatkowe 89 modeli mają potwierdzone identyfikatory MPN/EAN, aktualne oferty PLN i minimum trzy grupy sklepów. Każda kategoria obejmuje pięć modeli w dolnej, środkowej i górnej części cen wybranego koszyka podczas weryfikacji. To względne warstwy cenowe, nie wagi sprzedaży ani twierdzenie o reprezentatywności całego rynku. Wagi modeli są równe. Indeks 100 to początek tej historii; nie jest średnią ceną dowolnego produktu w Polsce. Jest to przekrój wielu sklepów, nie komplet całego rynku.
 
 Nowa metoda średniej ma nową historię `state.json`. Nie mieszamy jej ze starszą historią median v3/v4 ani z danymi demonstracyjnymi. Przy zwykłej aktualizacji kodu zachowaj własny `state.json` i odpowiadającą mu konfigurację. Zmiana koszyka lub metody jest wykrywana podpisem i wymaga świadomego rozpoczęcia nowej historii.
 
@@ -101,3 +101,20 @@ W GitHubie te przebiegi mają techniczny typ workflow_dispatch i mogą być opis
 Osobny token jest ograniczony do repozytorium PC-Price-Monitor, z Actions: read/write i wymaganym Metadata: read. Zapisano go wyłącznie w panelu cron-job.org, bez kopiowania do kodu, paczki lub czatu. Wygasa 27.02.2027; przed tą datą trzeba go odnowić w GitHubie i podmienić w panelu cron-job.org. Odwołanie tokenu lub jego wygaśnięcie zatrzyma zewnętrzne uruchamianie. Szablon job-template.json celowo jest wyłączony i ma wyłącznie znacznik zastępczy tokenu.
 
 Automatyzacja nie gwarantuje zmiany cen przy każdym przebiegu, dostępności wszystkich sklepów ani odświeżenia telefonu w tej samej sekundzie. Porównywarka nadal dostarcza zwykle obserwacje dobowe. Blokady źródeł, cache i uśpienie Androida zachowują dotychczasowe ograniczenia. Nie zmieniono metody cen ani historii.
+
+
+## Wydanie v9 i koszyk 120 modeli — 30.11.2026
+
+Migracja `node migrate-market120.mjs` akceptuje tylko dokładnie rozpoznane rozszerzenie 31 → 120 modeli. Archiwizuje bieżący stan jako `archive/before-market120-state.json`, usuwa wyłącznie aktywne serie i bazy PC MARKET, zachowuje wszystkie punkty MY PC oraz surowe odczyty. MY PC, jego modele i wyjątek chłodzenia FoxKomputer pozostają bez zmian. Nowe indeksy startują od 100 po uzyskaniu kompletu 15 modeli. Nie łączymy starych indeksów 31 modeli z nowymi. Zwykły restart nie powtarza migracji.
+
+Nowe widżety korzystają z `public/kwgt-v9-my.json` i `public/kwgt-v9-market.json`. Pozostawiono stare pliki v8.2, aby dotychczasowe widżety działały podczas zmiany. Nowy układ wymaga importu nowych plików .kwgt.
+
+Przyciski 1H / 1D / 7D / 1 MIES. oznaczają odstęp między punktami: godzina, dzień kalendarzowy, tydzień od poniedziałku, miesiąc kalendarzowy, w strefie Europe/Warsaw. Bierzemy ostatni rzeczywisty pomiar w każdym przedziale. Bieżący przedział jest otwarty: jego jeden punkt aktualizuje się do ostatniej obserwacji, aż przedział się zakończy. Brak pomiaru pozostaje luką, bez powielania ceny. Okno obejmuje 15 kolejnych przedziałów; Starsze pokazuje poprzednie 15, maksymalnie dwa starsze okna. Historia pozostaje przechowywana 190 dni, więc widok miesięczny ma najwyżej około siedmiu miesięcy danych.
+
+Procent na wykresie porównuje pierwszy i ostatni dostępny punkt widocznego okna, pod warunkiem tej samej bazy sklepów. Procenty na liście nadal oznaczają zmianę 7D. Zielona linia oznacza spadek ceny między dwoma punktami, czerwona wzrost, szara brak zmiany. Linie powstają tylko między sąsiednimi przedziałami o tej samej bazie sklepów. Zmiana bazy lub brak przedziału przerywa linię; sam odcinek nie jest dodatkowym pomiarem. Przy jednym punkcie nie ma odcinka.
+
+Linie są natywnymi ścieżkami PATH w ShapeModule, z viewportem 100×100 opisanym w [dokumentacji Kustom](https://docs.kustom.rocks/docs/reference/svgpaths/). Nie są pobieranymi obrazkami; formularze graficzne korzystają z dwóch współdzielonych odczytów JSON. Motyw wybrany przez użytkownika: czerń i zielone akcenty. Duże obszary dotyku i rozdzielone pola ceny, procentu, dat oraz osi sprawdzono w modelu geometrii. Ich wielkość w dp i opóźnienie zależą od skali KWGT, launchera i Androida.
+
+Częstotliwość pozyskania danych nie zmienia się przez zwiększenie koszyka: harmonogram uruchamia skrypt co 15 minut; bezpośrednie sklepy MY PC są odczytywane zgodnie z ich interwałem, CenyPC aktualizuje oferty zwykle raz dziennie. W PC MARKET brak nowego godzinowego pomiaru jest oczekiwany, gdy źródło nie ma nowszej obserwacji. Nie tworzymy godzinowych kopii danych dziennych.
+
+Weryfikacja: 41 testów Node (w tym DST, zmienne długości miesięcy, wybór ostatniego punktu, luki, kolory odcinków, zachowanie MY PC podczas migracji). Lokalny sprawdzacz podzbioru formuł v9 przeszedł 1 261 440 ocen i 70 380 rozwiązań akcji. Testy i podglądy na komputerze nie zastępują importu, renderowania i dotyku w KWGT AOSP 3.82 na fizycznym Androidzie. Nie wykonano natywnego testu Android.

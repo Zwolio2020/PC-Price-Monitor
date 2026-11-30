@@ -22,8 +22,8 @@ jobs:
           node-version: '24'
       - name: Sprawdzenie obliczeń i parserów
         run: npm test
-      - name: Akceptacja jednej oferty chłodzenia z zachowaniem historii
-        run: node migrate.mjs --single-cooler
+      - name: Rozszerzenie wyłącznie rynku do 120 modeli z zachowaniem MY PC
+        run: node migrate-market120.mjs
       - name: Pobranie cen i wygenerowanie danych
         run: node collect.mjs
       - name: Zachowanie historii i publikacja danych
