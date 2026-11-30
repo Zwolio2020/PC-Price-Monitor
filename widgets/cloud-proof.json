@@ -1,0 +1,68 @@
+{
+  "verifiedAt": "2026-11-30T15:15:04.141Z",
+  "codeCommit": "4a3231f72de8cde92371e12074b94a782238e3a4",
+  "dataCommit": "24a1fcfc4e52aa27d6f8f9948cefaf176081cdc8",
+  "run": {
+    "id": 46447372893,
+    "url": "https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46447372893",
+    "status": "completed",
+    "conclusion": "success",
+    "createdAt": "2026-11-30T15:11:14Z"
+  },
+  "models": 120,
+  "perCategory": 15,
+  "uniqueSourceUrls": 141,
+  "myHistoryPreserved": {
+    "my_cpu": 42,
+    "my_gpu": 44,
+    "my_ram": 44,
+    "my_board": 42,
+    "my_ssd": 44,
+    "my_psu": 45,
+    "my_case": 2,
+    "my_cooler": 43,
+    "my_total": 44
+  },
+  "marketSeries": {
+    "ram4": 1,
+    "ram5": 1,
+    "gpuamd": 1,
+    "gpunv": 1,
+    "cpuamd": 1,
+    "cpuintel": 1,
+    "ssd": 1,
+    "boards": 1
+  },
+  "runSummary": {
+    "at": 1796051630,
+    "attempted": 89,
+    "success": 89,
+    "status": "ok"
+  },
+  "myTotal": "10 984,45 zł",
+  "generated": 1796051630,
+  "feeds": {
+    "myBytes": 72250,
+    "marketBytes": 53927
+  },
+  "nativeAndroidTest": false,
+  "phoneUrls": {
+    "checkedAt": "2026-11-30T15:16:31.130Z",
+    "results": [
+      {
+        "group": "my",
+        "url": "https://raw.githubusercontent.com/Zwolio2020/PC-Price-Monitor/main/public/kwgt-v9-my.json?tick=20261130161",
+        "status": 200,
+        "generated": 1796051630,
+        "bytes": 74343
+      },
+      {
+        "group": "market",
+        "url": "https://raw.githubusercontent.com/Zwolio2020/PC-Price-Monitor/main/public/kwgt-v9-market.json?tick=20261130161",
+        "status": 200,
+        "generated": 1796051630,
+        "bytes": 55206
+      }
+    ]
+  }
+}

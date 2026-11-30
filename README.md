@@ -18,9 +18,9 @@ Od 30.11.2026 indeksy opierają się na stałych 120 modelach: po 15 na każdą 
 
 Nowa metoda średniej ma nową historię `state.json`. Nie mieszamy jej ze starszą historią median v3/v4 ani z danymi demonstracyjnymi. Przy zwykłej aktualizacji kodu zachowaj własny `state.json` i odpowiadającą mu konfigurację. Zmiana koszyka lub metody jest wykrywana podpisem i wymaga świadomego rozpoczęcia nowej historii.
 
-Korekta z 29.11.2026: nazwy grup sklepów są dopasowywane w całości. FoxKomputer nie jest x-komem. Wykonana migracja `node migrate.mjs --group-fix-v2` zachowała surowe odczyty i zarchiwizowała stare obliczenia poza aktywną historią. Kolejna jawna migracja `node migrate.mjs --single-cooler`, wykonywana przez harmonogram, dopuszcza wyłącznie zatwierdzoną zmianę źródła chłodzenia i zachowuje historie pozostałych części oraz indeksów. Odmawia akceptowania innych zmian koszyka.
+Korekta z 29.11.2026: nazwy grup sklepów są dopasowywane w całości. FoxKomputer nie jest x-komem. Wykonana migracja `node migrate.mjs --group-fix-v2` zachowała surowe odczyty i zarchiwizowała stare obliczenia poza aktywną historią. Kolejna jawna migracja `node migrate.mjs --single-cooler`, wykonana przy wcześniejszym wdrożeniu, dopuszcza wyłącznie zatwierdzoną zmianę źródła chłodzenia i zachowuje historie pozostałych części oraz indeksów. Odmawia akceptowania innych zmian koszyka.
 
-Zakresy: 1H, 1D, 7D, 1M=30 dni, 6M=180 dni do ostatniego rzeczywistego pomiaru. Brak bazy oznacza `brak historii`. Zmiana zestawu grup sklepów między bazą a końcem również ukrywa procent jako nieporównywalny. Zielony to spadek, czerwony wzrost, szary brak porównywalnej historii lub zero.
+Wersja v8.2 (zgodność wsteczna): zakresy 1H, 1D, 7D, 1M=30 dni, 6M=180 dni do ostatniego rzeczywistego pomiaru. Brak bazy oznacza `brak historii`. Zmiana zestawu grup sklepów między bazą a końcem również ukrywa procent jako nieporównywalny. Zielony to spadek, czerwony wzrost, szary brak porównywalnej historii lub zero.
 
 `public/data.json` zawiera ceny, procenty, daty, wskaźniki braków oraz maksymalnie 60 rzeczywistych punktów na serię i okres. Redukcja punktów zachowuje końce i minimum/maksimum, bez interpolowania nowych pomiarów. Pliki PNG są w `public/chart/<seria>/<okres>.png`. Linie nie łączą luk ponad 30 minut w 1H i 26 godzin w dłuższych okresach ani punktów o różnych grupach ofert. Oryginalne, nieredukowane pomiary są w `state.json` i są przechowywane przez 190 dni.
 
@@ -117,4 +117,11 @@ Linie są natywnymi ścieżkami PATH w ShapeModule, z viewportem 100×100 opisan
 
 Częstotliwość pozyskania danych nie zmienia się przez zwiększenie koszyka: harmonogram uruchamia skrypt co 15 minut; bezpośrednie sklepy MY PC są odczytywane zgodnie z ich interwałem, CenyPC aktualizuje oferty zwykle raz dziennie. W PC MARKET brak nowego godzinowego pomiaru jest oczekiwany, gdy źródło nie ma nowszej obserwacji. Nie tworzymy godzinowych kopii danych dziennych.
 
-Weryfikacja: 41 testów Node (w tym DST, zmienne długości miesięcy, wybór ostatniego punktu, luki, kolory odcinków, zachowanie MY PC podczas migracji). Lokalny sprawdzacz podzbioru formuł v9 przeszedł 1 261 440 ocen i 70 380 rozwiązań akcji. Testy i podglądy na komputerze nie zastępują importu, renderowania i dotyku w KWGT AOSP 3.82 na fizycznym Androidzie. Nie wykonano natywnego testu Android.
+Weryfikacja: 41 testów Node (w tym DST, zmienne długości miesięcy, wybór ostatniego punktu, luki, kolory odcinków, zachowanie MY PC podczas migracji). Lokalny sprawdzacz podzbioru formuł v9 przeszedł 1 292 400 ocen i 72 000 rozwiązań akcji. Testy i podglądy na komputerze nie zastępują importu, renderowania i dotyku w KWGT AOSP 3.82 na fizycznym Androidzie. Nie wykonano natywnego testu Android.
+
+
+### Potwierdzenie wdrożenia v9
+
+Automatyczny przebieg [46447372893](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46447372893) z 30.11.2026 zakończył się powodzeniem: testy, migracja, 89/89 nowych odczytów i publikacja. Potwierdzono pełne 15/15 modeli w każdej kategorii oraz zachowanie wszystkich dotychczasowych punktów dziewięciu serii MY PC. Dane opublikował commit `24a1fcfc4e52aa27d6f8f9948cefaf176081cdc8`. Sprawdzono HTTP 200 i kompletność ramek pod adresami JSON z dokładnym parametrem tick używanym przez widżety. Dowód: widgets/cloud-proof.json.
+
+Końcowy audyt uwzględnił ustalenia z czatu „Limity powiadomień w ChatGPT”: 120 modeli (nie 120 serwisów), nowa baza rynku, archiwizacja 31 modeli, zachowanie MY PC i 190 dni, brak sztucznych odczytów co 15 minut. Dodatkowo poprawiono obsługę przycisku następnego punktu offline, sprawdzanie liczbowej daty danych, dotknięcie sumy zestawu i wygaszanie przycisków na granicach. Test regresji rozwiązał 430 akcji przy pustych, błędnych, przeterminowanych i przyszłych odpowiedziach bez zapisywania NaN do wyboru punktu.

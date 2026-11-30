@@ -3,6 +3,12 @@
   "private": true,
   "type": "module",
   "version": "1.0.0",
-  "engines": { "node": ">=22" },
-  "scripts": { "collect": "node collect.mjs", "test": "node --test tests/*.test.mjs" }
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "collect": "node collect.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check:widgets": "node widgets/check.mjs"
+  }
 }
