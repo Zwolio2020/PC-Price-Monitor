@@ -1,43 +1,60 @@
 {
-  "verifiedAt": "2026-11-29T16:46:45.222Z",
+  "verifiedAt": "2026-11-30T15:19:44.351Z",
   "repository": "https://github.com/Zwolio2020/PC-Price-Monitor",
   "feed": "https://raw.githubusercontent.com/Zwolio2020/PC-Price-Monitor/main/public",
-  "testedSourceCommit": "6ee69e9d36602fb2afb2eead0fed98c44dfb0368",
+  "testedSourceCommit": "91c79b261e41930cb975cea08f7a435a5c6fa9d7",
   "method": "mean-group-min-v2-exact-shop-names",
-  "testsPassed": 30,
+  "testsPassed": 41,
+  "widgetFormulaEvaluations": 1292400,
+  "widgetActionChecks": 72000,
+  "widgetOfflineActionChecks": 430,
   "workflowRuns": [
     {
-      "id": 46284158599,
-      "trigger": "workflow_dispatch",
-      "conclusion": "success"
-    },
-    {
-      "id": 46284926429,
-      "trigger": "workflow_dispatch",
-      "conclusion": "success"
-    },
-    {
-      "id": 46285723212,
-      "trigger": "workflow_dispatch",
-      "conclusion": "success"
+      "id": 46447372893,
+      "url": "https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46447372893",
+      "status": "completed",
+      "conclusion": "success",
+      "createdAt": "2026-11-30T15:11:14Z"
     }
   ],
   "schedule": {
-    "cron": "7,22,37,52 * * * *",
-    "firstScheduledRunObserved": false,
-    "guaranteed": false
+    "provider": "cron-job.org",
+    "jobId": 8972805,
+    "cron": "11,26,41,56 * * * *",
+    "timezone": "Europe/Warsaw",
+    "automaticRunObserved": true,
+    "guaranteed": false,
+    "tokenExpires": "2027-02-27"
   },
   "myParts": 8,
   "marketCategories": 8,
-  "kwgtV8Connected": false,
+  "marketModels": 120,
+  "modelsPerCategory": 15,
+  "uniqueSourceUrls": 141,
+  "kwgtV9FeedConnected": true,
   "androidTested": false,
-  "missing": [
-    "Two KWGT v8 files"
-  ],
+  "myHistoryPreserved": {
+    "my_cpu": 42,
+    "my_gpu": 44,
+    "my_ram": 44,
+    "my_board": 42,
+    "my_ssd": 44,
+    "my_psu": 45,
+    "my_case": 2,
+    "my_cooler": 43,
+    "my_total": 44
+  },
   "coolerPolicy": {
     "shop": "FoxKomputer",
     "minimumGroups": 1,
     "label": "1 sklep • FoxKomputer",
     "explicitlyApproved": true
-  }
+  },
+  "limitations": [
+    "CenyPC daily observations cannot provide genuine hourly points",
+    "No native Android import/render/touch test",
+    "Source outages remain explicit; fixed basket may have missing categories",
+    "190 day retention gives about seven monthly points maximum"
+  ],
+  "proof": "widgets/cloud-proof.json"
 }

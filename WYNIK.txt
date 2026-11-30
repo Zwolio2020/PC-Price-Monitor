@@ -1,20 +1,10 @@
-PC PRICE MONITOR — AKTUALIZACJA CHŁODZENIA 29.11.2026
+PC PRICE MONITOR v9 — 30.11.2026
 
-Repozytorium: https://github.com/Zwolio2020/PC-Price-Monitor
-Dane: https://raw.githubusercontent.com/Zwolio2020/PC-Price-Monitor/main/public/data.json
-
-Zgodnie ze zgodą użytkownika chłodzenie korzysta wyłącznie z oferty FoxKomputer.
-Cena z kontroli: 219,99 zł. Etykieta: 1 sklep • FoxKomputer. To pojedyncza oferta, nie średnia wielu sklepów.
-MY PC: 8/8 części. Suma w kontroli: 10 964,37 zł.
-PC MARKET: 8/8 kategorii.
-Ostatni udany odczyt źródła: 29.11.2026, 17:45, czas polski.
-Suma zawiera jawny opis wyjątku chłodzenia. Pozostałe wymagania źródeł i historie zostały zachowane.
-Jeżeli oferta FoxKomputer będzie niedostępna lub przestarzała, cena chłodzenia i suma zostaną ukryte.
-
-Weryfikacja: 30 testów przeszło; przebieg 46285723212 w chmurze zakończył się sukcesem.
-Publiczny JSON i PNG są dostępne przez internet. Harmonogram ustawiono co 15 minut; GitHub może opóźniać uruchomienia.
-Dla okresów bez rzeczywistej bazy pozostaje brak historii — nie dodajemy sztucznych pomiarów.
-
-Do połączenia z wyglądem telefonu nadal potrzebne są oba pliki KWGT v8. Nie zmieniono ich wyglądu ani przycisków.
-Aktualizacja konfiguracji kolektora nie oznacza testu w aplikacji Android.
-Przy aktualizacji programu zachowaj własny state.json i config.json. Szczegóły: README.md i DEPLOYMENT.json.
+Wdrożono 120 modeli PC MARKET, po 15 na kategorię. Zweryfikowano MPN/EAN i minimum trzy grupy sklepów. Lista: research/market120.csv. To 120 modeli, nie 120 serwisów.
+Automatyczny przebieg 46447372893: sukces, 89/89 nowych odczytów, pełne 15/15 we wszystkich ośmiu kategoriach. Zarchiwizowano poprzednią historię rynku, nowe indeksy mają własną bazę 100. Wszystkie wcześniejsze punkty dziewięciu serii MY PC zachowane.
+Nowe widżety v9 mają czarny/zielony motyw, szerokie przyciski, natywne zielone/czerwone/szare odcinki, rozdzielone ceny i daty. Poprawiono wybór punktu offline, wygaszanie przycisków na granicach i dotknięcie sumy zestawu.
+1H/1D/7D/1 MIES. to odstęp między punktami: ostatni prawdziwy pomiar z godziny/dnia/tygodnia/miesiąca. Bieżący punkt może się aktualizować. Braków ani zmian bazy sklepów nie łączymy linią. Źródło dobowe nie tworzy sztucznych pomiarów godzinowych.
+cron-job.org uruchamia GitHuba o minutach 11,26,41,56 każdej godziny. Komputer użytkownika może być wyłączony. Token należy odnowić przed 27.02.2027.
+41 testów przeszło w chmurze i świeżej kopii repozytorium. Dodatkowo 1 292 400 ocen formuł, 72 000 rozwiązań akcji i 430 akcji offline. Oba adresy danych z parametrem tick używanym przez telefon zwróciły HTTP 200 i pełne ramki.
+NIE wykonano natywnego testu importu/renderowania/dotyku i szybkości na Androidzie. Nie można na tej podstawie gwarantować braku błędów KWGT lub działania przyszłych źródeł.
+Szczegóły: README.md, DEPLOYMENT.json, widgets/cloud-proof.json. Instrukcja importu znajduje się przy osobno dostarczonych plikach .kwgt; nie rozpakowuj samych plików .kwgt.
