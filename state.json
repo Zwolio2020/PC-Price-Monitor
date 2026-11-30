@@ -4376,7 +4376,7 @@
       ]
     },
     "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m": {
-      "lastAttempt": 1796055089,
+      "lastAttempt": 1796055990,
       "status": 200,
       "error": null,
       "offers": [
@@ -4384,12 +4384,12 @@
           "shop": "Morele.net",
           "price": 1263.41,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "sourceAt": 1796055089,
-          "observedAt": 1796055089,
+          "sourceAt": 1796055990,
+          "observedAt": 1796055990,
           "gtin": "4251538815963",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "checkedAt": 1796055089
+          "checkedAt": 1796055990
         }
       ]
     },
@@ -15125,6 +15125,13 @@
         "basis": "d06dd86525db2571a25e3e98b05dd94da5c6fd08b28ead8313c2153448560c86",
         "token": "b240455f8fe292d28f26e942650766c7daef24db20254d9cfb8d063e8a0872db",
         "observedMin": 1796019780
+      },
+      {
+        "t": 1796055991,
+        "v": 1324.03,
+        "basis": "d06dd86525db2571a25e3e98b05dd94da5c6fd08b28ead8313c2153448560c86",
+        "token": "35afa3b42121947bea91ea195fceabbe47cf446fc64c3c3e5bfc8a3574bf59d2",
+        "observedMin": 1796019780
       }
     ],
     "my_gpu": [
@@ -17444,6 +17451,13 @@
         "basis": "4cf51ad6821912ec355ee35b0e7eb69d54c9e4925575b0d72ba0f0942cda08d1",
         "token": "1634f059865abeb623bbcb192b74f668430bdacef64c94c576ed82e552a9dfbf",
         "observedMin": 1796019420
+      },
+      {
+        "t": 1796055991,
+        "v": 10952.32,
+        "basis": "4cf51ad6821912ec355ee35b0e7eb69d54c9e4925575b0d72ba0f0942cda08d1",
+        "token": "ac191fc9836915877969582b6bd981fa697a781e87a79ef33bacbb65dd65ca7a",
+        "observedMin": 1796019420
       }
     ],
     "market_ram4": [
@@ -17658,12 +17672,12 @@
     ]
   },
   "run": {
-    "at": 1796055113,
-    "attempted": 13,
-    "success": 7,
-    "status": "partial"
+    "at": 1796055991,
+    "attempted": 1,
+    "success": 1,
+    "status": "ok"
   },
-  "lastSuccess": 1796055111,
+  "lastSuccess": 1796055990,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",
