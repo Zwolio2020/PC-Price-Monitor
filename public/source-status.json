@@ -1,60 +1,22 @@
 {
-  "generated": 1796146004,
+  "generated": 1796146885,
   "lastSuccess": "01.12.2026, 18:26",
   "run": {
-    "at": 1796146004,
-    "attempted": 8,
-    "success": 8,
-    "status": "ok"
+    "at": 1796146885,
+    "attempted": 2,
+    "success": 0,
+    "status": "error"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
       "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "Komputronik",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "Komputronik",
+      "error": "HTTP 403"
     }
   ],
   "models": {
@@ -339,7 +301,7 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1796124390
+          "lastAttempt": 1796146882
         }
       ]
     },
@@ -470,7 +432,7 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1796124395
+          "lastAttempt": 1796146883
         },
         {
           "shop": "x-kom",
@@ -1297,12 +1259,12 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1796124390
+          "lastAttempt": 1796146882
         },
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1796124395
+          "lastAttempt": 1796146883
         },
         {
           "shop": "x-kom",
