@@ -1,60 +1,37 @@
 {
-  "generated": 1796142403,
+  "generated": 1796143290,
   "lastSuccess": "01.12.2026, 17:26",
   "run": {
-    "at": 1796142403,
-    "attempted": 8,
-    "success": 8,
-    "status": "ok"
+    "at": 1796143290,
+    "attempted": 5,
+    "success": 0,
+    "status": "error"
   },
   "checks": [
     {
       "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "x-kom",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "x-kom",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "x-kom",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "x-kom",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "x-kom",
+      "error": "HTTP 403"
     }
   ],
   "models": {
@@ -200,7 +177,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796121683
+          "lastAttempt": 1796143284
         }
       ]
     },
@@ -334,7 +311,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796121684
+          "lastAttempt": 1796143285
         },
         {
           "shop": "Komputronik",
@@ -475,7 +452,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796121685
+          "lastAttempt": 1796143286
         }
       ]
     },
@@ -547,7 +524,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796121687
+          "lastAttempt": 1796143288
         }
       ]
     },
@@ -656,7 +633,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796121688
+          "lastAttempt": 1796143289
         }
       ]
     },
@@ -1287,12 +1264,12 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796121683
+          "lastAttempt": 1796143284
         },
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796121684
+          "lastAttempt": 1796143285
         },
         {
           "shop": "Komputronik",
@@ -1307,17 +1284,17 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796121685
+          "lastAttempt": 1796143286
         },
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796121687
+          "lastAttempt": 1796143288
         },
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796121688
+          "lastAttempt": 1796143289
         }
       ]
     },
