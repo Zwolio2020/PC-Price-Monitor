@@ -1,87 +1,13 @@
 {
-  "generated": 1796230610,
+  "generated": 1796231483,
   "lastSuccess": "02.12.2026, 17:56",
   "run": {
-    "at": 1796230610,
-    "attempted": 13,
-    "success": 8,
-    "status": "partial"
+    "at": 1796231483,
+    "attempted": 0,
+    "success": 0,
+    "status": "cached"
   },
-  "checks": [
-    {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cpu",
-      "shop": "x-kom",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "x-kom",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "x-kom",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "x-kom",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "x-kom",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    }
-  ],
+  "checks": [],
   "models": {
     "my_cpu": {
       "valid": true,
