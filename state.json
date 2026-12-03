@@ -4846,7 +4846,7 @@
       "offers": []
     },
     "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259": {
-      "lastAttempt": 1796257692,
+      "lastAttempt": 1796259389,
       "status": 200,
       "error": null,
       "offers": [
@@ -4854,12 +4854,12 @@
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1796257692,
-          "observedAt": 1796257692,
+          "sourceAt": 1796259389,
+          "observedAt": 1796259389,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1796257692
+          "checkedAt": 1796259389
         }
       ]
     },
@@ -4880,7 +4880,7 @@
       ]
     },
     "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html": {
-      "lastAttempt": 1796257697,
+      "lastAttempt": 1796259391,
       "status": 200,
       "error": null,
       "offers": [
@@ -4888,13 +4888,13 @@
           "shop": "CTI Store",
           "price": 392.63,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1796257697,
-          "observedAt": 1796257697,
+          "sourceAt": 1796259391,
+          "observedAt": 1796259391,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1796257697
+          "checkedAt": 1796259391
         }
       ]
     },
@@ -21408,6 +21408,13 @@
         "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
         "token": "8165efc5c44824f2130729c85bee99782a3aa67b7f20ce2b1f6147524d56102e",
         "observedMin": 1796188320
+      },
+      {
+        "t": 1796259392,
+        "v": 380.82,
+        "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
+        "token": "191134d9eb8be54a7faa1214a2956d2133f2aebfc8f7d2fa9b5e8ca4e293eb65",
+        "observedMin": 1796188320
       }
     ],
     "my_case": [
@@ -22616,6 +22623,13 @@
         "basis": "acc74b125cb1273ed553d1f49c4f7baa1e8fdcb5df4bffe5cb98004e478fa73e",
         "token": "02ec9fc6e955456a6a1d9781555e104d855e619d5a7db46ac421cdc5cd6fb6af",
         "observedMin": 1796257692
+      },
+      {
+        "t": 1796259392,
+        "v": 219.99,
+        "basis": "acc74b125cb1273ed553d1f49c4f7baa1e8fdcb5df4bffe5cb98004e478fa73e",
+        "token": "f588bf8c4afee81a938fdbb176a4fd441a1bf109add24420dbadf39e9bed2934",
+        "observedMin": 1796259389
       }
     ],
     "my_total": [
@@ -24071,12 +24085,12 @@
     ]
   },
   "run": {
-    "at": 1796258480,
-    "attempted": 0,
-    "success": 0,
-    "status": "cached"
+    "at": 1796259392,
+    "attempted": 2,
+    "success": 2,
+    "status": "ok"
   },
-  "lastSuccess": 1796257697,
+  "lastSuccess": 1796259391,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",

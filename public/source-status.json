@@ -1,13 +1,26 @@
 {
-  "generated": 1796258480,
-  "lastSuccess": "03.12.2026, 01:28",
+  "generated": 1796259392,
+  "lastSuccess": "03.12.2026, 01:56",
   "run": {
-    "at": 1796258480,
-    "attempted": 0,
-    "success": 0,
-    "status": "cached"
+    "at": 1796259392,
+    "attempted": 2,
+    "success": 2,
+    "status": "ok"
   },
-  "checks": [],
+  "checks": [
+    {
+      "model": "pc_cooler",
+      "shop": "FoxKomputer",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_psu",
+      "shop": "CTI Store",
+      "status": 200,
+      "offers": 1
+    }
+  ],
   "models": {
     "my_cpu": {
       "valid": true,
@@ -609,18 +622,18 @@
       "shops": [
         "FoxKomputer"
       ],
-      "sourceAt": 1796257692,
+      "sourceAt": 1796259389,
       "selected": [
         {
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1796257692,
-          "observedAt": 1796257692,
+          "sourceAt": 1796259389,
+          "observedAt": 1796259389,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1796257692,
+          "checkedAt": 1796259389,
           "group": "foxkomputer"
         }
       ],
@@ -643,13 +656,13 @@
           "shop": "CTI Store",
           "price": 392.63,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1796257697,
-          "observedAt": 1796257697,
+          "sourceAt": 1796259391,
+          "observedAt": 1796259391,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1796257697,
+          "checkedAt": 1796259391,
           "group": "ctistore"
         },
         {
@@ -1133,25 +1146,25 @@
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1796257692,
-          "observedAt": 1796257692,
+          "sourceAt": 1796259389,
+          "observedAt": 1796259389,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1796257692,
+          "checkedAt": 1796259389,
           "group": "foxkomputer"
         },
         {
           "shop": "CTI Store",
           "price": 392.63,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1796257697,
-          "observedAt": 1796257697,
+          "sourceAt": 1796259391,
+          "observedAt": 1796259391,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1796257697,
+          "checkedAt": 1796259391,
           "group": "ctistore"
         },
         {
