@@ -1,56 +1,13 @@
 {
-  "generated": 1796257719,
+  "generated": 1796258480,
   "lastSuccess": "03.12.2026, 01:28",
   "run": {
-    "at": 1796257719,
-    "attempted": 8,
-    "success": 2,
-    "status": "partial"
+    "at": 1796258480,
+    "attempted": 0,
+    "success": 0,
+    "status": "cached"
   },
-  "checks": [
-    {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "error": "HTTP 522"
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "error": "HTTP 522"
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "error": "HTTP 522"
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "error": "HTTP 522"
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "error": "HTTP 522"
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "error": "HTTP 522"
-    }
-  ],
+  "checks": [],
   "models": {
     "my_cpu": {
       "valid": true,
