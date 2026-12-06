@@ -1,60 +1,42 @@
 {
-  "generated": 1796585200,
+  "generated": 1796586088,
   "lastSuccess": "06.12.2026, 20:26",
   "run": {
-    "at": 1796585200,
-    "attempted": 8,
-    "success": 8,
-    "status": "ok"
+    "at": 1796586088,
+    "attempted": 6,
+    "success": 0,
+    "status": "error"
   },
   "checks": [
     {
       "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "x-kom",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "x-kom",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "x-kom",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "CenyPC",
+      "error": "Brak daty obserwacji cen"
+    },
+    {
+      "model": "pc_board",
+      "shop": "x-kom",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "x-kom",
+      "error": "HTTP 403"
     }
   ],
   "models": {
@@ -91,7 +73,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796563640
+          "lastAttempt": 1796586080
         }
       ]
     },
@@ -128,7 +110,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796563642
+          "lastAttempt": 1796586081
         },
         {
           "shop": "Komputronik",
@@ -175,7 +157,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796563649
+          "lastAttempt": 1796586082
         }
       ]
     },
@@ -207,12 +189,12 @@
         {
           "shop": "CenyPC",
           "error": "Brak daty obserwacji cen",
-          "lastAttempt": 1796582483
+          "lastAttempt": 1796586084
         },
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796563652
+          "lastAttempt": 1796586085
         }
       ]
     },
@@ -249,7 +231,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796563657
+          "lastAttempt": 1796586087
         }
       ]
     },
@@ -463,7 +445,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796563640
+          "lastAttempt": 1796586080
         },
         {
           "shop": "CenyPC",
@@ -473,7 +455,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796563642
+          "lastAttempt": 1796586081
         },
         {
           "shop": "Komputronik",
@@ -493,17 +475,17 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796563649
+          "lastAttempt": 1796586082
         },
         {
           "shop": "CenyPC",
           "error": "Brak daty obserwacji cen",
-          "lastAttempt": 1796582483
+          "lastAttempt": 1796586084
         },
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796563652
+          "lastAttempt": 1796586085
         },
         {
           "shop": "CenyPC",
@@ -513,7 +495,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1796563657
+          "lastAttempt": 1796586087
         },
         {
           "shop": "CenyPC / Morele.net",
