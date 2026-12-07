@@ -14,3 +14,17 @@ test('rejects different SKU/EAN, foreign currency, used stock, other seller and 
 test('out-of-stock is classified explicitly instead of retaining stale comparison stock',()=>{
  const product=c.products.pc_gpu,source=product.sources.find(s=>s.shop==='Morele.net'),p=fixture('gpu_morele').products[0];p.offers.availability='https://schema.org/OutOfStock';assert.throws(()=>parseSource(html([p]),source,product,t),e=>e.code==='UNAVAILABLE');
 });
+
+test('CenyPC offer summary keeps its actual Warsaw timestamp and freshness limits',()=>{
+ const product=c.products.pc_gpu,source=product.sources.find(s=>s.parser==='cenypc');
+ const p={'@type':'Product',mpn:product.mpn,gtin13:product.gtin,offers:{offers:[{'@type':'Offer',priceCurrency:'PLN',price:4159,itemCondition:'https://schema.org/NewCondition',availability:'https://schema.org/InStock',seller:{name:'RTV EURO AGD'}}]}};
+ const measured=Date.parse('2026-12-07T16:15:00Z')/1000;
+ const newMarkup='<p class="text-xs">14 ofert · ceny zebrane 7 grudnia 2026 17:15 · posortowane od najtańszej</p>';
+ for(const markup of ['<p>Ceny zebrane 7 grudnia 2026 17:15</p>',newMarkup]){
+  const offers=parseSource(html([p])+markup,source,product,measured+18000);
+  assert.equal(offers[0].sourceAt,measured);
+  assert.equal(offers[0].price,4159);
+  assert.throws(()=>parseSource(html([p])+markup,source,product,measured+36*3600+1),/starsze/);
+ }
+ assert.throws(()=>parseSource(html([p])+'<p>Ostatnio widziany 7 grudnia 2026 17:15</p>',source,product,measured),/Brak daty/);
+});
