@@ -36,3 +36,14 @@ test('published v9 renders last verified figures and approximate comparisons wit
  assert.notEqual(f[68],'M0 0');assert.deepEqual(state,original);
  assert.equal(out.board_1H_w0.split('|')[2],'0 pom.');
 });
+
+test('both installed widgets show the fixed start in caption field 63 without changing window deltas or the frame layout',()=>{
+ const t=sec('2026-12-07T21:40Z'),c={my:['gpu','missing'],categories:{ram4:{},ssd:{}}};
+ const state={initialMyPrices:{my_gpu:{t:t-200*86400,v:2250.5}},bases:{ram4:[10,20]},series:{my_gpu:[{t:t-7200,v:3000,basis:'a'},{t,v:3300,basis:'a'}],my_total:[{t:t-7200,v:6000,basis:'a'}],market_ram4:[{t,v:105,basis:'a'}]}};
+ const data={generated:t,my_gpu_valid:1,my_gpu_value:'3300,00 zł',my_gpu_coverage:'3 sklepy',market_ram4_valid:1,market_ram4_value:'105 pkt',market_ram4_coverage:'15/15 modeli'};
+ const my=intervalPayload(c,state,data,'my'),market=intervalPayload(c,state,data,'market');
+ for(let w=0;w<3;w++){assert.match(my['gpu_1H_w'+w].split('|')[63],/^Start: 2250,50 zł · 3 sklepy$/);assert.match(market['ram4_1H_w'+w].split('|')[63],/^Start: 100 pkt · 15\/15 modeli$/);}
+ const f=my.gpu_1H_w0.split('|');assert.equal(f.length,70);assert.equal(f[2],'+10,00%');
+ assert.match(my.total_1D_w0.split('|')[63],/^Start: 6000,00 zł · \* Ostatni pomiar/);
+ assert.equal(my.missing_1D_w0.split('|')[63],'');assert.equal(market.ssd_1D_w0.split('|')[63],'');
+});
