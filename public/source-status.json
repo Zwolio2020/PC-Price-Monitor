@@ -1,544 +1,90 @@
 {
-  "generated": 1796765606,
-  "lastSuccess": "08.12.2026, 22:33",
+  "generated": 1796766144,
+  "lastSuccess": "08.12.2026, 22:42",
   "run": {
-    "at": 1796765606,
-    "attempted": 89,
-    "success": 87,
-    "status": "partial"
+    "at": 1796766144,
+    "attempted": 13,
+    "success": 13,
+    "status": "ok"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Komputronik",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Komputronik",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_board",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CenyPC / Morele.net",
-      "status": 200,
-      "offers": 2
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_ram4_4",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 14
-    },
-    {
-      "model": "m_ram4_5",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_ram4_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_ram4_7",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_ram4_8",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_ram4_9",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_ram4_10",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_ram4_11",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_ram4_12",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 7
-    },
-    {
-      "model": "m_ram4_13",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_ram4_14",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_ram5_3",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_ram5_4",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 14
-    },
-    {
-      "model": "m_ram5_5",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_ram5_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_ram5_7",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 15
-    },
-    {
-      "model": "m_ram5_8",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_ram5_9",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_ram5_10",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 10
-    },
-    {
-      "model": "m_ram5_11",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_ram5_12",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 9
-    },
-    {
-      "model": "m_ram5_13",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_ram5_14",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_gpuamd_4",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 5
-    },
-    {
-      "model": "m_gpuamd_5",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 7
-    },
-    {
-      "model": "m_gpuamd_6",
+      "model": "pc_case",
       "shop": "CenyPC",
       "status": 200,
       "offers": 4
     },
     {
-      "model": "m_gpuamd_7",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 4
-    },
-    {
-      "model": "m_gpuamd_8",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 7
-    },
-    {
-      "model": "m_gpuamd_9",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 7
-    },
-    {
-      "model": "m_gpuamd_10",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 5
-    },
-    {
-      "model": "m_gpuamd_11",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 9
-    },
-    {
-      "model": "m_gpuamd_12",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 4
-    },
-    {
-      "model": "m_gpuamd_13",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 7
-    },
-    {
-      "model": "m_gpuamd_14",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 4
-    },
-    {
-      "model": "m_gpunv_4",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_gpunv_5",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 6
-    },
-    {
-      "model": "m_gpunv_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 6
-    },
-    {
-      "model": "m_gpunv_7",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 5
-    },
-    {
-      "model": "m_gpunv_8",
+      "model": "m_ssd_14",
       "shop": "CenyPC",
       "status": 200,
       "offers": 10
     },
     {
-      "model": "m_gpunv_9",
+      "model": "m_boards_4",
       "shop": "CenyPC",
       "status": 200,
-      "offers": 9
+      "offers": 12
     },
     {
-      "model": "m_gpunv_10",
+      "model": "m_boards_5",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 12
+    },
+    {
+      "model": "m_boards_6",
       "shop": "CenyPC",
       "status": 200,
       "offers": 11
     },
     {
-      "model": "m_gpunv_11",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 9
-    },
-    {
-      "model": "m_gpunv_12",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 7
-    },
-    {
-      "model": "m_gpunv_13",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 5
-    },
-    {
-      "model": "m_gpunv_14",
+      "model": "m_boards_7",
       "shop": "CenyPC",
       "status": 200,
       "offers": 10
     },
     {
-      "model": "m_cpuamd_4",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_cpuamd_5",
+      "model": "m_boards_8",
       "shop": "CenyPC",
       "status": 200,
       "offers": 12
     },
     {
-      "model": "m_cpuamd_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_cpuamd_7",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_cpuamd_8",
+      "model": "m_boards_9",
       "shop": "CenyPC",
       "status": 200,
       "offers": 9
     },
     {
-      "model": "m_cpuamd_9",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_cpuamd_10",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 4
-    },
-    {
-      "model": "m_cpuamd_11",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 16
-    },
-    {
-      "model": "m_cpuamd_12",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 15
-    },
-    {
-      "model": "m_cpuamd_13",
+      "model": "m_boards_10",
       "shop": "CenyPC",
       "status": 200,
       "offers": 11
     },
     {
-      "model": "m_cpuamd_14",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_cpuintel_4",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_cpuintel_5",
+      "model": "m_boards_11",
       "shop": "CenyPC",
       "status": 200,
       "offers": 9
     },
     {
-      "model": "m_cpuintel_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 10
-    },
-    {
-      "model": "m_cpuintel_7",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_cpuintel_8",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 9
-    },
-    {
-      "model": "m_cpuintel_9",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_cpuintel_10",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 9
-    },
-    {
-      "model": "m_cpuintel_11",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_cpuintel_12",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 10
-    },
-    {
-      "model": "m_cpuintel_13",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 5
-    },
-    {
-      "model": "m_cpuintel_14",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_ssd_4",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 15
-    },
-    {
-      "model": "m_ssd_5",
+      "model": "m_boards_12",
       "shop": "CenyPC",
       "status": 200,
       "offers": 13
     },
     {
-      "model": "m_ssd_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_ssd_7",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 15
-    },
-    {
-      "model": "m_ssd_8",
+      "model": "m_boards_13",
       "shop": "CenyPC",
       "status": 200,
       "offers": 11
     },
     {
-      "model": "m_ssd_9",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_ssd_10",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 14
-    },
-    {
-      "model": "m_ssd_11",
+      "model": "m_boards_14",
       "shop": "CenyPC",
       "status": 200,
       "offers": 11
-    },
-    {
-      "model": "m_ssd_12",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 14
-    },
-    {
-      "model": "m_ssd_13",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 7
     }
   ],
   "models": {
@@ -1196,7 +742,7 @@
     },
     "my_case": {
       "valid": true,
-      "price": 195,
+      "price": 194,
       "groups": [
         "EURO",
         "foxkomputer",
@@ -1208,36 +754,36 @@
         "RTV EURO AGD",
         "FoxKomputer"
       ],
-      "sourceAt": 1796658060,
+      "sourceAt": 1796763780,
       "selected": [
         {
           "shop": "OleOle",
           "price": 159,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1209345)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fobudowy-pc%2Fmsi-obudowa-pc-msi-mag-forge-100m.bhtml%3Ffrom%3Dtd%26p%3D159.00)",
-          "sourceAt": 1796658060,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796681557,
+          "checkedAt": 1796766085,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
-          "price": 267,
+          "price": 264,
           "url": "https://foxkomputer.pl/MSI-Obudowa-MSI-MAG-FORGE-100M-ATX-Midi-z-oknem-bez-zasilacza-p39514",
-          "sourceAt": 1796658060,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796681557,
+          "checkedAt": 1796766085,
           "group": "foxkomputer"
         },
         {
           "shop": "Media Expert",
           "price": 159,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/obudowy/obudowa-msi-mag-forge-100m",
-          "sourceAt": 1796658060,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796681557,
+          "checkedAt": 1796766085,
           "group": "TERG"
         }
       ],
@@ -1713,30 +1259,30 @@
           "shop": "OleOle",
           "price": 159,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1209345)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fobudowy-pc%2Fmsi-obudowa-pc-msi-mag-forge-100m.bhtml%3Ffrom%3Dtd%26p%3D159.00)",
-          "sourceAt": 1796658060,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796681557,
+          "checkedAt": 1796766085,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
-          "price": 267,
+          "price": 264,
           "url": "https://foxkomputer.pl/MSI-Obudowa-MSI-MAG-FORGE-100M-ATX-Midi-z-oknem-bez-zasilacza-p39514",
-          "sourceAt": 1796658060,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796681557,
+          "checkedAt": 1796766085,
           "group": "foxkomputer"
         },
         {
           "shop": "Media Expert",
           "price": 159,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/obudowy/obudowa-msi-mag-forge-100m",
-          "sourceAt": 1796658060,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796681557,
+          "checkedAt": 1796766085,
           "group": "TERG"
         }
       ],
@@ -8806,7 +8352,7 @@
     },
     "market_ssd": {
       "valid": true,
-      "price": 99.47268454153382,
+      "price": 99.54809707747648,
       "groups": [
         "AB",
         "EURO",
@@ -8820,7 +8366,8 @@
         "vobis",
         "XKOM",
         "zadowolenie",
-        "proline"
+        "proline",
+        "empik"
       ],
       "shops": [
         "TechLord",
@@ -8841,7 +8388,8 @@
         "OleOle",
         "RTV EURO AGD",
         "MediaMarkt",
-        "Proline"
+        "Proline",
+        "Empik"
       ],
       "sourceAt": 1796660100,
       "selected": [
@@ -10186,73 +9734,83 @@
           "group": "zadowolenie"
         },
         {
+          "shop": "Empik",
+          "price": 4869.99,
+          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(289664)product(52029-p1617585944)ttid(3)url(https%3A%2F%2Fwww.empik.com%2Fdysk-samsung-ssd-9100-pro-mz-vap4t0bw-4tb-m-2-pcie-nvme-gen5-samsung%2Cp1617585944%2Celektronika-p%3FmpShopId%3D0)",
+          "sourceAt": 1796763720,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-9100-pro-4tb-m2-2280-pci-e-x4-gen5-nvme-mz-vap4t0bw",
+          "checkedAt": 1796766088,
+          "group": "empik"
+        },
+        {
           "shop": "OleOle",
           "price": 5189,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1347179)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fdyski-wewnetrzne-ssd%2Fsamsung-samsung-dysk-9100-pro-4tb-mz-vap4t0bw.bhtml%3Ffrom%3Dtd%26p%3D5189.00)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763720,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-9100-pro-4tb-m2-2280-pci-e-x4-gen5-nvme-mz-vap4t0bw",
-          "checkedAt": 1796678932,
+          "checkedAt": 1796766088,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
-          "price": 4843,
+          "price": 4827,
           "url": "https://foxkomputer.pl/Samsung-Dysk-SSD-Samsung-9100-PRO-4TB-NVMe-M-2-PCIe-5-0-p158474",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763720,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-9100-pro-4tb-m2-2280-pci-e-x4-gen5-nvme-mz-vap4t0bw",
-          "checkedAt": 1796678932,
+          "checkedAt": 1796766088,
           "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
           "price": 4450.86,
           "url": "https://www.morele.net/dysk-ssd-samsung-9100-pro-4tb-m-2-2280-pci-e-x4-gen5-nvme-mz-vap4t0bw-14740719/?sprzedawca=m",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763720,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-9100-pro-4tb-m2-2280-pci-e-x4-gen5-nvme-mz-vap4t0bw",
-          "checkedAt": 1796678932,
+          "checkedAt": 1796766088,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
-          "price": 4810.3,
+          "price": 4807.38,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-643288)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fdysk-ssd-samsung-9100-pro-4tb-nvme-m-2-pcie-5-0-i643288)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763720,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-9100-pro-4tb-m2-2280-pci-e-x4-gen5-nvme-mz-vap4t0bw",
-          "checkedAt": 1796678932,
+          "checkedAt": 1796766088,
           "group": "sferis"
         },
         {
-          "shop": "Avans",
-          "price": 4667.57,
-          "url": "https://www.avans.pl/komputery-i-tablety/dyski-i-pamieci/dyski-twarde/dysk-samsung-9100-pro-4tb-ssd",
-          "sourceAt": 1796660100,
+          "shop": "Media Expert",
+          "price": 5189,
+          "url": "https://www.mediaexpert.pl/komputery-i-tablety/dyski-i-pamieci/dyski-wewnetrzne/dysk-samsung-9100-pro-4tb-ssd",
+          "sourceAt": 1796763720,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-9100-pro-4tb-m2-2280-pci-e-x4-gen5-nvme-mz-vap4t0bw",
-          "checkedAt": 1796678932,
+          "checkedAt": 1796766088,
           "group": "TERG"
         },
         {
           "shop": "Vobis",
           "price": 4998.99,
           "url": "https://vobis.pl/dysk-ssd-samsung-9100-pro-4-tb-pcie-gen-5-0-x2-nvme.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763720,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-9100-pro-4tb-m2-2280-pci-e-x4-gen5-nvme-mz-vap4t0bw",
-          "checkedAt": 1796678932,
+          "checkedAt": 1796766088,
           "group": "vobis"
         },
         {
           "shop": "al.to",
           "price": 5499,
           "url": "https://www.al.to/p/1322625-dysk-ssd-samsung-4tb-m.2-pcie-gen5-nvme-9100-pro.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763720,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-9100-pro-4tb-m2-2280-pci-e-x4-gen5-nvme-mz-vap4t0bw",
-          "checkedAt": 1796678932,
+          "checkedAt": 1796766088,
           "group": "XKOM"
         }
       ],
@@ -10260,7 +9818,7 @@
     },
     "market_boards": {
       "valid": true,
-      "price": 100.24370637771283,
+      "price": 100.68345265632904,
       "groups": [
         "AB",
         "EURO",
@@ -10295,7 +9853,7 @@
         "Vobis",
         "Empik"
       ],
-      "sourceAt": 1796659680,
+      "sourceAt": 1796660100,
       "selected": [
         {
           "shop": "Alsen",
@@ -10661,840 +10219,860 @@
           "shop": "Alsen",
           "price": 250,
           "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-140603)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Fasrock-plyta-glowna-a520m-hdv-am4-2ddr4-hdmi-dvi-vga-m-2-matx)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-a520m-hdv-90-mxbe50-a0uayz",
-          "checkedAt": 1796678933,
+          "checkedAt": 1796766093,
           "group": "AB"
         },
         {
           "shop": "Empik",
-          "price": 248.99,
+          "price": 249.99,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(289664)product(52029-p1364635437)ttid(3)url(https%3A%2F%2Fwww.empik.com%2Fplyta-glowna-asrock-a520m-hdv-asrock%2Cp1364635437%2Celektronika-p%3FmpShopId%3D0)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-a520m-hdv-90-mxbe50-a0uayz",
-          "checkedAt": 1796678933,
+          "checkedAt": 1796766093,
           "group": "empik"
         },
         {
           "shop": "FoxKomputer",
-          "price": 245,
+          "price": 244,
           "url": "https://foxkomputer.pl/ASRock-Plyta-glowna-A520M-HDV-AM4-2DDR4-HDMI-DVI-VGA-M-2-mATX-p144200",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-a520m-hdv-90-mxbe50-a0uayz",
-          "checkedAt": 1796678933,
+          "checkedAt": 1796766093,
           "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
-          "price": 266,
+          "price": 265,
           "url": "https://www.komputronik.pl/product/729972/asrock-a520m-hdv.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-a520m-hdv-90-mxbe50-a0uayz",
-          "checkedAt": 1796678933,
+          "checkedAt": 1796766093,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
-          "price": 248.99,
+          "price": 249,
           "url": "https://www.morele.net/plyta-glowna-asrock-a520m-hdv-7075462/?sprzedawca=m",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-a520m-hdv-90-mxbe50-a0uayz",
-          "checkedAt": 1796678933,
+          "checkedAt": 1796766093,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
           "price": 245.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-232198)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fplyta-glowna-asrock-a520m-hdv-i232198)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-a520m-hdv-90-mxbe50-a0uayz",
-          "checkedAt": 1796678933,
+          "checkedAt": 1796766093,
           "group": "sferis"
+        },
+        {
+          "shop": "Media Expert",
+          "price": 258.08,
+          "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/plyty-glowne/plyta-glowna-asrock-a520m-hdv",
+          "sourceAt": 1796763780,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-a520m-hdv-90-mxbe50-a0uayz",
+          "checkedAt": 1796766093,
+          "group": "TERG"
         },
         {
           "shop": "al.to",
           "price": 249,
           "url": "https://www.al.to/p/613680-plyta-glowna-socket-am4-asrock-a520m-hdv.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-a520m-hdv-90-mxbe50-a0uayz",
-          "checkedAt": 1796678933,
+          "checkedAt": 1796766093,
           "group": "XKOM"
         },
         {
           "shop": "Zadowolenie",
           "price": 244,
           "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-140603)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Fasrock-plyta-glowna-a520m-hdv-am4-2ddr4-hdmi-dvi-vga-m-2-matx)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-a520m-hdv-90-mxbe50-a0uayz",
-          "checkedAt": 1796678933,
+          "checkedAt": 1796766093,
           "group": "zadowolenie"
         },
         {
           "shop": "Alsen",
           "price": 329,
           "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-122614)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Fmsi-plyta-glowna-pro-h610m-e-s1700-2ddr5-hdmi-m-2-matx)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-pro-h610m-e",
-          "checkedAt": 1796678935,
+          "checkedAt": 1796766097,
           "group": "AB"
         },
         {
           "shop": "OleOle",
           "price": 199,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1321603)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fplyty-glowne%2Fmsi-plyta-glowna-pro-h610m-e.bhtml%3Ffrom%3Dtd%26p%3D199.00)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-pro-h610m-e",
-          "checkedAt": 1796678935,
+          "checkedAt": 1796766097,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
           "price": 209.99,
           "url": "https://foxkomputer.pl/MSI-Plyta-MSI-PRO-PRO-H610M-E-H610-DDR5-SATA3-M-2-USB3-0-PCIe4-0-s-1700-mATX-p93000",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-pro-h610m-e",
-          "checkedAt": 1796678935,
+          "checkedAt": 1796766097,
           "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
           "price": 289,
           "url": "https://www.komputronik.pl/product/994062/plyta-glowna-msi-pro-h610m-e.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-pro-h610m-e",
-          "checkedAt": 1796678935,
+          "checkedAt": 1796766097,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
           "price": 199,
           "url": "https://www.morele.net/plyta-glowna-msi-pro-h610m-e-13133796/?sprzedawca=m",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-pro-h610m-e",
-          "checkedAt": 1796678935,
+          "checkedAt": 1796766097,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
-          "price": 307.9,
+          "price": 309.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-398790)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fplyta-glowna-msi-pro-h610m-e-i398790)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-pro-h610m-e",
-          "checkedAt": 1796678935,
+          "checkedAt": 1796766097,
           "group": "sferis"
         },
         {
           "shop": "Media Expert",
           "price": 203.06,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/plyty-glowne/plyta-glowna-msi-pro-h610m-e-ddr5",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-pro-h610m-e",
-          "checkedAt": 1796678935,
+          "checkedAt": 1796766097,
           "group": "TERG"
         },
         {
           "shop": "al.to",
-          "price": 325.5,
+          "price": 322.8,
           "url": "https://www.al.to/p/1243709-plyta-glowna-socket-1700-msi-pro-h610m-e.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-pro-h610m-e",
-          "checkedAt": 1796678935,
+          "checkedAt": 1796766097,
           "group": "XKOM"
         },
         {
           "shop": "Zadowolenie",
           "price": 321,
           "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-122614)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Fmsi-plyta-glowna-pro-h610m-e-s1700-2ddr5-hdmi-m-2-matx)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-pro-h610m-e",
-          "checkedAt": 1796678935,
+          "checkedAt": 1796766097,
           "group": "zadowolenie"
         },
         {
           "shop": "Alsen",
           "price": 399,
           "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-102670)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Fasus-plyta-glowna-prime-b550m-a-am4-4ddr4-dvi-d-hdmi-m-2-matx)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-prime-b550m-a",
-          "checkedAt": 1796678936,
+          "checkedAt": 1796766105,
           "group": "AB"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 493,
-          "url": "https://foxkomputer.pl/Asus-Plyta-glowna-PRIME-B550M-A-AM4-4DDR4-DVI-D-HDMI-M-2-mATX-p156417",
-          "sourceAt": 1796660100,
+          "shop": "OleOle",
+          "price": 403.31,
+          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1269613)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fplyty-glowne%2Fasus-p-yta-g-wna-asus-prime-b550m-a-am4-matx.bhtml%3Ffrom%3Dtd%26p%3D403.31)",
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-prime-b550m-a",
-          "checkedAt": 1796678936,
+          "checkedAt": 1796766105,
+          "group": "EURO"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 490,
+          "url": "https://foxkomputer.pl/Asus-Plyta-glowna-PRIME-B550M-A-AM4-4DDR4-DVI-D-HDMI-M-2-mATX-p156417",
+          "sourceAt": 1796746140,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-prime-b550m-a",
+          "checkedAt": 1796766105,
           "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
           "price": 439,
           "url": "https://www.komputronik.pl/product/692416/asus-prime-b550m-a.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-prime-b550m-a",
-          "checkedAt": 1796678936,
+          "checkedAt": 1796766105,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
           "price": 394.3,
           "url": "https://www.morele.net/plyta-glowna-asus-prime-b550m-a-6787909/?sprzedawca=m",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-prime-b550m-a",
-          "checkedAt": 1796678936,
+          "checkedAt": 1796766105,
           "group": "morelenet"
         },
         {
           "shop": "Vobis",
-          "price": 463.69,
+          "price": 460.38,
           "url": "https://vobis.pl/asus-prime-b550m-a-am4-ddr4-2xm-2-6xsata-pcie-4-0-1gb-ethernet-matx-mb.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-prime-b550m-a",
-          "checkedAt": 1796678936,
+          "checkedAt": 1796766105,
           "group": "vobis"
         },
         {
           "shop": "al.to",
           "price": 394.3,
           "url": "https://www.al.to/p/569343-plyta-glowna-socket-am4-asus-prime-b550m-a.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-prime-b550m-a",
-          "checkedAt": 1796678936,
+          "checkedAt": 1796766105,
           "group": "XKOM"
         },
         {
           "shop": "Zadowolenie",
           "price": 399,
           "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-102670)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Fasus-plyta-glowna-prime-b550m-a-am4-4ddr4-dvi-d-hdmi-m-2-matx)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-prime-b550m-a",
-          "checkedAt": 1796678936,
+          "checkedAt": 1796766105,
           "group": "zadowolenie"
         },
         {
           "shop": "Alsen",
-          "price": 563,
+          "price": 564,
           "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-141777)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Fasrock-plyta-glowna-b760m-pro-rs-s1700-4ddr5-dp-hdmi-matx)",
-          "sourceAt": 1796659680,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-b760m-pro-rs",
-          "checkedAt": 1796678938,
+          "checkedAt": 1796766110,
           "group": "AB"
         },
         {
           "shop": "OleOle",
           "price": 489,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1298658)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fplyty-glowne%2Fasrock-b760m-pro-rs-ddr5.bhtml%3Ffrom%3Dtd%26p%3D489.00)",
-          "sourceAt": 1796659680,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-b760m-pro-rs",
-          "checkedAt": 1796678938,
+          "checkedAt": 1796766110,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
-          "price": 553,
+          "price": 550,
           "url": "https://foxkomputer.pl/ASRock-Plyta-glowna-B760M-Pro-RS-s1700-4DDR5-DP-HDMI-mATX-p15385",
-          "sourceAt": 1796659680,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-b760m-pro-rs",
-          "checkedAt": 1796678938,
+          "checkedAt": 1796766110,
           "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
           "price": 489,
           "url": "https://www.komputronik.pl/product/845856/asrock-b760m-pro-rs.html",
-          "sourceAt": 1796659680,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-b760m-pro-rs",
-          "checkedAt": 1796678938,
+          "checkedAt": 1796766110,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
-          "price": 477.57,
+          "price": 471.75,
           "url": "https://www.morele.net/plyta-glowna-asrock-b760m-pro-rs-12865858/?sprzedawca=m",
-          "sourceAt": 1796659680,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-b760m-pro-rs",
-          "checkedAt": 1796678938,
+          "checkedAt": 1796766110,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
-          "price": 559.9,
+          "price": 561.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-584591)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fplyta-glowna-asrock-b760m-pro-rs-i584591)",
-          "sourceAt": 1796659680,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-b760m-pro-rs",
-          "checkedAt": 1796678938,
+          "checkedAt": 1796766110,
           "group": "sferis"
         },
         {
           "shop": "Media Expert",
           "price": 489,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/plyty-glowne/plyta-glowna-asrock-b760m-pro-rs",
-          "sourceAt": 1796659680,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-b760m-pro-rs",
-          "checkedAt": 1796678938,
+          "checkedAt": 1796766110,
           "group": "TERG"
         },
         {
           "shop": "Zadowolenie",
           "price": 550,
           "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-141777)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Fasrock-plyta-glowna-b760m-pro-rs-s1700-4ddr5-dp-hdmi-matx)",
-          "sourceAt": 1796659680,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-b760m-pro-rs",
-          "checkedAt": 1796678938,
+          "checkedAt": 1796766110,
           "group": "zadowolenie"
         },
         {
           "shop": "Alsen",
           "price": 599,
           "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-128667)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Fgigabyte-plyta-glowna-b650-gaming-x-ax-v2-am5-4ddr5-hdmi-dp-m-2-atx)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b650-gaming-x-ax-v2",
-          "checkedAt": 1796678940,
+          "checkedAt": 1796766114,
           "group": "AB"
         },
         {
           "shop": "OleOle",
           "price": 562.2,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1311972)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fplyty-glowne%2Fgigabyte-plyta-glowna-gigabyte-b650-gamin-x-ax-v2.bhtml%3Ffrom%3Dtd%26p%3D562.20)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b650-gaming-x-ax-v2",
-          "checkedAt": 1796678940,
+          "checkedAt": 1796766114,
           "group": "EURO"
         },
         {
-          "shop": "Komputronik",
-          "price": 562,
-          "url": "https://www.komputronik.pl/product/910865/plyta-glowna-gigabyte-b650-gaming-x-ax-v2.html",
-          "sourceAt": 1796660100,
+          "shop": "FoxKomputer",
+          "price": 675,
+          "url": "https://foxkomputer.pl/Gigabyte-Plyta-Gigabyte-B650-GAMING-X-AX-V2-AMD-B650-DDR5-SATA3-M-2-PCIe4-0-WiFi-BT-AM5-ATX-p159418",
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b650-gaming-x-ax-v2",
-          "checkedAt": 1796678940,
-          "group": "komputronik"
+          "checkedAt": 1796766114,
+          "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
-          "price": 581.05,
+          "price": 583.32,
           "url": "https://www.morele.net/plyta-glowna-gigabyte-b650-gaming-x-ax-v2-13172304/?sprzedawca=m",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b650-gaming-x-ax-v2",
-          "checkedAt": 1796678940,
+          "checkedAt": 1796766114,
           "group": "morelenet"
         },
         {
           "shop": "Proline",
           "price": 579,
           "url": "https://proline.pl/plyta-glowna-gigabyte-b650-gaming-x-ax-v2-am5-p8121787",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b650-gaming-x-ax-v2",
-          "checkedAt": 1796678940,
+          "checkedAt": 1796766114,
           "group": "proline"
         },
         {
           "shop": "Media Expert",
           "price": 562.2,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/plyty-glowne/plyta-glowna-gigabyte-b650-gaming-x-ax-v2",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b650-gaming-x-ax-v2",
-          "checkedAt": 1796678940,
+          "checkedAt": 1796766114,
           "group": "TERG"
         },
         {
           "shop": "al.to",
-          "price": 575.99,
+          "price": 569,
           "url": "https://www.al.to/p/1235292-plyta-glowna-socket-am5-gigabyte-b650-gaming-x-ax-v2.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b650-gaming-x-ax-v2",
-          "checkedAt": 1796678940,
+          "checkedAt": 1796766114,
           "group": "XKOM"
         },
         {
           "shop": "Zadowolenie",
           "price": 599,
           "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-128667)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Fgigabyte-plyta-glowna-b650-gaming-x-ax-v2-am5-4ddr5-hdmi-dp-m-2-atx)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b650-gaming-x-ax-v2",
-          "checkedAt": 1796678940,
+          "checkedAt": 1796766114,
           "group": "zadowolenie"
         },
         {
           "shop": "Alsen",
-          "price": 916,
+          "price": 917,
           "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-156322)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Fasus-plyta-glalwna-tuf-gaming-b650e-e-wifi-am5-4ddr5-hdmi-dp-atx)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-tuf-gaming-b650e-e-wifi",
-          "checkedAt": 1796678941,
+          "checkedAt": 1796766119,
           "group": "AB"
         },
         {
-          "shop": "RTV EURO AGD",
-          "price": 599,
-          "url": "https://www.euro.com.pl/plyty-glowne/asus-pl-gl-asus-tuf-gaming-b650e-e-wifi.bhtml",
-          "sourceAt": 1796660100,
-          "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-tuf-gaming-b650e-e-wifi",
-          "checkedAt": 1796678941,
-          "group": "EURO"
-        },
-        {
           "shop": "FoxKomputer",
-          "price": 756,
+          "price": 745,
           "url": "https://foxkomputer.pl/Asus-Plyta-Asus-TUF-GAMING-B650E-E-WIFI-AMD-B650-DDR5-SATA3-M-2-USB3-2-WiFi-BT-PCIe5-0-AM5-ATX-p154895",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-tuf-gaming-b650e-e-wifi",
-          "checkedAt": 1796678941,
+          "checkedAt": 1796766119,
           "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
           "price": 699,
           "url": "https://www.komputronik.pl/product/983385/plyta-glowna-asus-tuf-gaming-b650e-e-wifi.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-tuf-gaming-b650e-e-wifi",
-          "checkedAt": 1796678941,
+          "checkedAt": 1796766119,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
-          "price": 659,
+          "price": 699,
           "url": "https://www.morele.net/plyta-glowna-asus-tuf-gaming-b650e-e-wifi-14860333/?sprzedawca=m",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-tuf-gaming-b650e-e-wifi",
-          "checkedAt": 1796678941,
+          "checkedAt": 1796766119,
           "group": "morelenet"
         },
         {
           "shop": "al.to",
           "price": 672.1,
           "url": "https://www.al.to/p/1363000-plyta-glowna-socket-am5-asus-tuf-gaming-b650e-e-wifi.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-tuf-gaming-b650e-e-wifi",
-          "checkedAt": 1796678941,
+          "checkedAt": 1796766119,
           "group": "XKOM"
         },
         {
           "shop": "Zadowolenie",
           "price": 895,
           "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-156322)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Fasus-plyta-glalwna-tuf-gaming-b650e-e-wifi-am5-4ddr5-hdmi-dp-atx)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-tuf-gaming-b650e-e-wifi",
-          "checkedAt": 1796678941,
+          "checkedAt": 1796766119,
           "group": "zadowolenie"
         },
         {
           "shop": "Alsen",
-          "price": 888,
+          "price": 889,
           "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-144067)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Fgigabyte-plyta-glowna-b860-gaming-x-wifi6e)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b860-gaming-x-wifi6e",
-          "checkedAt": 1796678943,
+          "checkedAt": 1796766124,
           "group": "AB"
         },
         {
           "shop": "RTV EURO AGD",
           "price": 856.27,
           "url": "https://www.euro.com.pl/plyty-glowne/gigabyte-pl-gl-gigabyte-b860-gaming-x-wifi6e.bhtml",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b860-gaming-x-wifi6e",
-          "checkedAt": 1796678943,
+          "checkedAt": 1796766124,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
-          "price": 864,
+          "price": 859,
           "url": "https://foxkomputer.pl/Gigabyte-Plyta-glowna-B860-GAMING-X-WIFI6E-p151947",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b860-gaming-x-wifi6e",
-          "checkedAt": 1796678943,
+          "checkedAt": 1796766124,
           "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
-          "price": 892,
+          "price": 887,
           "url": "https://www.komputronik.pl/product/951052/plyta-glowna-gigabyte-b860-gaming-x-wifi6e.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b860-gaming-x-wifi6e",
-          "checkedAt": 1796678943,
+          "checkedAt": 1796766124,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
-          "price": 837.31,
+          "price": 801.98,
           "url": "https://www.morele.net/plyta-glowna-gigabyte-b860-gaming-x-wifi6e-14456121/?sprzedawca=m",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b860-gaming-x-wifi6e",
-          "checkedAt": 1796678943,
+          "checkedAt": 1796766124,
           "group": "morelenet"
         },
         {
           "shop": "Media Expert",
-          "price": 855.72,
+          "price": 856.27,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/plyty-glowne/plyta-glowna-gigabyte-b860m-gaming-x-wifi6e",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b860-gaming-x-wifi6e",
-          "checkedAt": 1796678943,
+          "checkedAt": 1796766124,
           "group": "TERG"
         },
         {
           "shop": "al.to",
-          "price": 880.4,
+          "price": 874.2,
           "url": "https://www.al.to/p/1306626-plyta-glowna-socket-1851-gigabyte-b860-gaming-x-wifi6e.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b860-gaming-x-wifi6e",
-          "checkedAt": 1796678943,
+          "checkedAt": 1796766124,
           "group": "XKOM"
         },
         {
           "shop": "Zadowolenie",
-          "price": 863,
+          "price": 864,
           "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-144067)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Fgigabyte-plyta-glowna-b860-gaming-x-wifi6e)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/gigabyte-b860-gaming-x-wifi6e",
-          "checkedAt": 1796678943,
+          "checkedAt": 1796766124,
           "group": "zadowolenie"
         },
         {
           "shop": "Alsen",
-          "price": 864,
+          "price": 865,
           "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-144078)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Fmsi-plyta-glowna-b860-gaming-plus-wifi-s1851-4ddr5-atx)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-b860-gaming-plus-wifi",
-          "checkedAt": 1796678944,
+          "checkedAt": 1796766128,
           "group": "AB"
         },
         {
           "shop": "FoxKomputer",
-          "price": 849,
+          "price": 844,
           "url": "https://foxkomputer.pl/MSI-Plyta-glowna-B860-GAMING-PLUS-WIFI-s1851-4DDR5-ATX-p146902",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-b860-gaming-plus-wifi",
-          "checkedAt": 1796678944,
+          "checkedAt": 1796766128,
           "group": "foxkomputer"
         },
         {
-          "shop": "Morele.net",
-          "price": 820.25,
-          "url": "https://www.morele.net/plyta-glowna-msi-b860-gaming-plus-wifi-14461258/?sprzedawca=m",
-          "sourceAt": 1796660100,
+          "shop": "Komputronik",
+          "price": 919,
+          "url": "https://www.komputronik.pl/product/948040/plyta-glowna-msi-b860-gaming-plus-wifi.html",
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-b860-gaming-plus-wifi",
-          "checkedAt": 1796678944,
+          "checkedAt": 1796766128,
+          "group": "komputronik"
+        },
+        {
+          "shop": "Morele.net",
+          "price": 855.1,
+          "url": "https://www.morele.net/plyta-glowna-msi-b860-gaming-plus-wifi-14461258/?sprzedawca=m",
+          "sourceAt": 1796746140,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-b860-gaming-plus-wifi",
+          "checkedAt": 1796766128,
           "group": "morelenet"
         },
         {
           "shop": "al.to",
-          "price": 855.1,
+          "price": 848.1,
           "url": "https://www.al.to/p/1306463-plyta-glowna-socket-1851-msi-b860-gaming-plus-wifi.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-b860-gaming-plus-wifi",
-          "checkedAt": 1796678944,
+          "checkedAt": 1796766128,
           "group": "XKOM"
         },
         {
           "shop": "Zadowolenie",
           "price": 844,
           "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-144078)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Fmsi-plyta-glowna-b860-gaming-plus-wifi-s1851-4ddr5-atx)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796746140,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-b860-gaming-plus-wifi",
-          "checkedAt": 1796678944,
+          "checkedAt": 1796766128,
           "group": "zadowolenie"
         },
         {
           "shop": "Alsen",
-          "price": 1000,
+          "price": 1001,
           "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-122613)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Fmsi-plyta-glowna-z790-gaming-plus-wifi-s1700-4ddr5-hdmi-atx)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-z790-gaming-plus-wifi",
-          "checkedAt": 1796678946,
+          "checkedAt": 1796766133,
           "group": "AB"
         },
         {
           "shop": "OleOle",
           "price": 799,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1315895)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fplyty-glowne%2Fmsi-z790-gaming-plus-wifi.bhtml%3Ffrom%3Dtd%26p%3D799.00)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-z790-gaming-plus-wifi",
-          "checkedAt": 1796678946,
+          "checkedAt": 1796766133,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
-          "price": 1007,
+          "price": 1008,
           "url": "https://foxkomputer.pl/MSI-Plyta-MSI-Z790-GAMING-PLUS-WIFI-Z790-DDR5-SATA3-M-2-USB3-2-WiFi-BT-PCIe5-0-s-1700-ATX-p157985",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-z790-gaming-plus-wifi",
-          "checkedAt": 1796678946,
+          "checkedAt": 1796766133,
           "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
           "price": 669,
           "url": "https://www.morele.net/plyta-glowna-msi-z790-gaming-plus-wifi-13120242/?sprzedawca=m",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-z790-gaming-plus-wifi",
-          "checkedAt": 1796678946,
+          "checkedAt": 1796766133,
           "group": "morelenet"
         },
         {
           "shop": "Proline",
           "price": 879,
           "url": "https://proline.pl/plyta-glowna-msi-z790-gaming-plus-wifi-ddr5-lga1700-p8120934",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-z790-gaming-plus-wifi",
-          "checkedAt": 1796678946,
+          "checkedAt": 1796766133,
           "group": "proline"
         },
         {
           "shop": "Sferis",
-          "price": 867.9,
+          "price": 871.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-386396)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fplyta-glowna-msi-z790-gaming-plus-wifi-i386396)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-z790-gaming-plus-wifi",
-          "checkedAt": 1796678946,
+          "checkedAt": 1796766133,
           "group": "sferis"
         },
         {
-          "shop": "Avans",
-          "price": 778.15,
-          "url": "https://www.avans.pl/komputery-i-tablety/podzespoly-komputerowe/plyty-glowne/plyta-glowna-msi-z790-gaming-plus-wifi",
-          "sourceAt": 1796660100,
+          "shop": "Media Expert",
+          "price": 772.43,
+          "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/plyty-glowne/plyta-glowna-msi-z790-gaming-plus-wifi",
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-z790-gaming-plus-wifi",
-          "checkedAt": 1796678946,
+          "checkedAt": 1796766133,
           "group": "TERG"
         },
         {
           "shop": "al.to",
           "price": 770.3,
           "url": "https://www.al.to/p/1195729-plyta-glowna-socket-1700-msi-z790-gaming-plus-wifi.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-z790-gaming-plus-wifi",
-          "checkedAt": 1796678946,
+          "checkedAt": 1796766133,
           "group": "XKOM"
         },
         {
           "shop": "Zadowolenie",
-          "price": 976,
+          "price": 977,
           "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-122613)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Fmsi-plyta-glowna-z790-gaming-plus-wifi-s1700-4ddr5-hdmi-atx)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/msi-z790-gaming-plus-wifi",
-          "checkedAt": 1796678946,
+          "checkedAt": 1796766133,
           "group": "zadowolenie"
         },
         {
           "shop": "Alsen",
-          "price": 2109,
+          "price": 2111,
           "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-138329)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Fasus-plyta-glowna-rog-strix-x870-a-gaming-wifi-am5-4ddr5-hdmi-usbc)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-x870-a-gaming-wifi",
-          "checkedAt": 1796678948,
+          "checkedAt": 1796766138,
           "group": "AB"
         },
         {
           "shop": "OleOle",
           "price": 1529,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1330853)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fplyty-glowne%2Fasus-pl-gl-asus-rog-strix-x870-a-g-w-atx-am5.bhtml%3Ffrom%3Dtd%26p%3D1529.00)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-x870-a-gaming-wifi",
-          "checkedAt": 1796678948,
+          "checkedAt": 1796766138,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
           "price": 2362,
           "url": "https://foxkomputer.pl/Asus-Plyta-Asus-ROG-STRIX-X870-A-GAMING-WIFI-AMD-X870-DDR5-SATA3-M-2-USB4-WiFi-BT-PCIe5-0-AM5-ATX-p48119",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-x870-a-gaming-wifi",
-          "checkedAt": 1796678948,
+          "checkedAt": 1796766138,
           "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
-          "price": 1561.99,
+          "price": 1557,
           "url": "https://www.morele.net/plyta-glowna-asus-rog-strix-x870-a-gaming-wifi-14137920/?sprzedawca=m",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-x870-a-gaming-wifi",
-          "checkedAt": 1796678948,
+          "checkedAt": 1796766138,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
-          "price": 1841.9,
+          "price": 1847.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-448620)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fplyta-glowna-asus-rog-strix-x870-a-gaming-wifi-i448620)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-x870-a-gaming-wifi",
-          "checkedAt": 1796678948,
+          "checkedAt": 1796766138,
           "group": "sferis"
         },
         {
-          "shop": "Avans",
-          "price": 1534.71,
-          "url": "https://www.avans.pl/komputery-i-tablety/podzespoly-komputerowe/plyty-glowne/plyta-glowna-asus-rog-strix-x870-a-gaming-wifi",
-          "sourceAt": 1796660100,
+          "shop": "Media Expert",
+          "price": 1529,
+          "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/plyty-glowne/plyta-glowna-asus-rog-strix-x870-a-gaming-wifi",
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-x870-a-gaming-wifi",
-          "checkedAt": 1796678948,
+          "checkedAt": 1796766138,
           "group": "TERG"
         },
         {
           "shop": "al.to",
-          "price": 1854.8,
+          "price": 1843.3,
           "url": "https://www.al.to/p/1281733-plyta-glowna-socket-am5-asus-rog-strix-x870-a-gaming-wifi.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-x870-a-gaming-wifi",
-          "checkedAt": 1796678948,
+          "checkedAt": 1796766138,
           "group": "XKOM"
         },
         {
           "shop": "Zadowolenie",
-          "price": 2059,
+          "price": 2061,
           "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-138329)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Fasus-plyta-glowna-rog-strix-x870-a-gaming-wifi-am5-4ddr5-hdmi-usbc)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-x870-a-gaming-wifi",
-          "checkedAt": 1796678948,
+          "checkedAt": 1796766138,
           "group": "zadowolenie"
         },
         {
           "shop": "Alsen",
-          "price": 1871,
+          "price": 1873,
           "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-140812)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Fasus-plyta-glowna-rog-strix-z890-e-gaming-wifi-s1851-4ddr5-tb4-atx-90mb1im0-m0eay0)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-z890-e-gaming-wifi-90mb1im0-m0eay0",
-          "checkedAt": 1796678949,
+          "checkedAt": 1796766143,
           "group": "AB"
         },
         {
           "shop": "RTV EURO AGD",
           "price": 1199,
           "url": "https://www.euro.com.pl/plyty-glowne/asus-plyta-glowna-asus-rog-str-z890e-gam-wifi.bhtml",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-z890-e-gaming-wifi-90mb1im0-m0eay0",
-          "checkedAt": 1796678949,
+          "checkedAt": 1796766143,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
-          "price": 1838,
+          "price": 1827,
           "url": "https://foxkomputer.pl/Asus-Plyta-glowna-ROG-STRIX-Z890-E-GAMING-WIFI-s1851-4DDR5-TB4-ATX-90MB1IM0-M0EAY0-p15309",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-z890-e-gaming-wifi-90mb1im0-m0eay0",
-          "checkedAt": 1796678949,
+          "checkedAt": 1796766143,
           "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
           "price": 1608.1,
           "url": "https://www.morele.net/plyta-glowna-asus-rog-strix-z890-e-gaming-wifi-14181838/?sprzedawca=m",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-z890-e-gaming-wifi-90mb1im0-m0eay0",
-          "checkedAt": 1796678949,
+          "checkedAt": 1796766143,
           "group": "morelenet"
         },
         {
-          "shop": "Avans",
+          "shop": "Media Expert",
           "price": 1199,
-          "url": "https://www.avans.pl/komputery-i-tablety/podzespoly-komputerowe/plyty-glowne/plyta-glowna-asus-rog-strix-z890-e-gaming-wifi",
-          "sourceAt": 1796660100,
+          "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/plyty-glowne/plyta-glowna-asus-rog-strix-z890-e-gaming-wifi",
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-z890-e-gaming-wifi-90mb1im0-m0eay0",
-          "checkedAt": 1796678949,
+          "checkedAt": 1796766143,
           "group": "TERG"
         },
         {
           "shop": "al.to",
           "price": 1672.2,
           "url": "https://www.al.to/p/1284483-plyta-glowna-socket-1851-asus-rog-strix-z890-e-gaming-wifi.html",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-z890-e-gaming-wifi-90mb1im0-m0eay0",
-          "checkedAt": 1796678949,
+          "checkedAt": 1796766143,
           "group": "XKOM"
         },
         {
           "shop": "Zadowolenie",
-          "price": 1827,
+          "price": 1829,
           "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-140812)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Fasus-plyta-glowna-rog-strix-z890-e-gaming-wifi-s1851-4ddr5-tb4-atx-90mb1im0-m0eay0)",
-          "sourceAt": 1796660100,
+          "sourceAt": 1796763780,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-rog-strix-z890-e-gaming-wifi-90mb1im0-m0eay0",
-          "checkedAt": 1796678949,
+          "checkedAt": 1796766143,
           "group": "zadowolenie"
         }
       ],
