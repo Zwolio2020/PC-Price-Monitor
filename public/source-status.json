@@ -1,552 +1,66 @@
 {
-  "generated": 1796852611,
-  "lastSuccess": "09.12.2026, 22:43",
+  "generated": 1796853403,
+  "lastSuccess": "09.12.2026, 22:56",
   "run": {
-    "at": 1796852611,
-    "attempted": 90,
-    "success": 90,
+    "at": 1796853403,
+    "attempted": 9,
+    "success": 9,
     "status": "ok"
   },
   "checks": [
     {
+      "model": "pc_cpu",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_gpu",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_ram",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_board",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_ssd",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_case",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 4
+    },
+    {
+      "model": "pc_cooler",
+      "shop": "FoxKomputer",
+      "status": 200,
+      "offers": 1
+    },
+    {
       "model": "pc_psu",
-      "shop": "CenyPC / Morele.net",
+      "shop": "CTI Store",
       "status": 200,
-      "offers": 2
+      "offers": 1
     },
     {
-      "model": "m_ram4_4",
-      "shop": "CenyPC",
+      "model": "pc_psu",
+      "shop": "Morele.net",
       "status": 200,
-      "offers": 14
-    },
-    {
-      "model": "m_ram4_5",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_ram4_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_ram4_7",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_ram4_8",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_ram4_9",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_ram4_10",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_ram4_11",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_ram4_12",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 6
-    },
-    {
-      "model": "m_ram4_13",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_ram4_14",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_ram5_3",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 10
-    },
-    {
-      "model": "m_ram5_4",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 14
-    },
-    {
-      "model": "m_ram5_5",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_ram5_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_ram5_7",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 15
-    },
-    {
-      "model": "m_ram5_8",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_ram5_9",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_ram5_10",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 9
-    },
-    {
-      "model": "m_ram5_11",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_ram5_12",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 9
-    },
-    {
-      "model": "m_ram5_13",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_ram5_14",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_gpuamd_4",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 5
-    },
-    {
-      "model": "m_gpuamd_5",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 6
-    },
-    {
-      "model": "m_gpuamd_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 5
-    },
-    {
-      "model": "m_gpuamd_7",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 4
-    },
-    {
-      "model": "m_gpuamd_8",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 7
-    },
-    {
-      "model": "m_gpuamd_9",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 7
-    },
-    {
-      "model": "m_gpuamd_10",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 5
-    },
-    {
-      "model": "m_gpuamd_11",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 9
-    },
-    {
-      "model": "m_gpuamd_12",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 4
-    },
-    {
-      "model": "m_gpuamd_13",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 7
-    },
-    {
-      "model": "m_gpuamd_14",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 4
-    },
-    {
-      "model": "m_gpunv_4",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_gpunv_5",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 6
-    },
-    {
-      "model": "m_gpunv_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 3
-    },
-    {
-      "model": "m_gpunv_7",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 5
-    },
-    {
-      "model": "m_gpunv_8",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 9
-    },
-    {
-      "model": "m_gpunv_9",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 10
-    },
-    {
-      "model": "m_gpunv_10",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 10
-    },
-    {
-      "model": "m_gpunv_11",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 9
-    },
-    {
-      "model": "m_gpunv_12",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_gpunv_13",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 5
-    },
-    {
-      "model": "m_gpunv_14",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 10
-    },
-    {
-      "model": "m_cpuamd_4",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 6
-    },
-    {
-      "model": "m_cpuamd_5",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_cpuamd_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_cpuamd_7",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_cpuamd_8",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 9
-    },
-    {
-      "model": "m_cpuamd_9",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_cpuamd_10",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 4
-    },
-    {
-      "model": "m_cpuamd_11",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 15
-    },
-    {
-      "model": "m_cpuamd_12",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 15
-    },
-    {
-      "model": "m_cpuamd_13",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 8
-    },
-    {
-      "model": "m_cpuamd_14",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_cpuintel_4",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_cpuintel_5",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 9
-    },
-    {
-      "model": "m_cpuintel_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 10
-    },
-    {
-      "model": "m_cpuintel_7",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_cpuintel_8",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 9
-    },
-    {
-      "model": "m_cpuintel_9",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_cpuintel_10",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 9
-    },
-    {
-      "model": "m_cpuintel_11",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_cpuintel_12",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_cpuintel_13",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 5
-    },
-    {
-      "model": "m_cpuintel_14",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_ssd_4",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 14
-    },
-    {
-      "model": "m_ssd_5",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_ssd_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_ssd_7",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 15
-    },
-    {
-      "model": "m_ssd_8",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_ssd_9",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_ssd_10",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 15
-    },
-    {
-      "model": "m_ssd_11",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 10
-    },
-    {
-      "model": "m_ssd_12",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 14
-    },
-    {
-      "model": "m_ssd_13",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 7
-    },
-    {
-      "model": "m_ssd_14",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_boards_4",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_boards_5",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 12
-    },
-    {
-      "model": "m_boards_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_boards_7",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 10
-    },
-    {
-      "model": "m_boards_8",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_boards_9",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 10
-    },
-    {
-      "model": "m_boards_10",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 10
-    },
-    {
-      "model": "m_boards_11",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 7
-    },
-    {
-      "model": "m_boards_12",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 13
-    },
-    {
-      "model": "m_boards_13",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 11
-    },
-    {
-      "model": "m_boards_14",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 10
+      "offers": 1
     }
   ],
   "models": {
@@ -617,12 +131,12 @@
           "shop": "Morele.net",
           "price": 1279,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "sourceAt": 1796851592,
-          "observedAt": 1796851592,
+          "sourceAt": 1796853385,
+          "observedAt": 1796853385,
           "gtin": "4251538815963",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "checkedAt": 1796851592,
+          "checkedAt": 1796853385,
           "group": "morelenet"
         },
         {
@@ -744,12 +258,12 @@
           "shop": "Morele.net",
           "price": 4940.71,
           "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "sourceAt": 1796851594,
-          "observedAt": 1796851594,
+          "sourceAt": 1796853387,
+          "observedAt": 1796853387,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "checkedAt": 1796851594,
+          "checkedAt": 1796853387,
           "group": "morelenet"
         },
         {
@@ -870,12 +384,12 @@
           "shop": "Morele.net",
           "price": 2379,
           "url": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "sourceAt": 1796851596,
-          "observedAt": 1796851596,
+          "sourceAt": 1796853389,
+          "observedAt": 1796853389,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "checkedAt": 1796851596,
+          "checkedAt": 1796853389,
           "group": "morelenet"
         },
         {
@@ -951,18 +465,18 @@
       "shops": [
         "Morele.net"
       ],
-      "sourceAt": 1796851600,
+      "sourceAt": 1796853392,
       "selected": [
         {
           "shop": "Morele.net",
           "price": 1030.19,
           "url": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "sourceAt": 1796851600,
-          "observedAt": 1796851600,
+          "sourceAt": 1796853392,
+          "observedAt": 1796853392,
           "gtin": "4711377290616",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "checkedAt": 1796851600,
+          "checkedAt": 1796853392,
           "group": "morelenet"
         }
       ],
@@ -1036,12 +550,12 @@
           "shop": "Morele.net",
           "price": 699,
           "url": "https://www.morele.net/dysk-ssd-lexar-nq790-1tb-m-2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng-13847905/?sprzedawca=m",
-          "sourceAt": 1796851602,
-          "observedAt": 1796851602,
+          "sourceAt": 1796853394,
+          "observedAt": 1796853394,
           "gtin": "1084336713222",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/dysk-ssd-lexar-nq790-1tb-m-2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng-13847905/?sprzedawca=m",
-          "checkedAt": 1796851602,
+          "checkedAt": 1796853394,
           "group": "morelenet"
         },
         {
@@ -1102,18 +616,18 @@
       "shops": [
         "FoxKomputer"
       ],
-      "sourceAt": 1796851604,
+      "sourceAt": 1796853398,
       "selected": [
         {
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1796851604,
-          "observedAt": 1796851604,
+          "sourceAt": 1796853398,
+          "observedAt": 1796853398,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1796851604,
+          "checkedAt": 1796853398,
           "group": "foxkomputer"
         }
       ],
@@ -1138,25 +652,25 @@
           "shop": "CTI Store",
           "price": 394.69,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1796851607,
-          "observedAt": 1796851607,
+          "sourceAt": 1796853400,
+          "observedAt": 1796853400,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1796851607,
+          "checkedAt": 1796853400,
           "group": "ctistore"
         },
         {
           "shop": "Morele.net",
           "price": 349,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1796851609,
-          "observedAt": 1796851609,
+          "sourceAt": 1796853402,
+          "observedAt": 1796853402,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1796851609,
+          "checkedAt": 1796853402,
           "group": "morelenet"
         },
         {
@@ -1174,7 +688,7 @@
     },
     "my_case": {
       "valid": true,
-      "price": 194,
+      "price": 195,
       "groups": [
         "EURO",
         "foxkomputer",
@@ -1186,36 +700,36 @@
         "RTV EURO AGD",
         "FoxKomputer"
       ],
-      "sourceAt": 1796763780,
+      "sourceAt": 1796837760,
       "selected": [
         {
           "shop": "OleOle",
           "price": 159,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1209345)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fobudowy-pc%2Fmsi-obudowa-pc-msi-mag-forge-100m.bhtml%3Ffrom%3Dtd%26p%3D159.00)",
-          "sourceAt": 1796763780,
+          "sourceAt": 1796837760,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796766085,
+          "checkedAt": 1796853396,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
-          "price": 264,
+          "price": 267,
           "url": "https://foxkomputer.pl/MSI-Obudowa-MSI-MAG-FORGE-100M-ATX-Midi-z-oknem-bez-zasilacza-p39514",
-          "sourceAt": 1796763780,
+          "sourceAt": 1796837760,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796766085,
+          "checkedAt": 1796853396,
           "group": "foxkomputer"
         },
         {
           "shop": "Media Expert",
           "price": 159,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/obudowy/obudowa-msi-mag-forge-100m",
-          "sourceAt": 1796763780,
+          "sourceAt": 1796837760,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796766085,
+          "checkedAt": 1796853396,
           "group": "TERG"
         }
       ],
@@ -1292,12 +806,12 @@
           "shop": "Morele.net",
           "price": 1279,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "sourceAt": 1796851592,
-          "observedAt": 1796851592,
+          "sourceAt": 1796853385,
+          "observedAt": 1796853385,
           "gtin": "4251538815963",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "checkedAt": 1796851592,
+          "checkedAt": 1796853385,
           "group": "morelenet"
         },
         {
@@ -1384,12 +898,12 @@
           "shop": "Morele.net",
           "price": 4940.71,
           "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "sourceAt": 1796851594,
-          "observedAt": 1796851594,
+          "sourceAt": 1796853387,
+          "observedAt": 1796853387,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "checkedAt": 1796851594,
+          "checkedAt": 1796853387,
           "group": "morelenet"
         },
         {
@@ -1466,12 +980,12 @@
           "shop": "Morele.net",
           "price": 2379,
           "url": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "sourceAt": 1796851596,
-          "observedAt": 1796851596,
+          "sourceAt": 1796853389,
+          "observedAt": 1796853389,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "checkedAt": 1796851596,
+          "checkedAt": 1796853389,
           "group": "morelenet"
         },
         {
@@ -1528,12 +1042,12 @@
           "shop": "Morele.net",
           "price": 1030.19,
           "url": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "sourceAt": 1796851600,
-          "observedAt": 1796851600,
+          "sourceAt": 1796853392,
+          "observedAt": 1796853392,
           "gtin": "4711377290616",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "checkedAt": 1796851600,
+          "checkedAt": 1796853392,
           "group": "morelenet"
         },
         {
@@ -1570,12 +1084,12 @@
           "shop": "Morele.net",
           "price": 699,
           "url": "https://www.morele.net/dysk-ssd-lexar-nq790-1tb-m-2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng-13847905/?sprzedawca=m",
-          "sourceAt": 1796851602,
-          "observedAt": 1796851602,
+          "sourceAt": 1796853394,
+          "observedAt": 1796853394,
           "gtin": "1084336713222",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/dysk-ssd-lexar-nq790-1tb-m-2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng-13847905/?sprzedawca=m",
-          "checkedAt": 1796851602,
+          "checkedAt": 1796853394,
           "group": "morelenet"
         },
         {
@@ -1622,37 +1136,37 @@
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1796851604,
-          "observedAt": 1796851604,
+          "sourceAt": 1796853398,
+          "observedAt": 1796853398,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1796851604,
+          "checkedAt": 1796853398,
           "group": "foxkomputer"
         },
         {
           "shop": "CTI Store",
           "price": 394.69,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1796851607,
-          "observedAt": 1796851607,
+          "sourceAt": 1796853400,
+          "observedAt": 1796853400,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1796851607,
+          "checkedAt": 1796853400,
           "group": "ctistore"
         },
         {
           "shop": "Morele.net",
           "price": 349,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1796851609,
-          "observedAt": 1796851609,
+          "sourceAt": 1796853402,
+          "observedAt": 1796853402,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1796851609,
+          "checkedAt": 1796853402,
           "group": "morelenet"
         },
         {
@@ -1669,30 +1183,30 @@
           "shop": "OleOle",
           "price": 159,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1209345)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fobudowy-pc%2Fmsi-obudowa-pc-msi-mag-forge-100m.bhtml%3Ffrom%3Dtd%26p%3D159.00)",
-          "sourceAt": 1796763780,
+          "sourceAt": 1796837760,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796766085,
+          "checkedAt": 1796853396,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
-          "price": 264,
+          "price": 267,
           "url": "https://foxkomputer.pl/MSI-Obudowa-MSI-MAG-FORGE-100M-ATX-Midi-z-oknem-bez-zasilacza-p39514",
-          "sourceAt": 1796763780,
+          "sourceAt": 1796837760,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796766085,
+          "checkedAt": 1796853396,
           "group": "foxkomputer"
         },
         {
           "shop": "Media Expert",
           "price": 159,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/obudowy/obudowa-msi-mag-forge-100m",
-          "sourceAt": 1796763780,
+          "sourceAt": 1796837760,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796766085,
+          "checkedAt": 1796853396,
           "group": "TERG"
         }
       ],
