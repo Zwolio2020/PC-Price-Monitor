@@ -1,13 +1,85 @@
 {
-  "generated": 1796939789,
-  "lastSuccess": "10.12.2026, 22:44",
+  "generated": 1796940706,
+  "lastSuccess": "10.12.2026, 23:11",
   "run": {
-    "at": 1796939789,
-    "attempted": 0,
-    "success": 0,
-    "status": "cached"
+    "at": 1796940706,
+    "attempted": 12,
+    "success": 11,
+    "status": "partial"
   },
-  "checks": [],
+  "checks": [
+    {
+      "model": "m_ram4_1",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 10
+    },
+    {
+      "model": "pc_cpu",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_gpu",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_ram",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_board",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_ssd",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_ssd",
+      "shop": "Komputronik",
+      "error": "HTTP 403"
+    },
+    {
+      "model": "pc_ssd",
+      "shop": "Proline",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_case",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 3
+    },
+    {
+      "model": "pc_cooler",
+      "shop": "FoxKomputer",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_psu",
+      "shop": "CTI Store",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_psu",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    }
+  ],
   "models": {
     "my_cpu": {
       "valid": true,
@@ -76,12 +148,12 @@
           "shop": "Morele.net",
           "price": 1268.25,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "sourceAt": 1796938903,
-          "observedAt": 1796938903,
+          "sourceAt": 1796940684,
+          "observedAt": 1796940684,
           "gtin": "4251538815963",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "checkedAt": 1796938903,
+          "checkedAt": 1796940684,
           "group": "morelenet"
         },
         {
@@ -203,12 +275,12 @@
           "shop": "Morele.net",
           "price": 4940.71,
           "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "sourceAt": 1796938906,
-          "observedAt": 1796938906,
+          "sourceAt": 1796940686,
+          "observedAt": 1796940686,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "checkedAt": 1796938906,
+          "checkedAt": 1796940686,
           "group": "morelenet"
         },
         {
@@ -329,12 +401,12 @@
           "shop": "Morele.net",
           "price": 2379,
           "url": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "sourceAt": 1796938908,
-          "observedAt": 1796938908,
+          "sourceAt": 1796940688,
+          "observedAt": 1796940688,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "checkedAt": 1796938908,
+          "checkedAt": 1796940688,
           "group": "morelenet"
         },
         {
@@ -410,18 +482,18 @@
       "shops": [
         "Morele.net"
       ],
-      "sourceAt": 1796938910,
+      "sourceAt": 1796940690,
       "selected": [
         {
           "shop": "Morele.net",
           "price": 1027.94,
           "url": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "sourceAt": 1796938910,
-          "observedAt": 1796938910,
+          "sourceAt": 1796940690,
+          "observedAt": 1796940690,
           "gtin": "4711377290616",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "checkedAt": 1796938910,
+          "checkedAt": 1796940690,
           "group": "morelenet"
         }
       ],
@@ -499,24 +571,24 @@
           "shop": "Morele.net",
           "price": 1159,
           "url": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "sourceAt": 1796938913,
-          "observedAt": 1796938913,
+          "sourceAt": 1796940692,
+          "observedAt": 1796940692,
           "gtin": "8806094215021",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "checkedAt": 1796938913,
+          "checkedAt": 1796940692,
           "group": "morelenet"
         },
         {
           "shop": "Proline",
           "price": 999,
           "url": "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067",
-          "sourceAt": 1796938915,
-          "observedAt": 1796938915,
+          "sourceAt": 1796940696,
+          "observedAt": 1796940696,
           "gtin": "8806094215021",
           "via": "direct",
           "sourceUrl": "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067",
-          "checkedAt": 1796938915,
+          "checkedAt": 1796940696,
           "group": "proline"
         },
         {
@@ -574,7 +646,7 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1796918197
+          "lastAttempt": 1796940694
         }
       ]
     },
@@ -587,18 +659,18 @@
       "shops": [
         "FoxKomputer"
       ],
-      "sourceAt": 1796938929,
+      "sourceAt": 1796940700,
       "selected": [
         {
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1796938929,
-          "observedAt": 1796938929,
+          "sourceAt": 1796940700,
+          "observedAt": 1796940700,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1796938929,
+          "checkedAt": 1796940700,
           "group": "foxkomputer"
         }
       ],
@@ -623,25 +695,25 @@
           "shop": "CTI Store",
           "price": 392.97,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1796938932,
-          "observedAt": 1796938932,
+          "sourceAt": 1796940702,
+          "observedAt": 1796940702,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1796938932,
+          "checkedAt": 1796940702,
           "group": "ctistore"
         },
         {
           "shop": "Morele.net",
           "price": 349,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1796938934,
-          "observedAt": 1796938934,
+          "sourceAt": 1796940704,
+          "observedAt": 1796940704,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1796938934,
+          "checkedAt": 1796940704,
           "group": "morelenet"
         },
         {
@@ -658,49 +730,37 @@
       "errors": []
     },
     "my_case": {
-      "valid": true,
-      "price": 195,
+      "valid": false,
+      "price": null,
       "groups": [
         "EURO",
-        "foxkomputer",
         "TERG"
       ],
       "shops": [
         "Media Expert",
         "OleOle",
-        "RTV EURO AGD",
-        "FoxKomputer"
+        "RTV EURO AGD"
       ],
-      "sourceAt": 1796837760,
+      "sourceAt": 1796917320,
       "selected": [
         {
           "shop": "OleOle",
           "price": 159,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1209345)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fobudowy-pc%2Fmsi-obudowa-pc-msi-mag-forge-100m.bhtml%3Ffrom%3Dtd%26p%3D159.00)",
-          "sourceAt": 1796837760,
+          "sourceAt": 1796917320,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796853396,
+          "checkedAt": 1796940698,
           "group": "EURO"
-        },
-        {
-          "shop": "FoxKomputer",
-          "price": 267,
-          "url": "https://foxkomputer.pl/MSI-Obudowa-MSI-MAG-FORGE-100M-ATX-Midi-z-oknem-bez-zasilacza-p39514",
-          "sourceAt": 1796837760,
-          "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796853396,
-          "group": "foxkomputer"
         },
         {
           "shop": "Media Expert",
           "price": 159,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/obudowy/obudowa-msi-mag-forge-100m",
-          "sourceAt": 1796837760,
+          "sourceAt": 1796917320,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796853396,
+          "checkedAt": 1796940698,
           "group": "TERG"
         }
       ],
@@ -779,12 +839,12 @@
           "shop": "Morele.net",
           "price": 1268.25,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "sourceAt": 1796938903,
-          "observedAt": 1796938903,
+          "sourceAt": 1796940684,
+          "observedAt": 1796940684,
           "gtin": "4251538815963",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "checkedAt": 1796938903,
+          "checkedAt": 1796940684,
           "group": "morelenet"
         },
         {
@@ -871,12 +931,12 @@
           "shop": "Morele.net",
           "price": 4940.71,
           "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "sourceAt": 1796938906,
-          "observedAt": 1796938906,
+          "sourceAt": 1796940686,
+          "observedAt": 1796940686,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "checkedAt": 1796938906,
+          "checkedAt": 1796940686,
           "group": "morelenet"
         },
         {
@@ -953,12 +1013,12 @@
           "shop": "Morele.net",
           "price": 2379,
           "url": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "sourceAt": 1796938908,
-          "observedAt": 1796938908,
+          "sourceAt": 1796940688,
+          "observedAt": 1796940688,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "checkedAt": 1796938908,
+          "checkedAt": 1796940688,
           "group": "morelenet"
         },
         {
@@ -1015,12 +1075,12 @@
           "shop": "Morele.net",
           "price": 1027.94,
           "url": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "sourceAt": 1796938910,
-          "observedAt": 1796938910,
+          "sourceAt": 1796940690,
+          "observedAt": 1796940690,
           "gtin": "4711377290616",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "checkedAt": 1796938910,
+          "checkedAt": 1796940690,
           "group": "morelenet"
         },
         {
@@ -1057,24 +1117,24 @@
           "shop": "Morele.net",
           "price": 1159,
           "url": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "sourceAt": 1796938913,
-          "observedAt": 1796938913,
+          "sourceAt": 1796940692,
+          "observedAt": 1796940692,
           "gtin": "8806094215021",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "checkedAt": 1796938913,
+          "checkedAt": 1796940692,
           "group": "morelenet"
         },
         {
           "shop": "Proline",
           "price": 999,
           "url": "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067",
-          "sourceAt": 1796938915,
-          "observedAt": 1796938915,
+          "sourceAt": 1796940696,
+          "observedAt": 1796940696,
           "gtin": "8806094215021",
           "via": "direct",
           "sourceUrl": "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067",
-          "checkedAt": 1796938915,
+          "checkedAt": 1796940696,
           "group": "proline"
         },
         {
@@ -1131,37 +1191,37 @@
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1796938929,
-          "observedAt": 1796938929,
+          "sourceAt": 1796940700,
+          "observedAt": 1796940700,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1796938929,
+          "checkedAt": 1796940700,
           "group": "foxkomputer"
         },
         {
           "shop": "CTI Store",
           "price": 392.97,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1796938932,
-          "observedAt": 1796938932,
+          "sourceAt": 1796940702,
+          "observedAt": 1796940702,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1796938932,
+          "checkedAt": 1796940702,
           "group": "ctistore"
         },
         {
           "shop": "Morele.net",
           "price": 349,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1796938934,
-          "observedAt": 1796938934,
+          "sourceAt": 1796940704,
+          "observedAt": 1796940704,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1796938934,
+          "checkedAt": 1796940704,
           "group": "morelenet"
         },
         {
@@ -1178,30 +1238,20 @@
           "shop": "OleOle",
           "price": 159,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1209345)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fobudowy-pc%2Fmsi-obudowa-pc-msi-mag-forge-100m.bhtml%3Ffrom%3Dtd%26p%3D159.00)",
-          "sourceAt": 1796837760,
+          "sourceAt": 1796917320,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796853396,
+          "checkedAt": 1796940698,
           "group": "EURO"
-        },
-        {
-          "shop": "FoxKomputer",
-          "price": 267,
-          "url": "https://foxkomputer.pl/MSI-Obudowa-MSI-MAG-FORGE-100M-ATX-Midi-z-oknem-bez-zasilacza-p39514",
-          "sourceAt": 1796837760,
-          "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796853396,
-          "group": "foxkomputer"
         },
         {
           "shop": "Media Expert",
           "price": 159,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/obudowy/obudowa-msi-mag-forge-100m",
-          "sourceAt": 1796837760,
+          "sourceAt": 1796917320,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1796853396,
+          "checkedAt": 1796940698,
           "group": "TERG"
         }
       ],
@@ -1239,13 +1289,13 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1796918197
+          "lastAttempt": 1796940694
         }
       ]
     },
     "market_ram4": {
       "valid": true,
-      "price": 104.82037023467608,
+      "price": 104.84509052535789,
       "groups": [
         "AB",
         "EURO",
@@ -1257,9 +1307,9 @@
         "TERG",
         "XKOM",
         "zadowolenie",
-        "empik",
         "vobis",
-        "proline"
+        "proline",
+        "empik"
       ],
       "shops": [
         "FoxKomputer",
@@ -1275,12 +1325,12 @@
         "Morele.net",
         "al.to",
         "x-kom",
-        "Empik",
         "Vobis",
         "Neonet",
-        "Proline"
+        "Proline",
+        "Empik"
       ],
-      "sourceAt": 1796831820,
+      "sourceAt": 1796834280,
       "selected": [
         {
           "shop": "Alsen",
@@ -1386,90 +1436,80 @@
           "shop": "Alsen",
           "price": 1394,
           "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-50886)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Fg-skill-pamiec-do-pc-ddr4-32gb-2x16gb-ripjawsv-3600mhz-cl18-xmp2-black)",
-          "sourceAt": 1796831820,
+          "sourceAt": 1796917680,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl18-f4-3600c18d-32gvk",
-          "checkedAt": 1796854294,
+          "checkedAt": 1796940681,
           "group": "AB"
-        },
-        {
-          "shop": "Empik",
-          "price": 1299.99,
-          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(289664)product(52029-p1318290219)ttid(3)url(https%3A%2F%2Fwww.empik.com%2Fpamiec-ram-g-skill-32gb-2x16gb-3600mhz-ddr4-cl18-g-skill%2Cp1318290219%2Celektronika-p%3FmpShopId%3D0)",
-          "sourceAt": 1796831820,
-          "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl18-f4-3600c18d-32gvk",
-          "checkedAt": 1796854294,
-          "group": "empik"
         },
         {
           "shop": "FoxKomputer",
           "price": 1300,
           "url": "https://foxkomputer.pl/G-SKILL-Zestaw-pamieci-G-SKILL-RipjawsV-F4-3600C18D-32GVK-DDR4-DIMM-2-x-16-GB-3600-MHz-CL18-p158169",
-          "sourceAt": 1796831820,
+          "sourceAt": 1796917680,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl18-f4-3600c18d-32gvk",
-          "checkedAt": 1796854294,
+          "checkedAt": 1796940681,
           "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
-          "price": 1192.56,
+          "price": 1190.59,
           "url": "https://www.morele.net/pamiec-g-skill-ripjaws-v-ddr4-32-gb-3600mhz-cl18-f4-3600c18d-32gvk-6337760/?sprzedawca=m",
-          "sourceAt": 1796831820,
+          "sourceAt": 1796917680,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl18-f4-3600c18d-32gvk",
-          "checkedAt": 1796854294,
+          "checkedAt": 1796940681,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
           "price": 1598.4,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-200554)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fg-skill-ddr4-ripjawsv-2x16gb-3600mhz-cl18-xmp2-blac-i200554)",
-          "sourceAt": 1796831820,
+          "sourceAt": 1796917680,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl18-f4-3600c18d-32gvk",
-          "checkedAt": 1796854294,
+          "checkedAt": 1796940681,
           "group": "sferis"
         },
         {
           "shop": "TechLord",
           "price": 1199,
           "url": "https://techlord.pl/gskill-ripjaws-v-32gb-2x16gb-ddr4-3600mhz-cl18-p-1361.html",
-          "sourceAt": 1796831820,
+          "sourceAt": 1796917680,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl18-f4-3600c18d-32gvk",
-          "checkedAt": 1796854294,
+          "checkedAt": 1796940681,
           "group": "techlord"
         },
         {
           "shop": "Media Expert",
           "price": 1349,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/pamieci-ram/pamiec-ram-g-skill-ripjaws-v-32gb-2x16gb-ddr4-3600mt-s-cl18",
-          "sourceAt": 1796831820,
+          "sourceAt": 1796917680,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl18-f4-3600c18d-32gvk",
-          "checkedAt": 1796854294,
+          "checkedAt": 1796940681,
           "group": "TERG"
         },
         {
           "shop": "al.to",
           "price": 1349,
           "url": "https://www.al.to/p/655049-pamiec-ram-ddr4-g-skill-32gb--2x16gb--3600mhz-cl18-ripjawsv.html",
-          "sourceAt": 1796831820,
+          "sourceAt": 1796917680,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl18-f4-3600c18d-32gvk",
-          "checkedAt": 1796854294,
+          "checkedAt": 1796940681,
           "group": "XKOM"
         },
         {
           "shop": "Zadowolenie",
           "price": 1382,
           "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-50886)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Fg-skill-pamiec-do-pc-ddr4-32gb-2x16gb-ripjawsv-3600mhz-cl18-xmp2-black)",
-          "sourceAt": 1796831820,
+          "sourceAt": 1796917680,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl18-f4-3600c18d-32gvk",
-          "checkedAt": 1796854294,
+          "checkedAt": 1796940681,
           "group": "zadowolenie"
         },
         {
