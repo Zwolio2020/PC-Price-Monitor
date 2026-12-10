@@ -3,11 +3,13 @@ import {parseSource} from './lib/providers.mjs';import {emptyState,signature,sna
 import {kwgtPayload} from './lib/kwgt-v8.mjs';
 import {fastPayload} from './lib/kwgt-fast.mjs';
 import {intervalPayload} from './lib/kwgt-v9.mjs';
+import {migrateMySsd} from './lib/migrate-my-ssd.mjs';
 const root=path.dirname(fileURLToPath(import.meta.url));
 export function nextDue(source,state){if(!state)return 0;if(state.error)return state.lastAttempt+(state.status===403||state.status===429?21600:3600);const oldest=state.offers?.length?Math.min(...state.offers.map(o=>o.sourceAt)):state.lastAttempt;return Math.max(state.lastAttempt+60,Math.min(state.lastAttempt+source.intervalSeconds,oldest+source.staleSeconds*5/6))}
 const save=(file,data)=>{fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file+'.tmp',JSON.stringify(data,null,2));fs.renameSync(file+'.tmp',file)};
 export async function run({dir=root,request=fetch,force=false,clock=()=>Math.floor(Date.now()/1000),delay=1200,limit=Infinity,maxDuration=420}={}){
  const c=JSON.parse(fs.readFileSync(path.join(dir,'config.json'))),statePath=path.join(dir,'state.json');
+ migrateMySsd(dir,clock);
  const state=fs.existsSync(statePath)?JSON.parse(fs.readFileSync(statePath)):emptyState(c);if(state.signature!==signature(c))throw Error('Zmieniono metodę lub koszyk: zachowaj state.json i rozpocznij nową historię.');
  let attempted=0,success=0;const known=new Set(),details=[],started=clock();
  for(const [id,product]of Object.entries(c.products))for(const source of product.sources){

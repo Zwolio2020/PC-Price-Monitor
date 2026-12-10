@@ -1,5 +1,6 @@
 import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';
 import {signature} from './lib/model.mjs';
+import {migrateMySsd} from './lib/migrate-my-ssd.mjs';
 export function migrateMarket120(dir){
  const stateFile=path.join(dir,'state.json');if(!fs.existsSync(stateFile))return false;
  const read=p=>JSON.parse(fs.readFileSync(path.join(dir,p))),c=read('config.json'),old=read('state.json');
@@ -29,4 +30,7 @@ export function migrateMarket120(dir){
  fs.writeFileSync(stateFile+'.tmp',JSON.stringify(next,null,2));fs.renameSync(stateFile+'.tmp',stateFile);
  console.log('PC MARKET: nowy koszyk 120 modeli. Zachowano MY PC, surowe odczyty i archiwum starego rynku.');return true;
 }
-if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))migrateMarket120(path.dirname(fileURLToPath(import.meta.url)));
+if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
+ const dir=path.dirname(fileURLToPath(import.meta.url));
+ if(!migrateMySsd(dir))migrateMarket120(dir);
+}

@@ -1,9 +1,11 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {parseSource} from '../lib/providers.mjs';
 const c=JSON.parse(fs.readFileSync(new URL('../config.json',import.meta.url))),t=1795968000;
+const previousSsd=JSON.parse(fs.readFileSync(new URL('../archive/before-my-ssd-config.json',import.meta.url))).product;
 const fixture=name=>JSON.parse(fs.readFileSync(new URL('fixtures/'+name+'.json',import.meta.url)));
 const html=products=>products.map(p=>'<script type="application/ld+json">'+JSON.stringify(p)+'</script>').join('');
 for(const [name,id,shop,price]of [['gpu_morele','pc_gpu','Morele.net',4746.88],['gpu_komputronik','pc_gpu','Komputronik',4557],['cpu_morele','pc_cpu','Morele.net',1263.41],['ram_morele','pc_ram','Morele.net',2299],['ssd_morele','pc_ssd','Morele.net',699],['psu_morele','pc_psu','Morele.net',369]])test('saved real public product data: '+name,()=>{
- const source=c.products[id].sources.find(s=>s.shop===shop);assert.equal(parseSource(html(fixture(name).products),source,c.products[id],t)[0].price,price);
+ const product=name==='ssd_morele'?previousSsd:c.products[id];
+ const source=product.sources.find(s=>s.shop===shop);assert.equal(parseSource(html(fixture(name).products),source,product,t)[0].price,price);
 });
 test('rejects different SKU/EAN, foreign currency, used stock, other seller and expired price',()=>{
  const product=c.products.pc_gpu,source=product.sources.find(s=>s.shop==='Morele.net'),original=fixture('gpu_morele').products[0];

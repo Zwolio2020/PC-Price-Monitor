@@ -1,0 +1,37 @@
+{
+  "signature": "99faf2b6681939c33fe6218191bdafd78427ebd22c0dc09e814cb1daff24e01b",
+  "part": {
+    "name": "Lexar NQ790 1TB",
+    "priceKey": "pc_ssd",
+    "missing": null
+  },
+  "product": {
+    "name": "Dysk SSD Lexar NQ790 1TB M.2 2280 PCI-E x4 Gen4 NVMe",
+    "mpn": "LNQ790X001T-RNNNG",
+    "gtin": "01084336713222",
+    "minGroups": 3,
+    "sources": [
+      {
+        "shop": "CenyPC",
+        "parser": "cenypc",
+        "url": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
+        "intervalSeconds": 86400,
+        "staleSeconds": 129600
+      },
+      {
+        "shop": "Morele.net",
+        "parser": "jsonld",
+        "url": "https://www.morele.net/dysk-ssd-lexar-nq790-1tb-m-2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng-13847905/?sprzedawca=m",
+        "intervalSeconds": 900,
+        "staleSeconds": 7200
+      },
+      {
+        "shop": "x-kom",
+        "parser": "jsonld",
+        "url": "https://www.x-kom.pl/p/1273616-dysk-ssd-lexar-1tb-m.2-pcie-gen4-nvme-nq790.html",
+        "intervalSeconds": 900,
+        "staleSeconds": 7200
+      }
+    ]
+  }
+}

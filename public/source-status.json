@@ -1,36 +1,18 @@
 {
-  "generated": 1796873201,
-  "lastSuccess": "10.12.2026, 04:26",
+  "generated": 1796873253,
+  "lastSuccess": "10.12.2026, 04:27",
   "run": {
-    "at": 1796873201,
-    "attempted": 8,
-    "success": 8,
+    "at": 1796873253,
+    "attempted": 4,
+    "success": 4,
     "status": "ok"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
+      "model": "pc_ssd",
+      "shop": "CenyPC",
       "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "offers": 13
     },
     {
       "model": "pc_ssd",
@@ -39,20 +21,14 @@
       "offers": 1
     },
     {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
+      "model": "pc_ssd",
+      "shop": "Komputronik",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
+      "model": "pc_ssd",
+      "shop": "Proline",
       "status": 200,
       "offers": 1
     }
@@ -484,110 +460,144 @@
     },
     "my_ssd": {
       "valid": true,
-      "price": 792.52,
+      "price": 1113.97,
       "groups": [
-        "AB",
+        "EURO",
         "foxkomputer",
+        "komputronik",
         "morelenet",
+        "proline",
+        "sferis",
         "techlord",
         "TERG",
-        "XKOM",
-        "zadowolenie"
+        "vobis",
+        "XKOM"
       ],
       "shops": [
         "al.to",
         "x-kom",
-        "Morele.net",
         "Neonet",
-        "Media Expert",
-        "Zadowolenie",
-        "Alsen",
-        "Kakto",
+        "Proline",
+        "Komputronik",
+        "Sferis",
         "FoxKomputer",
+        "OleOle",
+        "Media Expert",
+        "RTV EURO AGD",
+        "Morele.net",
+        "Vobis",
         "TechLord"
       ],
-      "sourceAt": 1796834280,
+      "sourceAt": 1796837640,
       "selected": [
         {
-          "shop": "Alsen",
-          "price": 833,
-          "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-134831)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Flexar-dysk-ssd-nq790-1tb-nvme-4x4-2280-7000-6000mb-s)",
-          "sourceAt": 1796834280,
+          "shop": "OleOle",
+          "price": 1149,
+          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1281474)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fdyski-wewnetrzne-ssd%2Fsamsung-dysk-ssd-samsung-990-pro-1tb-mz-v9p1t0bw.bhtml%3Ffrom%3Dtd%26p%3D1149.00)",
+          "sourceAt": 1796837640,
           "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
-          "checkedAt": 1796855243,
-          "group": "AB"
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-pro-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw",
+          "checkedAt": 1796873238,
+          "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
-          "price": 852,
-          "url": "https://foxkomputer.pl/Lexar-Dysk-SSD-NQ790-1TB-NVMe-4x4-2280-7000-6000MB-s-p147332",
-          "sourceAt": 1796834280,
+          "price": 1133,
+          "url": "https://foxkomputer.pl/Samsung-Dysk-SSD-Samsung-990-PRO-PCle-4-0-NVMe-M-2-1TB-p158235",
+          "sourceAt": 1796837640,
           "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
-          "checkedAt": 1796855243,
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-pro-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw",
+          "checkedAt": 1796873238,
           "group": "foxkomputer"
         },
         {
-          "shop": "Morele.net",
-          "price": 699,
-          "url": "https://www.morele.net/dysk-ssd-lexar-nq790-1tb-m-2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng-13847905/?sprzedawca=m",
-          "sourceAt": 1796873194,
-          "observedAt": 1796873194,
-          "gtin": "1084336713222",
+          "shop": "Komputronik",
+          "price": 1039,
+          "url": "https://www.komputronik.pl/product/794748/samsung-990-pro-1tb.html",
+          "sourceAt": 1796873247,
+          "observedAt": 1796873247,
+          "gtin": "8806094215021",
           "via": "direct",
-          "sourceUrl": "https://www.morele.net/dysk-ssd-lexar-nq790-1tb-m-2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng-13847905/?sprzedawca=m",
-          "checkedAt": 1796873194,
+          "sourceUrl": "https://www.komputronik.pl/product/794748/samsung-990-pro-1tb.html",
+          "checkedAt": 1796873247,
+          "group": "komputronik"
+        },
+        {
+          "shop": "Morele.net",
+          "price": 1159,
+          "url": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
+          "sourceAt": 1796873243,
+          "observedAt": 1796873243,
+          "gtin": "8806094215021",
+          "via": "direct",
+          "sourceUrl": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
+          "checkedAt": 1796873243,
           "group": "morelenet"
         },
         {
-          "shop": "TechLord",
-          "price": 889,
-          "url": "https://techlord.pl/lexar-nq790-1tb-m2-pcie-gen4-nvme-p-27783.html",
-          "sourceAt": 1796834280,
+          "shop": "Proline",
+          "price": 999,
+          "url": "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067",
+          "sourceAt": 1796873251,
+          "observedAt": 1796873251,
+          "gtin": "8806094215021",
+          "via": "direct",
+          "sourceUrl": "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067",
+          "checkedAt": 1796873251,
+          "group": "proline"
+        },
+        {
+          "shop": "Sferis",
+          "price": 1113.67,
+          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-318854)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fdysk-ssd-samsung-990-pro-1tb-pcle-4-0-nvme-m-2-mz-v9p1t0bw-i318854)",
+          "sourceAt": 1796837640,
           "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
-          "checkedAt": 1796855243,
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-pro-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw",
+          "checkedAt": 1796873238,
+          "group": "sferis"
+        },
+        {
+          "shop": "TechLord",
+          "price": 1199,
+          "url": "https://techlord.pl/samsung-990-pro-1tb-m2-pcie-gen4-nvme-p-11318.html",
+          "sourceAt": 1796837640,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-pro-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw",
+          "checkedAt": 1796873238,
           "group": "techlord"
         },
         {
           "shop": "Media Expert",
-          "price": 757.64,
-          "url": "https://www.mediaexpert.pl/komputery-i-tablety/dyski-i-pamieci/dyski-wewnetrzne/dysk-lexar-nq790-1tb-ssd",
-          "sourceAt": 1796834280,
+          "price": 1149.99,
+          "url": "https://www.mediaexpert.pl/komputery-i-tablety/dyski-i-pamieci/dyski-wewnetrzne/dysk-samsung-990-pro-1tb-ssd",
+          "sourceAt": 1796837640,
           "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
-          "checkedAt": 1796855243,
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-pro-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw",
+          "checkedAt": 1796873238,
           "group": "TERG"
         },
         {
-          "shop": "al.to",
-          "price": 699,
-          "url": "https://www.al.to/p/1273616-dysk-ssd-lexar-1tb-m.2-pcie-gen4-nvme-nq790.html",
-          "sourceAt": 1796834280,
+          "shop": "Vobis",
+          "price": 1199,
+          "url": "https://vobis.pl/dysk-wewnetrzny-samsung-990-pro-1tb-m-2-nvme-pcie.html",
+          "sourceAt": 1796837640,
           "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
-          "checkedAt": 1796855243,
-          "group": "XKOM"
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-pro-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw",
+          "checkedAt": 1796873238,
+          "group": "vobis"
         },
         {
-          "shop": "Zadowolenie",
-          "price": 818,
-          "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-134831)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Flexar-dysk-ssd-nq790-1tb-nvme-4x4-2280-7000-6000mb-s)",
-          "sourceAt": 1796834280,
+          "shop": "al.to",
+          "price": 999,
+          "url": "https://www.al.to/p/1083717-dysk-ssd-samsung-1tb-m.2-pcie-gen4-nvme-990-pro.html",
+          "sourceAt": 1796837640,
           "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
-          "checkedAt": 1796855243,
-          "group": "zadowolenie"
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-pro-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw",
+          "checkedAt": 1796873238,
+          "group": "XKOM"
         }
       ],
-      "errors": [
-        {
-          "shop": "x-kom",
-          "error": "HTTP 403",
-          "lastAttempt": 1796872284
-        }
-      ]
+      "errors": []
     },
     "my_cooler": {
       "valid": true,
@@ -732,6 +742,7 @@
         "XKOM",
         "zadowolenie",
         "komputronik",
+        "vobis",
         "ctistore"
       ],
       "shops": [
@@ -750,6 +761,7 @@
         "Kakto",
         "RTV EURO AGD",
         "Komputronik",
+        "Vobis",
         "CTI Store"
       ],
       "sourceAt": null,
@@ -1033,76 +1045,110 @@
           "group": "morelenet"
         },
         {
-          "shop": "Alsen",
-          "price": 833,
-          "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-134831)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Flexar-dysk-ssd-nq790-1tb-nvme-4x4-2280-7000-6000mb-s)",
-          "sourceAt": 1796834280,
+          "shop": "OleOle",
+          "price": 1149,
+          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1281474)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fdyski-wewnetrzne-ssd%2Fsamsung-dysk-ssd-samsung-990-pro-1tb-mz-v9p1t0bw.bhtml%3Ffrom%3Dtd%26p%3D1149.00)",
+          "sourceAt": 1796837640,
           "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
-          "checkedAt": 1796855243,
-          "group": "AB"
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-pro-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw",
+          "checkedAt": 1796873238,
+          "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
-          "price": 852,
-          "url": "https://foxkomputer.pl/Lexar-Dysk-SSD-NQ790-1TB-NVMe-4x4-2280-7000-6000MB-s-p147332",
-          "sourceAt": 1796834280,
+          "price": 1133,
+          "url": "https://foxkomputer.pl/Samsung-Dysk-SSD-Samsung-990-PRO-PCle-4-0-NVMe-M-2-1TB-p158235",
+          "sourceAt": 1796837640,
           "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
-          "checkedAt": 1796855243,
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-pro-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw",
+          "checkedAt": 1796873238,
           "group": "foxkomputer"
         },
         {
-          "shop": "Morele.net",
-          "price": 699,
-          "url": "https://www.morele.net/dysk-ssd-lexar-nq790-1tb-m-2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng-13847905/?sprzedawca=m",
-          "sourceAt": 1796873194,
-          "observedAt": 1796873194,
-          "gtin": "1084336713222",
+          "shop": "Komputronik",
+          "price": 1039,
+          "url": "https://www.komputronik.pl/product/794748/samsung-990-pro-1tb.html",
+          "sourceAt": 1796873247,
+          "observedAt": 1796873247,
+          "gtin": "8806094215021",
           "via": "direct",
-          "sourceUrl": "https://www.morele.net/dysk-ssd-lexar-nq790-1tb-m-2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng-13847905/?sprzedawca=m",
-          "checkedAt": 1796873194,
+          "sourceUrl": "https://www.komputronik.pl/product/794748/samsung-990-pro-1tb.html",
+          "checkedAt": 1796873247,
+          "group": "komputronik"
+        },
+        {
+          "shop": "Morele.net",
+          "price": 1159,
+          "url": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
+          "sourceAt": 1796873243,
+          "observedAt": 1796873243,
+          "gtin": "8806094215021",
+          "via": "direct",
+          "sourceUrl": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
+          "checkedAt": 1796873243,
           "group": "morelenet"
         },
         {
-          "shop": "TechLord",
-          "price": 889,
-          "url": "https://techlord.pl/lexar-nq790-1tb-m2-pcie-gen4-nvme-p-27783.html",
-          "sourceAt": 1796834280,
+          "shop": "Proline",
+          "price": 999,
+          "url": "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067",
+          "sourceAt": 1796873251,
+          "observedAt": 1796873251,
+          "gtin": "8806094215021",
+          "via": "direct",
+          "sourceUrl": "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067",
+          "checkedAt": 1796873251,
+          "group": "proline"
+        },
+        {
+          "shop": "Sferis",
+          "price": 1113.67,
+          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-318854)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fdysk-ssd-samsung-990-pro-1tb-pcle-4-0-nvme-m-2-mz-v9p1t0bw-i318854)",
+          "sourceAt": 1796837640,
           "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
-          "checkedAt": 1796855243,
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-pro-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw",
+          "checkedAt": 1796873238,
+          "group": "sferis"
+        },
+        {
+          "shop": "TechLord",
+          "price": 1199,
+          "url": "https://techlord.pl/samsung-990-pro-1tb-m2-pcie-gen4-nvme-p-11318.html",
+          "sourceAt": 1796837640,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-pro-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw",
+          "checkedAt": 1796873238,
           "group": "techlord"
         },
         {
           "shop": "Media Expert",
-          "price": 757.64,
-          "url": "https://www.mediaexpert.pl/komputery-i-tablety/dyski-i-pamieci/dyski-wewnetrzne/dysk-lexar-nq790-1tb-ssd",
-          "sourceAt": 1796834280,
+          "price": 1149.99,
+          "url": "https://www.mediaexpert.pl/komputery-i-tablety/dyski-i-pamieci/dyski-wewnetrzne/dysk-samsung-990-pro-1tb-ssd",
+          "sourceAt": 1796837640,
           "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
-          "checkedAt": 1796855243,
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-pro-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw",
+          "checkedAt": 1796873238,
           "group": "TERG"
         },
         {
-          "shop": "al.to",
-          "price": 699,
-          "url": "https://www.al.to/p/1273616-dysk-ssd-lexar-1tb-m.2-pcie-gen4-nvme-nq790.html",
-          "sourceAt": 1796834280,
+          "shop": "Vobis",
+          "price": 1199,
+          "url": "https://vobis.pl/dysk-wewnetrzny-samsung-990-pro-1tb-m-2-nvme-pcie.html",
+          "sourceAt": 1796837640,
           "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
-          "checkedAt": 1796855243,
-          "group": "XKOM"
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-pro-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw",
+          "checkedAt": 1796873238,
+          "group": "vobis"
         },
         {
-          "shop": "Zadowolenie",
-          "price": 818,
-          "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-134831)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Flexar-dysk-ssd-nq790-1tb-nvme-4x4-2280-7000-6000mb-s)",
-          "sourceAt": 1796834280,
+          "shop": "al.to",
+          "price": 999,
+          "url": "https://www.al.to/p/1083717-dysk-ssd-samsung-1tb-m.2-pcie-gen4-nvme-990-pro.html",
+          "sourceAt": 1796837640,
           "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/dyski-ssd/lexar-nq790-1tb-m2-2280-pci-e-x4-gen4-nvme-lnq790x001t-rnnng",
-          "checkedAt": 1796855243,
-          "group": "zadowolenie"
+          "sourceUrl": "https://cenypc.pl/dyski-ssd/samsung-990-pro-1tb-m2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw",
+          "checkedAt": 1796873238,
+          "group": "XKOM"
         },
         {
           "shop": "FoxKomputer",
@@ -1212,11 +1258,6 @@
           "shop": "x-kom",
           "error": "HTTP 403",
           "lastAttempt": 1796872283
-        },
-        {
-          "shop": "x-kom",
-          "error": "HTTP 403",
-          "lastAttempt": 1796872284
         }
       ]
     },

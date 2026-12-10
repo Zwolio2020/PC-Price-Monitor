@@ -125,3 +125,8 @@ Weryfikacja: 41 testów Node (w tym DST, zmienne długości miesięcy, wybór os
 Automatyczny przebieg [46447372893](https://github.com/Zwolio2020/PC-Price-Monitor/actions/runs/46447372893) z 30.11.2026 zakończył się powodzeniem: testy, migracja, 89/89 nowych odczytów i publikacja. Potwierdzono pełne 15/15 modeli w każdej kategorii oraz zachowanie wszystkich dotychczasowych punktów dziewięciu serii MY PC. Dane opublikował commit `24a1fcfc4e52aa27d6f8f9948cefaf176081cdc8`. Sprawdzono HTTP 200 i kompletność ramek pod adresami JSON z dokładnym parametrem tick używanym przez widżety. Dowód: widgets/cloud-proof.json.
 
 Końcowy audyt uwzględnił ustalenia z czatu „Limity powiadomień w ChatGPT”: 120 modeli (nie 120 serwisów), nowa baza rynku, archiwizacja 31 modeli, zachowanie MY PC i 190 dni, brak sztucznych odczytów co 15 minut. Dodatkowo poprawiono obsługę przycisku następnego punktu offline, sprawdzanie liczbowej daty danych, dotknięcie sumy zestawu i wygaszanie przycisków na granicach. Test regresji rozwiązał 430 akcji przy pustych, błędnych, przeterminowanych i przyszłych odpowiedziach bez zapisywania NaN do wyboru punktu.
+
+
+## MY PC: Samsung 990 PRO 1 TB
+
+Po zmianie konfiguracji MY PC śledzi Samsung 990 PRO 1 TB (MZ-V9P1T0BW). Stare odczyty Lexara NQ790 są archiwizowane, nie dołączane do wykresu Samsunga. Historia sumy jest zachowana; w widżecie v9 na granicy dwóch konfiguracji nie rysujemy łączącej linii ani nie liczymy procentu. PC MARKET zachowuje dotychczasowe modele i bazy. Istniejący widżet pobiera cenę oraz nazwę w podpisie wykresu bez importu. Statyczny tekst „Specyfikacja” w starszym presecie może nadal wymieniać Lexara.
