@@ -4404,11 +4404,23 @@
       ]
     },
     "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html": {
-      "lastAttempt": 1796966811,
-      "status": null,
-      "error": "fetch failed",
-      "code": null,
-      "offers": []
+      "lastAttempt": 1796971284,
+      "status": 200,
+      "error": null,
+      "offers": [
+        {
+          "shop": "CTI Store",
+          "price": 400.48,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1796971284,
+          "observedAt": 1796971284,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1796971284
+        }
+      ]
     },
     "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m": {
       "lastAttempt": 1796970406,
@@ -29730,6 +29742,13 @@
         "basis": "72065eca474c2a8c4422a256105c8e238e2e880d728d2e61ee14f329913dcdce",
         "token": "5af35bf67d0934c4c02810b69c419f224d7fb26538147a6f940812b0b49fc9fa",
         "observedMin": 1796915640
+      },
+      {
+        "t": 1796971286,
+        "v": 371.72,
+        "basis": "703b5427800cf47ffe5f1310ffaff0f6c5e14bdc1e48c18923dcd8f992fdbbe4",
+        "token": "2131cad5ec7a6c3a8a610b86663affdb80c9c07e5c94b3d71968fc31513ab0ed",
+        "observedMin": 1796915640
       }
     ],
     "my_case": [
@@ -36623,12 +36642,12 @@
     ]
   },
   "run": {
-    "at": 1796970407,
-    "attempted": 8,
-    "success": 8,
+    "at": 1796971286,
+    "attempted": 1,
+    "success": 1,
     "status": "ok"
   },
-  "lastSuccess": 1796970406,
+  "lastSuccess": 1796971284,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",
