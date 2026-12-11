@@ -21,7 +21,7 @@ test('one last real observation per bucket, no invented empty days, current poin
 });
 test('monthly chart never pads history and v9 feed preserves raw series, exposes all selectors and fixed frame fields',()=>{
  const t=sec('2026-11-30T12:00Z'),c={my:['cpu'],categories:{ram4:{members:['x']}}},state={series:{my_cpu:[{t,v:100,basis:'a'}],my_total:[{t,v:100,basis:'a'}],market_ram4:[{t,v:100,basis:'a'}]}},before=structuredClone(state),data={generated:t,my_cpu_valid:1,my_cpu_value:'100 zł',my_cpu_observed:'date',my_total_valid:1,my_total_value:'100 zł',market_ram4_valid:1,market_ram4_value:'100 pkt'};
- for(const group of ['my','market']){const out=intervalPayload(c,state,data,group);assert.equal(out.feed_version,9);for(const item of group==='my'?['cpu','total']:['ram4'])for(const interval of INTERVALS)for(let w=0;w<3;w++){const f=out[item+'_'+interval+'_w'+w].split('|');assert.equal(f.length,70);assert.equal(+f[5],w===0?1:0);if(w===0){assert.equal(f[2],'1 pomiar');assert.equal(f[18],'1');assert.match(f[64],/Bieżący/);}for(let i=0;i<15;i++){assert.ok(+f[18+i*3]>=0&&+f[18+i*3]<=1);assert.ok(+f[19+i*3]>=0&&+f[19+i*3]<=1);}}}
+ for(const group of ['my','market']){const out=intervalPayload(c,state,data,group);assert.equal(out.feed_version,9);for(const item of group==='my'?['cpu','total']:['ram4'])for(const interval of INTERVALS)for(let w=0;w<3;w++){const f=out[item+'_'+interval+'_w'+w].split('|');assert.equal(f.length,70);assert.equal(+f[5],1);assert.equal(f[18],'1');assert.ok(f.every(Boolean));if(w===0){assert.equal(f[2],'1 pomiar');assert.match(f[64],/Bieżący/);}else{assert.equal(f[2],'Inny zakres');assert.match(f[64],/^Pokazano /);assert.match(f[65],/Brak pomiarów/);}for(let i=0;i<15;i++){assert.ok(+f[18+i*3]>=0&&+f[18+i*3]<=1);assert.ok(+f[19+i*3]>=0&&+f[19+i*3]<=1);}}}
  assert.deepEqual(state,before);
 });
 
@@ -34,7 +34,7 @@ test('published v9 renders last verified figures and approximate comparisons wit
  assert.equal(f.length,70);assert.equal(f[1],'110,00 zł*');assert.equal(f[2],'~+10,00%');
  assert.equal(f[5],'2');assert.match(f[63],/Ostatni pomiar/);assert.match(f[64],/zmieniły się źródła/);
  assert.notEqual(f[68],'M0 0');assert.deepEqual(state,original);
- assert.equal(out.board_1H_w0.split('|')[2],'0 pom.');
+ const hour=out.board_1H_w0.split('|');assert.equal(hour[2],'Inny zakres');assert.match(hour[64],/^Pokazano 04\.12/);assert.equal(hour[5],'1');assert.match(hour[20],/^04\.12\.2026/);
 });
 
 test('both installed widgets show the fixed start in caption field 63 without changing window deltas or the frame layout',()=>{
@@ -45,5 +45,44 @@ test('both installed widgets show the fixed start in caption field 63 without ch
  for(let w=0;w<3;w++){assert.match(my['gpu_1H_w'+w].split('|')[63],/^Start: 2250,50 zł · 3 sklepy$/);assert.match(market['ram4_1H_w'+w].split('|')[63],/^Start: 100 pkt · 15\/15 modeli$/);}
  const f=my.gpu_1H_w0.split('|');assert.equal(f.length,70);assert.equal(f[2],'+10,00%');
  assert.match(my.total_1D_w0.split('|')[63],/^Start: 6000,00 zł · \* Ostatni pomiar/);
- assert.equal(my.missing_1D_w0.split('|')[63],'');assert.equal(market.ssd_1D_w0.split('|')[63],'');
+ assert.equal(my.missing_1D_w0.split('|')[63],'—');assert.equal(market.ssd_1D_w0.split('|')[63],'—');
+});
+
+test('older empty page shows labelled adjacent real history, while real older pages keep their own data',()=>{
+ const now=sec('2026-12-11T01:47Z'),old=now-31*86400,c={my:['cpu'],categories:{gpuamd:{}}};
+ const series=[{t:old,v:100,basis:'a'},{t:now-86400,v:200,basis:'a'},{t:now,v:210,basis:'a'}];
+ const state={series:{my_cpu:series,market_gpuamd:series}},before=structuredClone(state);
+ for(const [group,key] of [['my','cpu'],['market','gpuamd']]){
+  const out=intervalPayload(c,state,{generated:now},group);
+  const frames=[0,1,2].map(w=>out[key+'_1D_w'+w].split('|'));
+  assert.equal(frames[0][2],'+5,00%');
+  assert.equal(frames[1][2],'Inny zakres');
+  assert.equal(frames[1][64],'Pokazano 27.11 – 11.12');
+  assert.match(frames[1][65],/Brak pomiarów w wybranym zakresie/);
+  assert.deepEqual(frames[1].slice(5,63),frames[0].slice(5,63));
+  assert.deepEqual(frames[1].slice(67),frames[0].slice(67));
+  assert.match(frames[2][20],/^10\.11\.2026/);
+  assert.equal(frames[2][2],'1 pomiar');
+ }
+ assert.deepEqual(state,before);
+});
+
+test('with no recent points the hour range can show explicitly dated archive observations only',()=>{
+ const now=sec('2026-12-11T01:47Z'),older=now-4*86400;
+ const c={my:['ssd','empty'],categories:{}},state={series:{my_ssd:[{t:older-3600,v:100,basis:'old'},{t:older,v:101,basis:'old'},{t:now+1,v:200,basis:'bad'}],my_empty:[{t:now+1,v:150,basis:'bad'},{t:now,v:0,basis:'bad'}]}};
+ const out=intervalPayload(c,state,{generated:now},'my');
+ const archive=out.ssd_1H_w0.split('|');
+ assert.equal(archive[2],'Inny zakres');assert.equal(archive[5],'2');
+ assert.match(archive[64],/Pokazano 06\.12, \d\d:\d\d – 07\.12/);
+ assert.match(archive[20],/^07\.12\.2026/);assert.match(archive[23],/^07\.12\.2026/);
+ assert.equal(archive[1],'101,00 zł*');
+ assert.notEqual(archive[68],'M0 0');
+ for(let w=0;w<3;w++){
+  const empty=out['empty_1D_w'+w].split('|');
+  assert.equal(empty.length,70);assert.ok(empty.every(Boolean));
+  assert.equal(empty[2],'0 pom.');assert.equal(empty[5],'0');
+  assert.deepEqual(empty.slice(6,10),['—','—','—','—']);
+  assert.deepEqual(empty.slice(67),['M0 0','M0 0','M0 0']);
+  assert.equal(empty[64],'Brak pomiarów w tym oknie');
+ }
 });
