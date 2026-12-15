@@ -130,3 +130,30 @@ Końcowy audyt uwzględnił ustalenia z czatu „Limity powiadomień w ChatGPT�
 ## MY PC: Samsung 990 PRO 1 TB
 
 Po zmianie konfiguracji MY PC śledzi Samsung 990 PRO 1 TB (MZ-V9P1T0BW). Stare odczyty Lexara NQ790 są archiwizowane, nie dołączane do wykresu Samsunga. Historia sumy jest zachowana; w widżecie v9 na granicy dwóch konfiguracji nie rysujemy łączącej linii ani nie liczymy procentu. PC MARKET zachowuje dotychczasowe modele i bazy. Istniejący widżet pobiera cenę oraz nazwę w podpisie wykresu bez importu. Statyczny tekst „Specyfikacja” w starszym presecie może nadal wymieniać Lexara.
+
+## Stabilne wykresy KWGT v9 od 15.12.2026
+
+Oba istniejące widżety korzystają z tych samych adresów JSON i pól. Plik
+`widget-groups.json` ustala dla każdego modelu stałe grupy sklepów na podstawie
+dostępności w 362 godzinowych zapisach od 30 listopada do 15 grudnia. Wybrano
+po 2–3 grupy, preferując grupy regularnie dostępne i sprawdzane bezpośrednio.
+Chłodzenie nadal korzysta tylko z FoxKomputer. Zmiana liczby pozostałych ofert
+nie zmienia średniej. Do pomiaru potrzeba wszystkich grup z listy dla modelu.
+W obrębie grupy liczy się najniższa dostępna cena. Wymagamy 8 części dla sumy
+i 15 modeli dla każdego indeksu. Indeksy zaczynają się od 100 w pierwszym
+kompletnym pomiarze przeliczonego szeregu.
+
+Dodatkowe strony w `direct-sources.json` sprawdzamy co 4 godziny, z limitem
+wieku 8 godzin. Dopasowanie wymaga zgodności EAN i MPN z konfiguracją.
+Źródła i ceny widżetów zapisujemy w `public/widget-sources.json`. Starsze
+widoki oraz `public/data.json` zachowują średnie ze wszystkich grup, więc
+ich wyniki mogą się różnić. Historia panelu jest osobno w `state.widgetPanel`.
+Jednorazowo odtworzono ją przez `node rebuild-widget-panel.mjs` z pełnej
+historii Git do 32f601af, używając ostatniego zapisu każdej godziny.
+Suma dla obecnego komputera obejmuje wyłącznie zestaw z Samsungiem.
+Powtarzający się odczyt tych samych ofert nie tworzy pomiaru.
+Gwiazdka oznacza ostatnią potwierdzoną wartość z historii. Nie uzupełniamy
+luk i nie obliczamy procentów z nieporównywalnych końców zakresu.
+
+W podsumowaniu 7D porównujemy ostatni pomiar z najbliższym godzinowo
+pomiarem z dnia tygodnia sprzed siedmiu dni według czasu polskiego.

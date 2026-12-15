@@ -1,9 +1,9 @@
 import test from 'node:test';import assert from 'node:assert/strict';
 import {bucketStart,shiftBucket,intervalWindow,intervalPayload,segmentPaths,INTERVALS} from '../lib/kwgt-v9.mjs';
 const sec=s=>Date.parse(s)/1000;
-test('native line polygons are green on decrease, red on increase, gray unchanged; bridge gaps and source changes without adding points',()=>{
+test('native line polygons are green on decrease, red on increase, gray unchanged; break at gaps and source changes without adding points',()=>{
  const points=[{slot:0,v:100,basis:'a'},{slot:1,v:90,basis:'a'},{slot:2,v:95,basis:'a'},{slot:3,v:95,basis:'a'},{slot:5,v:90,basis:'a'},{slot:6,v:80,basis:'b'}],paths=segmentPaths(points,70,110);
- for(const kind of ['down','up','flat']){assert.equal((paths[kind].match(/Z/g)||[]).length,kind==='down'?3:1);assert.match(paths[kind],/^M[-\d.]+ [-\d.]+L/);}
+ for(const kind of ['down','up','flat']){assert.equal((paths[kind].match(/Z/g)||[]).length,1);assert.match(paths[kind],/^M[-\d.]+ [-\d.]+L/);}
  assert.deepEqual(segmentPaths([points[0]],70,110),{down:'M0 0',up:'M0 0',flat:'M0 0'});
 });
 test('Warsaw calendar buckets respect DST, Monday weeks, varying month lengths',()=>{
@@ -25,15 +25,15 @@ test('monthly chart never pads history and v9 feed preserves raw series, exposes
  assert.deepEqual(state,before);
 });
 
-test('published v9 renders last verified figures and approximate comparisons without inventing new samples',()=>{
+test('published v9 renders last verified figures and suppresses unmatched comparisons without inventing new samples',()=>{
  const t=sec('2026-12-07T21:40Z'),old=t-3*86400,c={my:['board'],categories:{}},state={series:{my_board:[{t:old-86400,v:100,basis:'a'},{t:old,v:110,basis:'b'}],my_total:[{t:old,v:440,basis:'a'}]}};
  const original=structuredClone(state),out=intervalPayload(c,state,{generated:t,my_board_valid:0,my_total_valid:0},'my');
  const f=out.board_1D_w0.split('|'),summary=out.summary.split('|');
  assert.equal(summary[1],'110,00 zł*');assert.equal(summary[4],'440,00 zł*');
  assert.match(summary.at(-1),/1\/1 części • 1 z historii/);
- assert.equal(f.length,70);assert.equal(f[1],'110,00 zł*');assert.equal(f[2],'~+10,00%');
+ assert.equal(f.length,70);assert.equal(f[1],'110,00 zł*');assert.equal(f[2],'—');
  assert.equal(f[5],'2');assert.match(f[63],/Ostatni pomiar/);assert.match(f[64],/zmieniły się źródła/);
- assert.notEqual(f[68],'M0 0');assert.deepEqual(state,original);
+ assert.equal(f[68],'M0 0');assert.deepEqual(state,original);
  const hour=out.board_1H_w0.split('|');assert.equal(hour[2],'Inny zakres');assert.match(hour[64],/^Pokazano 04\.12/);assert.equal(hour[5],'1');assert.match(hour[20],/^04\.12\.2026/);
 });
 
