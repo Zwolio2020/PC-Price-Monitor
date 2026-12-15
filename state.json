@@ -13034,11 +13034,22 @@
       "offers": []
     },
     "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067": {
-      "lastAttempt": 1797301615,
-      "status": null,
-      "error": "The operation was aborted due to timeout",
-      "code": 23,
-      "offers": []
+      "lastAttempt": 1797306082,
+      "status": 200,
+      "error": null,
+      "offers": [
+        {
+          "shop": "Proline",
+          "price": 999,
+          "url": "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067",
+          "sourceAt": 1797306082,
+          "observedAt": 1797306082,
+          "gtin": "8806094215021",
+          "via": "direct",
+          "sourceUrl": "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067",
+          "checkedAt": 1797306082
+        }
+      ]
     }
   },
   "series": {
@@ -45568,6 +45579,13 @@
         "basis": "cb032fabff1f65f0888b4245579252725de6245a532d8581153537605d458714",
         "token": "e7247b021e5e662116ec9f526b56baf69dbef30570d6e47e9509dc84ab481a19",
         "observedMin": 1797263400
+      },
+      {
+        "t": 1797306084,
+        "v": 1134.8,
+        "basis": "e6a233dcb4c2df82677a3a6524fd162c86daec11c244f1cdebcbaf40dee3d025",
+        "token": "46c9785e1c6bdaead8147a92b53d421fb545ae899cdf847b329895db28779d64",
+        "observedMin": 1797263400
       }
     ]
   },
@@ -45710,12 +45728,12 @@
     ]
   },
   "run": {
-    "at": 1797305204,
-    "attempted": 8,
-    "success": 8,
+    "at": 1797306084,
+    "attempted": 1,
+    "success": 1,
     "status": "ok"
   },
-  "lastSuccess": 1797305203,
+  "lastSuccess": 1797306082,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",

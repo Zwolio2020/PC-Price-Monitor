@@ -1,58 +1,16 @@
 {
-  "generated": 1797305204,
-  "lastSuccess": "15.12.2026, 04:26",
+  "generated": 1797306084,
+  "lastSuccess": "15.12.2026, 04:41",
   "run": {
-    "at": 1797305204,
-    "attempted": 8,
-    "success": 8,
+    "at": 1797306084,
+    "attempted": 1,
+    "success": 1,
     "status": "ok"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
       "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
+      "shop": "Proline",
       "status": 200,
       "offers": 1
     }
@@ -483,12 +441,13 @@
     },
     "my_ssd": {
       "valid": true,
-      "price": 1149.89,
+      "price": 1134.8,
       "groups": [
         "EURO",
         "foxkomputer",
         "komputronik",
         "morelenet",
+        "proline",
         "sferis",
         "techlord",
         "TERG",
@@ -507,7 +466,8 @@
         "Vobis",
         "x-kom",
         "Neonet",
-        "TechLord"
+        "TechLord",
+        "Proline"
       ],
       "sourceAt": 1797263400,
       "selected": [
@@ -552,6 +512,18 @@
           "sourceUrl": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
           "checkedAt": 1797305196,
           "group": "morelenet"
+        },
+        {
+          "shop": "Proline",
+          "price": 999,
+          "url": "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067",
+          "sourceAt": 1797306082,
+          "observedAt": 1797306082,
+          "gtin": "8806094215021",
+          "via": "direct",
+          "sourceUrl": "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067",
+          "checkedAt": 1797306082,
+          "group": "proline"
         },
         {
           "shop": "Sferis",
@@ -609,11 +581,6 @@
           "shop": "Komputronik",
           "error": "HTTP 403",
           "lastAttempt": 1797295280
-        },
-        {
-          "shop": "Proline",
-          "error": "The operation was aborted due to timeout",
-          "lastAttempt": 1797301615
         }
       ]
     },
@@ -1093,6 +1060,18 @@
           "group": "morelenet"
         },
         {
+          "shop": "Proline",
+          "price": 999,
+          "url": "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067",
+          "sourceAt": 1797306082,
+          "observedAt": 1797306082,
+          "gtin": "8806094215021",
+          "via": "direct",
+          "sourceUrl": "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067",
+          "checkedAt": 1797306082,
+          "group": "proline"
+        },
+        {
           "shop": "Sferis",
           "price": 1120.01,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-318854)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fdysk-ssd-samsung-990-pro-1tb-pcle-4-0-nvme-m-2-mz-v9p1t0bw-i318854)",
@@ -1245,11 +1224,6 @@
           "shop": "Komputronik",
           "error": "HTTP 403",
           "lastAttempt": 1797295280
-        },
-        {
-          "shop": "Proline",
-          "error": "The operation was aborted due to timeout",
-          "lastAttempt": 1797301615
         }
       ]
     },
