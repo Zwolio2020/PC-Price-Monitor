@@ -9,3 +9,5 @@ Zielone i czerwone odcinki łączą wyłącznie sąsiednie przedziały o porówn
 local-check.json: 1 292 400 ocen używanego podzbioru formuł, 72 000 rozwiązań akcji i 430 dodatkowych akcji offline. cloud-proof.json: rzeczywisty automatyczny przebieg i kontrola publicznych danych. Test natywnego silnika KWGT, importu i dotyku na Androidzie NIE został wykonany.
 
 Audyt można powtórzyć poleceniem `npm run check:widgets` z katalogu repozytorium po wygenerowaniu danych przez kolektor. Jest to sprawdzacz podzbioru formuł Kode w Node, nie emulator KWGT.
+
+„Starsze” pokazuje do 14 wcześniejszych przedziałów oraz wspólny pomiar na granicy stron. Oś czasu krótszej strony obejmuje jej rzeczywisty zakres, z zachowaniem luk. Przy przerwie dłuższej niż 14 przedziałów widżet przeskakuje do wcześniejszych danych i opisuje przerwę. „Koniec” oznacza brak dalszych pomiarów. „Najnowsze” przywraca bieżący zakres. Każda strona ma własną skalę pionową i zmianę procentową od pierwszego do ostatniego punktu. Zainstalowany widżet pozwala cofnąć się o dwie strony.

@@ -21,7 +21,7 @@ test('one last real observation per bucket, no invented empty days, current poin
 });
 test('monthly chart never pads history and v9 feed preserves raw series, exposes all selectors and fixed frame fields',()=>{
  const t=sec('2026-11-30T12:00Z'),c={my:['cpu'],categories:{ram4:{members:['x']}}},state={series:{my_cpu:[{t,v:100,basis:'a'}],my_total:[{t,v:100,basis:'a'}],market_ram4:[{t,v:100,basis:'a'}]}},before=structuredClone(state),data={generated:t,my_cpu_valid:1,my_cpu_value:'100 zł',my_cpu_observed:'date',my_total_valid:1,my_total_value:'100 zł',market_ram4_valid:1,market_ram4_value:'100 pkt'};
- for(const group of ['my','market']){const out=intervalPayload(c,state,data,group);assert.equal(out.feed_version,9);for(const item of group==='my'?['cpu','total']:['ram4'])for(const interval of INTERVALS)for(let w=0;w<3;w++){const f=out[item+'_'+interval+'_w'+w].split('|');assert.equal(f.length,70);assert.equal(+f[5],1);assert.equal(f[18],'1');assert.ok(f.every(Boolean));if(w===0){assert.equal(f[2],'1 pomiar');assert.match(f[64],/Bieżący/);}else{assert.equal(f[2],'Inny zakres');assert.match(f[64],/^Pokazano /);assert.match(f[65],/Brak pomiarów/);}for(let i=0;i<15;i++){assert.ok(+f[18+i*3]>=0&&+f[18+i*3]<=1);assert.ok(+f[19+i*3]>=0&&+f[19+i*3]<=1);}}}
+ for(const group of ['my','market']){const out=intervalPayload(c,state,data,group);assert.equal(out.feed_version,9);for(const item of group==='my'?['cpu','total']:['ram4'])for(const interval of INTERVALS)for(let w=0;w<3;w++){const f=out[item+'_'+interval+'_w'+w].split('|');assert.equal(f.length,70);assert.equal(+f[5],w===0?1:0);assert.equal(f[18],w===0?'1':'0');assert.ok(f.every(Boolean));if(w===0){assert.equal(f[2],'1 pomiar');assert.match(f[64],/Bieżący/);}else{assert.equal(f[2],'Koniec');assert.match(f[64],/Brak starszych/);assert.match(f[65],/Wróć/);}for(let i=0;i<15;i++){assert.ok(+f[18+i*3]>=0&&+f[18+i*3]<=1);assert.ok(+f[19+i*3]>=0&&+f[19+i*3]<=1);}}}
  assert.deepEqual(state,before);
 });
 
@@ -48,7 +48,7 @@ test('both installed widgets show the fixed start in caption field 63 without ch
  assert.equal(my.missing_1D_w0.split('|')[63],'—');assert.equal(market.ssd_1D_w0.split('|')[63],'—');
 });
 
-test('older empty page shows labelled adjacent real history, while real older pages keep their own data',()=>{
+test('older page skips a gap without replaying recent history or inventing a connecting line',()=>{
  const now=sec('2026-12-11T01:47Z'),old=now-31*86400,c={my:['cpu'],categories:{gpuamd:{}}};
  const series=[{t:old,v:100,basis:'a'},{t:now-86400,v:200,basis:'a'},{t:now,v:210,basis:'a'}];
  const state={series:{my_cpu:series,market_gpuamd:series}},before=structuredClone(state);
@@ -56,13 +56,12 @@ test('older empty page shows labelled adjacent real history, while real older pa
   const out=intervalPayload(c,state,{generated:now},group);
   const frames=[0,1,2].map(w=>out[key+'_1D_w'+w].split('|'));
   assert.equal(frames[0][2],'+5,00%');
-  assert.equal(frames[1][2],'Inny zakres');
-  assert.equal(frames[1][64],'Pokazano 27.11 – 11.12');
-  assert.match(frames[1][65],/Brak pomiarów w wybranym zakresie/);
-  assert.deepEqual(frames[1].slice(5,63),frames[0].slice(5,63));
-  assert.deepEqual(frames[1].slice(67),frames[0].slice(67));
-  assert.match(frames[2][20],/^10\.11\.2026/);
-  assert.equal(frames[2][2],'1 pomiar');
+  assert.equal(frames[1][2],'1 pomiar');
+  assert.match(frames[1][64],/^Po przerwie/);
+  assert.match(frames[1][20],/^10\.11\.2026/);
+  assert.deepEqual(frames[1].slice(67),['M0 0','M0 0','M0 0']);
+  assert.equal(frames[2][2],'Koniec');
+  assert.equal(frames[2][5],'0');
  }
  assert.deepEqual(state,before);
 });
@@ -85,4 +84,37 @@ test('with no recent points the hour range can show explicitly dated archive obs
   assert.deepEqual(empty.slice(67),['M0 0','M0 0','M0 0']);
   assert.equal(empty[64],'Brak pomiarów w tym oknie');
  }
+});
+
+test('older GPU and DDR4 history fills the plot, joining the newest page at its first point',()=>{
+ const now=sec('2026-12-16T01:55Z'), c={my:['gpu'],categories:{ram4:{}}};
+ const series=Array.from({length:17},(_,i)=>({t:now-(16-i)*86400,v:i===1?98:100+i,basis:'a'}));
+ const state={series:{my_gpu:series,market_ram4:series}};
+ for(const [group,item] of [['my','gpu'],['market','ram4']]){
+  const out=intervalPayload(c,state,{generated:now},group);
+  const [latest,older,end]=[0,1,2].map(w=>out[item+'_1D_w'+w].split('|'));
+  assert.equal(latest[5],'15');
+  assert.equal(older[5],'3');
+  assert.equal(older[26],latest[20]);
+  assert.equal(older[10],'30.11');
+  assert.equal(older[13],'02.12');
+  assert.deepEqual([older[18],older[21],older[24]],['0','0.5','1']);
+  assert.equal(older[2],'+2,00%');
+  assert.match(older[67],/L50\./);
+  assert.match(older[68],/L100\./);
+  assert.equal(end[5],'0');
+  assert.equal(end[2],'Koniec');
+ }
+});
+
+test('both older pages share exactly one boundary across a DST change and keep internal gaps',()=>{
+ const now=sec('2026-04-03T10:00Z'),c={my:['gpu'],categories:{}};
+ const series=Array.from({length:33},(_,i)=>({t:now-(32-i)*86400,v:200+i,basis:'a'})).filter((_,i)=>i!==2);
+ const out=intervalPayload(c,{series:{my_gpu:series}},{generated:now},'my');
+ const [a,b,d]=[0,1,2].map(w=>out['gpu_1D_w'+w].split('|'));
+ assert.deepEqual([a[5],b[5],d[5]],['15','15','4']);
+ assert.equal(a[20],b[62]);
+ assert.equal(b[20],d[29]);
+ assert.deepEqual([d[18],d[21],d[24],d[27]],['0','0.25','0.75','1']);
+ assert.equal(d[68].split('Z').length-1,2);
 });
