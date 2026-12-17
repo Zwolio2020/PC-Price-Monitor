@@ -1,76 +1,30 @@
 {
-  "generated": 1797541933,
-  "lastSuccess": "17.12.2026, 22:12",
+  "generated": 1797542792,
+  "lastSuccess": "17.12.2026, 22:26",
   "run": {
-    "at": 1797541933,
-    "attempted": 11,
-    "success": 9,
-    "status": "partial"
+    "at": 1797542792,
+    "attempted": 3,
+    "success": 3,
+    "status": "ok"
   },
   "checks": [
     {
-      "model": "m_gpuamd_1",
-      "shop": "Media Expert",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Komputronik",
-      "error": "HTTP 403"
-    },
-    {
       "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_gpuamd_12",
       "shop": "CenyPC",
       "status": 200,
       "offers": 1
+    },
+    {
+      "model": "pc_psu",
+      "shop": "CenyPC / Morele.net",
+      "status": 200,
+      "offers": 2
+    },
+    {
+      "model": "m_cpuintel_13",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 2
     }
   ],
   "models": {
@@ -677,7 +631,7 @@
         "Morele.net",
         "CTI Store"
       ],
-      "sourceAt": 1797433980,
+      "sourceAt": 1797520740,
       "selected": [
         {
           "shop": "CTI Store",
@@ -708,10 +662,10 @@
           "shop": "Media Expert",
           "price": 365.68,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/zasilacze/zasilacz-msi-mag-a850gn-pcie5-850w-80-plus-gold",
-          "sourceAt": 1797433980,
+          "sourceAt": 1797520740,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/zasilacze/msi-mag-a850gn-pcie5-850w-mag-a850gn-pcie5",
-          "checkedAt": 1797457298,
+          "checkedAt": 1797542789,
           "group": "TERG"
         }
       ],
@@ -1214,10 +1168,10 @@
           "shop": "Media Expert",
           "price": 365.68,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/zasilacze/zasilacz-msi-mag-a850gn-pcie5-850w-80-plus-gold",
-          "sourceAt": 1797433980,
+          "sourceAt": 1797520740,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/zasilacze/msi-mag-a850gn-pcie5-850w-mag-a850gn-pcie5",
-          "checkedAt": 1797457298,
+          "checkedAt": 1797542789,
           "group": "TERG"
         },
         {
@@ -7987,20 +7941,20 @@
           "shop": "Komputronik",
           "price": 1469,
           "url": "https://www.komputronik.pl/product/929489/procesor-intel-core-ultra-7-265kf.html",
-          "sourceAt": 1797433980,
+          "sourceAt": 1797520740,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-intelr-coretm-ultra-7-265kf-box-bx80768265kf",
-          "checkedAt": 1797459244,
+          "checkedAt": 1797542791,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
           "price": 1363.55,
           "url": "https://www.morele.net/procesor-intel-core-ultra-7-265kf-3-3-ghz-30-mb-box-bx80768265kf-14201779/?sprzedawca=m",
-          "sourceAt": 1797433980,
+          "sourceAt": 1797520740,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-intelr-coretm-ultra-7-265kf-box-bx80768265kf",
-          "checkedAt": 1797459244,
+          "checkedAt": 1797542791,
           "group": "morelenet"
         },
         {
