@@ -1,52 +1,16 @@
 {
-  "generated": 1797636405,
-  "lastSuccess": "19.12.2026, 00:26",
+  "generated": 1797637286,
+  "lastSuccess": "19.12.2026, 00:41",
   "run": {
-    "at": 1797636405,
-    "attempted": 7,
-    "success": 7,
+    "at": 1797637286,
+    "attempted": 1,
+    "success": 1,
     "status": "ok"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
       "model": "pc_psu",
-      "shop": "Morele.net",
+      "shop": "CTI Store",
       "status": 200,
       "offers": 1
     }
@@ -639,16 +603,31 @@
       "errors": []
     },
     "my_psu": {
-      "valid": false,
-      "price": null,
+      "valid": true,
+      "price": 382.51,
       "groups": [
+        "ctistore",
         "morelenet"
       ],
       "shops": [
-        "Morele.net"
+        "Morele.net",
+        "CTI Store"
       ],
       "sourceAt": 1797636404,
       "selected": [
+        {
+          "shop": "CTI Store",
+          "price": 399.34,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1797637285,
+          "observedAt": 1797637285,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1797637285,
+          "group": "ctistore"
+        },
         {
           "shop": "Morele.net",
           "price": 365.68,
@@ -663,11 +642,6 @@
         }
       ],
       "errors": [
-        {
-          "shop": "CTI Store",
-          "error": "The operation was aborted due to timeout",
-          "lastAttempt": 1797632825
-        },
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
@@ -727,7 +701,8 @@
         "EURO",
         "komputronik",
         "mediamarkt",
-        "vobis"
+        "vobis",
+        "ctistore"
       ],
       "shops": [
         "Media Expert",
@@ -746,7 +721,8 @@
         "OleOle",
         "RTV EURO AGD",
         "MediaMarkt",
-        "Vobis"
+        "Vobis",
+        "CTI Store"
       ],
       "sourceAt": null,
       "selected": [
@@ -1119,6 +1095,19 @@
           "group": "foxkomputer"
         },
         {
+          "shop": "CTI Store",
+          "price": 399.34,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1797637285,
+          "observedAt": 1797637285,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1797637285,
+          "group": "ctistore"
+        },
+        {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
@@ -1201,11 +1190,6 @@
           "shop": "RTV EURO AGD",
           "error": "HTTP 403",
           "lastAttempt": 1797626520
-        },
-        {
-          "shop": "CTI Store",
-          "error": "The operation was aborted due to timeout",
-          "lastAttempt": 1797632825
         },
         {
           "shop": "Media Expert",

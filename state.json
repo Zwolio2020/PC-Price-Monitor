@@ -4062,11 +4062,23 @@
       ]
     },
     "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html": {
-      "lastAttempt": 1797632825,
-      "status": null,
-      "error": "The operation was aborted due to timeout",
-      "code": 23,
-      "offers": []
+      "lastAttempt": 1797637285,
+      "status": 200,
+      "error": null,
+      "offers": [
+        {
+          "shop": "CTI Store",
+          "price": 399.34,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1797637285,
+          "observedAt": 1797637285,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1797637285
+        }
+      ]
     },
     "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m": {
       "lastAttempt": 1797636404,
@@ -41115,6 +41127,13 @@
         "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
         "token": "f1995db4784fbe8280aa4a735ba58e2e061ed87ac4db179900f2aa97a6039651",
         "observedMin": 1797631066
+      },
+      {
+        "t": 1797637286,
+        "v": 382.51,
+        "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
+        "token": "7167942f6824e37cbd527db6beb1e997b5fec7ad4b0b45f31830953b2d4b86c5",
+        "observedMin": 1797636404
       }
     ],
     "my_case": [
@@ -55239,12 +55258,12 @@
     ]
   },
   "run": {
-    "at": 1797636405,
-    "attempted": 7,
-    "success": 7,
+    "at": 1797637286,
+    "attempted": 1,
+    "success": 1,
     "status": "ok"
   },
-  "lastSuccess": 1797636404,
+  "lastSuccess": 1797637285,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",
@@ -74787,6 +74806,13 @@
           "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
           "token": "f1995db4784fbe8280aa4a735ba58e2e061ed87ac4db179900f2aa97a6039651",
           "observedMin": 1797631066
+        },
+        {
+          "t": 1797637286,
+          "v": 382.51,
+          "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
+          "token": "7167942f6824e37cbd527db6beb1e997b5fec7ad4b0b45f31830953b2d4b86c5",
+          "observedMin": 1797636404
         }
       ],
       "my_case": [
