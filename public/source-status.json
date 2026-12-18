@@ -1,39 +1,37 @@
 {
-  "generated": 1797563507,
-  "lastSuccess": "18.12.2026, 04:11",
+  "generated": 1797564401,
+  "lastSuccess": "18.12.2026, 04:26",
   "run": {
-    "at": 1797563507,
+    "at": 1797564401,
     "attempted": 5,
-    "success": 5,
-    "status": "ok"
+    "success": 3,
+    "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "m_gpuamd_1",
+      "shop": "Media Expert",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_ram",
-      "shop": "Morele.net",
+      "shop": "Komputronik",
+      "error": "HTTP 403"
+    },
+    {
+      "model": "pc_cooler",
+      "shop": "FoxKomputer",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_board",
-      "shop": "Morele.net",
+      "model": "pc_psu",
+      "shop": "CTI Store",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_ssd",
+      "model": "pc_psu",
       "shop": "Morele.net",
       "status": 200,
       "offers": 1
@@ -273,7 +271,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1797541909
+          "lastAttempt": 1797564391
         }
       ]
     },
@@ -408,7 +406,7 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1797541918
+          "lastAttempt": 1797564393
         },
         {
           "shop": "x-kom",
@@ -601,18 +599,18 @@
       "shops": [
         "FoxKomputer"
       ],
-      "sourceAt": 1797562609,
+      "sourceAt": 1797564395,
       "selected": [
         {
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1797562609,
-          "observedAt": 1797562609,
+          "sourceAt": 1797564395,
+          "observedAt": 1797564395,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1797562609,
+          "checkedAt": 1797564395,
           "group": "foxkomputer"
         }
       ],
@@ -637,25 +635,25 @@
           "shop": "CTI Store",
           "price": 402.62,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1797562612,
-          "observedAt": 1797562612,
+          "sourceAt": 1797564397,
+          "observedAt": 1797564397,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1797562612,
+          "checkedAt": 1797564397,
           "group": "ctistore"
         },
         {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1797562614,
-          "observedAt": 1797562614,
+          "sourceAt": 1797564400,
+          "observedAt": 1797564400,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1797562614,
+          "checkedAt": 1797564400,
           "group": "morelenet"
         },
         {
@@ -1121,37 +1119,37 @@
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1797562609,
-          "observedAt": 1797562609,
+          "sourceAt": 1797564395,
+          "observedAt": 1797564395,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1797562609,
+          "checkedAt": 1797564395,
           "group": "foxkomputer"
         },
         {
           "shop": "CTI Store",
           "price": 402.62,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1797562612,
-          "observedAt": 1797562612,
+          "sourceAt": 1797564397,
+          "observedAt": 1797564397,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1797562612,
+          "checkedAt": 1797564397,
           "group": "ctistore"
         },
         {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1797562614,
-          "observedAt": 1797562614,
+          "sourceAt": 1797564400,
+          "observedAt": 1797564400,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1797562614,
+          "checkedAt": 1797564400,
           "group": "morelenet"
         },
         {
@@ -1204,12 +1202,12 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1797541909
+          "lastAttempt": 1797564391
         },
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1797541918
+          "lastAttempt": 1797564393
         },
         {
           "shop": "x-kom",
@@ -4632,7 +4630,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1797541909
+          "lastAttempt": 1797564391
         }
       ]
     },
