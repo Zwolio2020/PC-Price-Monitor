@@ -12113,10 +12113,10 @@
       "offers": []
     },
     "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067": {
-      "lastAttempt": 1797631059,
-      "status": null,
-      "error": "Produkt niedostępny",
-      "code": "UNAVAILABLE",
+      "lastAttempt": 1797635488,
+      "status": 500,
+      "error": "HTTP 500",
+      "code": null,
       "offers": []
     },
     "https://www.morele.net/pamiec-goodram-irdm-pro-deep-black-ddr4-32-gb-3600mhz-cl18-irp-k3600d4v64l18-32gdc-8299671/?sprzedawca=m": {
@@ -55204,10 +55204,10 @@
     ]
   },
   "run": {
-    "at": 1797634631,
-    "attempted": 18,
-    "success": 16,
-    "status": "partial"
+    "at": 1797635489,
+    "attempted": 1,
+    "success": 0,
+    "status": "error"
   },
   "lastSuccess": 1797634628,
   "migration": {
