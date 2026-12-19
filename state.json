@@ -12211,11 +12211,22 @@
       "offers": []
     },
     "https://www.euro.com.pl/karty-graficzne/asrock-karta-graf-asrock-rx9070xt-challenger-16.bhtml": {
-      "lastAttempt": 1797640006,
-      "status": 403,
-      "error": "HTTP 403",
-      "code": null,
-      "offers": []
+      "lastAttempt": 1797662483,
+      "status": 200,
+      "error": null,
+      "offers": [
+        {
+          "shop": "RTV EURO AGD",
+          "price": 6099,
+          "url": "https://www.euro.com.pl/karty-graficzne/asrock-karta-graf-asrock-rx9070xt-challenger-16.bhtml",
+          "sourceAt": 1797662483,
+          "observedAt": 1797662483,
+          "gtin": "4710483942761",
+          "via": "direct",
+          "sourceUrl": "https://www.euro.com.pl/karty-graficzne/asrock-karta-graf-asrock-rx9070xt-challenger-16.bhtml",
+          "checkedAt": 1797662483
+        }
+      ]
     },
     "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-dlss4-gv-n506teagleoc-ice-16gd-14848068/?sprzedawca=m": {
       "lastAttempt": 1797649907,
@@ -12308,7 +12319,7 @@
       ]
     },
     "https://proline.pl/pamiec-goodram-irdm-32gb-2x16gb-ddr5-6400-cl32-black-ir-6400d564l32s32gdc-p8121388": {
-      "lastAttempt": 1797657999,
+      "lastAttempt": 1797662484,
       "status": 500,
       "error": "HTTP 500",
       "code": null,
@@ -55993,12 +56004,12 @@
     ]
   },
   "run": {
-    "at": 1797661608,
-    "attempted": 8,
-    "success": 8,
-    "status": "ok"
+    "at": 1797662486,
+    "attempted": 2,
+    "success": 1,
+    "status": "partial"
   },
-  "lastSuccess": 1797661607,
+  "lastSuccess": 1797662483,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",
