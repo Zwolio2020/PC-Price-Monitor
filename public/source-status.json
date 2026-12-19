@@ -1,117 +1,16 @@
 {
-  "generated": 1797665252,
-  "lastSuccess": "19.12.2026, 08:27",
+  "generated": 1797666090,
+  "lastSuccess": "19.12.2026, 08:41",
   "run": {
-    "at": 1797665252,
-    "attempted": 18,
-    "success": 17,
-    "status": "partial"
+    "at": 1797666090,
+    "attempted": 1,
+    "success": 1,
+    "status": "ok"
   },
   "checks": [
     {
-      "model": "m_ram4_0",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_ram5_0",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_gpuamd_0",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_gpuamd_1",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_gpunv_0",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_cpuamd_0",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_cpuintel_0",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_ssd_0",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_boards_0",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
       "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
       "shop": "Proline",
-      "error": "Produkt niedostępny"
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
       "status": 200,
       "offers": 1
     }
@@ -432,10 +331,12 @@
           "shop": "Proline",
           "price": 2399,
           "url": "https://proline.pl/pamiec-goodram-irdm-32gb-2x16gb-ddr5-6400-cl32-black-ir-6400d564l32s32gdc-p8121388",
-          "sourceAt": 1797609240,
-          "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/pamieci-ram/goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc",
-          "checkedAt": 1797631048,
+          "sourceAt": 1797666088,
+          "observedAt": 1797666088,
+          "gtin": "5908267964934",
+          "via": "direct",
+          "sourceUrl": "https://proline.pl/pamiec-goodram-irdm-32gb-2x16gb-ddr5-6400-cl32-black-ir-6400d564l32s32gdc-p8121388",
+          "checkedAt": 1797666088,
           "group": "proline"
         },
         {
@@ -489,11 +390,6 @@
           "shop": "x-kom",
           "error": "HTTP 403",
           "lastAttempt": 1797644507
-        },
-        {
-          "shop": "Proline",
-          "error": "HTTP 500",
-          "lastAttempt": 1797662484
         }
       ]
     },
@@ -1024,10 +920,12 @@
           "shop": "Proline",
           "price": 2399,
           "url": "https://proline.pl/pamiec-goodram-irdm-32gb-2x16gb-ddr5-6400-cl32-black-ir-6400d564l32s32gdc-p8121388",
-          "sourceAt": 1797609240,
-          "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/pamieci-ram/goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc",
-          "checkedAt": 1797631048,
+          "sourceAt": 1797666088,
+          "observedAt": 1797666088,
+          "gtin": "5908267964934",
+          "via": "direct",
+          "sourceUrl": "https://proline.pl/pamiec-goodram-irdm-32gb-2x16gb-ddr5-6400-cl32-black-ir-6400d564l32s32gdc-p8121388",
+          "checkedAt": 1797666088,
           "group": "proline"
         },
         {
@@ -1252,11 +1150,6 @@
           "shop": "x-kom",
           "error": "HTTP 403",
           "lastAttempt": 1797644507
-        },
-        {
-          "shop": "Proline",
-          "error": "HTTP 500",
-          "lastAttempt": 1797662484
         },
         {
           "shop": "x-kom",
