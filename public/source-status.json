@@ -1,81 +1,17 @@
 {
-  "generated": 1797676913,
+  "generated": 1797677790,
   "lastSuccess": "19.12.2026, 11:41",
   "run": {
-    "at": 1797676913,
-    "attempted": 12,
-    "success": 9,
-    "status": "partial"
+    "at": 1797677790,
+    "attempted": 1,
+    "success": 0,
+    "status": "error"
   },
   "checks": [
     {
-      "model": "m_gpuamd_1",
-      "shop": "RTV EURO AGD",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Proline",
-      "error": "Produkt niedostępny"
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "FoxKomputer",
-      "error": "Produkt niedostępny"
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
       "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_gpuamd_12",
-      "shop": "CenyPC",
-      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
+      "shop": "Media Expert",
+      "error": "HTTP 403"
     }
   ],
   "models": {
@@ -703,7 +639,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1797655317
+          "lastAttempt": 1797677789
         }
       ]
     },
@@ -1242,7 +1178,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1797655317
+          "lastAttempt": 1797677789
         },
         {
           "shop": "Media Expert",
