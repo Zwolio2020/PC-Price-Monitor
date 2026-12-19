@@ -1,56 +1,21 @@
 {
-  "generated": 1797656211,
-  "lastSuccess": "19.12.2026, 05:56",
+  "generated": 1797657087,
+  "lastSuccess": "19.12.2026, 06:11",
   "run": {
-    "at": 1797656211,
-    "attempted": 8,
-    "success": 6,
+    "at": 1797657087,
+    "attempted": 2,
+    "success": 1,
     "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
       "model": "pc_ssd",
+      "shop": "Proline",
+      "error": "HTTP 500"
+    },
+    {
+      "model": "pc_psu",
       "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Media Expert",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_case",
-      "shop": "Media Expert",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
       "status": 200,
       "offers": 1
     }
@@ -605,7 +570,7 @@
         {
           "shop": "Proline",
           "error": "HTTP 500",
-          "lastAttempt": 1797652607
+          "lastAttempt": 1797657084
         },
         {
           "shop": "FoxKomputer",
@@ -654,18 +619,18 @@
       "shops": [
         "Morele.net"
       ],
-      "sourceAt": 1797655316,
+      "sourceAt": 1797657086,
       "selected": [
         {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1797655316,
-          "observedAt": 1797655316,
+          "sourceAt": 1797657086,
+          "observedAt": 1797657086,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1797655316,
+          "checkedAt": 1797657086,
           "group": "morelenet"
         }
       ],
@@ -1122,12 +1087,12 @@
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1797655316,
-          "observedAt": 1797655316,
+          "sourceAt": 1797657086,
+          "observedAt": 1797657086,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1797655316,
+          "checkedAt": 1797657086,
           "group": "morelenet"
         },
         {
@@ -1195,7 +1160,7 @@
         {
           "shop": "Proline",
           "error": "HTTP 500",
-          "lastAttempt": 1797652607
+          "lastAttempt": 1797657084
         },
         {
           "shop": "FoxKomputer",
