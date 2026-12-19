@@ -1,60 +1,34 @@
 {
-  "generated": 1797663405,
-  "lastSuccess": "19.12.2026, 07:56",
+  "generated": 1797664293,
+  "lastSuccess": "19.12.2026, 08:11",
   "run": {
-    "at": 1797663405,
-    "attempted": 8,
-    "success": 8,
-    "status": "ok"
+    "at": 1797664293,
+    "attempted": 4,
+    "success": 2,
+    "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "pc_ssd",
+      "shop": "FoxKomputer",
+      "error": "Produkt niedostępny"
     },
     {
       "model": "pc_ssd",
-      "shop": "Morele.net",
+      "shop": "RTV EURO AGD",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
+      "model": "pc_case",
+      "shop": "RTV EURO AGD",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "m_gpuamd_12",
+      "shop": "CenyPC",
+      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
     }
   ],
   "models": {
@@ -607,7 +581,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1797659811
+          "lastAttempt": 1797664286
         },
         {
           "shop": "Media Expert",
@@ -1217,7 +1191,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1797659811
+          "lastAttempt": 1797664286
         },
         {
           "shop": "Media Expert",
@@ -4303,7 +4277,7 @@
         {
           "shop": "CenyPC",
           "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-          "lastAttempt": 1797659820
+          "lastAttempt": 1797664292
         }
       ]
     },
