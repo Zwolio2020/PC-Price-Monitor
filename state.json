@@ -4116,26 +4116,14 @@
       ]
     },
     "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html": {
-      "lastAttempt": 1797756106,
-      "status": 200,
-      "error": null,
-      "offers": [
-        {
-          "shop": "CTI Store",
-          "price": 399.34,
-          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1797756106,
-          "observedAt": 1797756106,
-          "observationKind": "odczyt strony sklepu",
-          "gtin": "4711377244275",
-          "via": "direct",
-          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1797756106
-        }
-      ]
+      "lastAttempt": 1797757899,
+      "status": null,
+      "error": "fetch failed",
+      "code": null,
+      "offers": []
     },
     "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m": {
-      "lastAttempt": 1797756108,
+      "lastAttempt": 1797757901,
       "status": 200,
       "error": null,
       "offers": [
@@ -4143,12 +4131,12 @@
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1797756108,
-          "observedAt": 1797756108,
+          "sourceAt": 1797757901,
+          "observedAt": 1797757901,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1797756108
+          "checkedAt": 1797757901
         }
       ]
     },
@@ -12346,7 +12334,7 @@
       ]
     },
     "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143": {
-      "lastAttempt": 1797742601,
+      "lastAttempt": 1797757888,
       "status": 200,
       "error": null,
       "offers": [
@@ -12354,12 +12342,12 @@
           "shop": "FoxKomputer",
           "price": 2399.99,
           "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "sourceAt": 1797742601,
-          "observedAt": 1797742601,
+          "sourceAt": 1797757888,
+          "observedAt": 1797757888,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "checkedAt": 1797742601
+          "checkedAt": 1797757888
         }
       ]
     },
@@ -34518,6 +34506,13 @@
         "basis": "d3a9b0cbae059e7e588ad7d9eb64ee800ef4da8507cece536b0d5cd416c69c85",
         "token": "8f73b2a8625ed99bde3d5429c9775a0fcb59e3816fb5680b616305ff5cec7b49",
         "observedMin": 1797695340
+      },
+      {
+        "t": 1797757903,
+        "v": 2503.44,
+        "basis": "d3a9b0cbae059e7e588ad7d9eb64ee800ef4da8507cece536b0d5cd416c69c85",
+        "token": "e1a145be8ebc3ced067bab781d78dfb1cc29cd261e9ef3d92295ef04856122e7",
+        "observedMin": 1797695340
       }
     ],
     "my_board": [
@@ -43376,6 +43371,13 @@
         "v": 376.9,
         "basis": "703b5427800cf47ffe5f1310ffaff0f6c5e14bdc1e48c18923dcd8f992fdbbe4",
         "token": "b81685c2c91f2793719a35e146af1de0c1e4158ca0c7d3253eee46ddec56824a",
+        "observedMin": 1797693120
+      },
+      {
+        "t": 1797757903,
+        "v": 365.68,
+        "basis": "72065eca474c2a8c4422a256105c8e238e2e880d728d2e61ee14f329913dcdce",
+        "token": "8127f874f47f17bd4ff6c17f6e8d5d800a3b06a6a720cb2e14937708b0b7b9d3",
         "observedMin": 1797693120
       }
     ],
@@ -58950,12 +58952,12 @@
     ]
   },
   "run": {
-    "at": 1797757004,
-    "attempted": 6,
-    "success": 6,
-    "status": "ok"
+    "at": 1797757903,
+    "attempted": 3,
+    "success": 2,
+    "status": "partial"
   },
-  "lastSuccess": 1797757003,
+  "lastSuccess": 1797757901,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",
@@ -71590,6 +71592,13 @@
           "basis": "836c1903e0d1f2e536e317bf176676cc10296e5b8e2ef7d777f7ab190a17a66a",
           "token": "6481b257dd2f8c0ab0df5d41ae3550093e63e22dfceb6621b4227db87e6024ec",
           "observedMin": 1797742601
+        },
+        {
+          "t": 1797757903,
+          "v": 2392.66,
+          "basis": "836c1903e0d1f2e536e317bf176676cc10296e5b8e2ef7d777f7ab190a17a66a",
+          "token": "b86b03060f8e3cbee20c9071cbebc6502e85b286788e94a64ebd8e152a465404",
+          "observedMin": 1797754316
         }
       ],
       "my_board": [
