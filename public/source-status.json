@@ -1,13 +1,62 @@
 {
-  "generated": 1797727284,
-  "lastSuccess": "20.12.2026, 01:26",
+  "generated": 1797728204,
+  "lastSuccess": "20.12.2026, 01:56",
   "run": {
-    "at": 1797727284,
-    "attempted": 0,
-    "success": 0,
-    "status": "cached"
+    "at": 1797728204,
+    "attempted": 8,
+    "success": 8,
+    "status": "ok"
   },
-  "checks": [],
+  "checks": [
+    {
+      "model": "pc_cpu",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_gpu",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_ram",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_ram",
+      "shop": "FoxKomputer",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_board",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_ssd",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_cooler",
+      "shop": "FoxKomputer",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_psu",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    }
+  ],
   "models": {
     "my_cpu": {
       "valid": true,
@@ -61,12 +110,12 @@
           "shop": "Morele.net",
           "price": 1297.08,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "sourceAt": 1797726388,
-          "observedAt": 1797726388,
+          "sourceAt": 1797728188,
+          "observedAt": 1797728188,
           "gtin": "4251538815963",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "checkedAt": 1797726388,
+          "checkedAt": 1797728188,
           "group": "morelenet"
         },
         {
@@ -187,12 +236,12 @@
           "shop": "Morele.net",
           "price": 5251.4,
           "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "sourceAt": 1797726390,
-          "observedAt": 1797726390,
+          "sourceAt": 1797728190,
+          "observedAt": 1797728190,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "checkedAt": 1797726390,
+          "checkedAt": 1797728190,
           "group": "morelenet"
         },
         {
@@ -278,12 +327,12 @@
           "shop": "FoxKomputer",
           "price": 2399.99,
           "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "sourceAt": 1797712888,
-          "observedAt": 1797712888,
+          "sourceAt": 1797728194,
+          "observedAt": 1797728194,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "checkedAt": 1797712888,
+          "checkedAt": 1797728194,
           "group": "foxkomputer"
         },
         {
@@ -300,12 +349,12 @@
           "shop": "Morele.net",
           "price": 2379,
           "url": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "sourceAt": 1797726392,
-          "observedAt": 1797726392,
+          "sourceAt": 1797728192,
+          "observedAt": 1797728192,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "checkedAt": 1797726392,
+          "checkedAt": 1797728192,
           "group": "morelenet"
         },
         {
@@ -383,18 +432,18 @@
       "shops": [
         "Morele.net"
       ],
-      "sourceAt": 1797726394,
+      "sourceAt": 1797728196,
       "selected": [
         {
           "shop": "Morele.net",
           "price": 1053.74,
           "url": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "sourceAt": 1797726394,
-          "observedAt": 1797726394,
+          "sourceAt": 1797728196,
+          "observedAt": 1797728196,
           "gtin": "4711377290616",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "checkedAt": 1797726394,
+          "checkedAt": 1797728196,
           "group": "morelenet"
         }
       ],
@@ -468,12 +517,12 @@
           "shop": "Morele.net",
           "price": 1183.31,
           "url": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "sourceAt": 1797726396,
-          "observedAt": 1797726396,
+          "sourceAt": 1797728198,
+          "observedAt": 1797728198,
           "gtin": "8806094215021",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "checkedAt": 1797726396,
+          "checkedAt": 1797728198,
           "group": "morelenet"
         },
         {
@@ -554,18 +603,18 @@
       "shops": [
         "FoxKomputer"
       ],
-      "sourceAt": 1797726403,
+      "sourceAt": 1797728200,
       "selected": [
         {
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1797726403,
-          "observedAt": 1797726403,
+          "sourceAt": 1797728200,
+          "observedAt": 1797728200,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1797726403,
+          "checkedAt": 1797728200,
           "group": "foxkomputer"
         }
       ],
@@ -588,12 +637,12 @@
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1797726405,
-          "observedAt": 1797726405,
+          "sourceAt": 1797728203,
+          "observedAt": 1797728203,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1797726405,
+          "checkedAt": 1797728203,
           "group": "morelenet"
         },
         {
@@ -731,12 +780,12 @@
           "shop": "Morele.net",
           "price": 1297.08,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "sourceAt": 1797726388,
-          "observedAt": 1797726388,
+          "sourceAt": 1797728188,
+          "observedAt": 1797728188,
           "gtin": "4251538815963",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "checkedAt": 1797726388,
+          "checkedAt": 1797728188,
           "group": "morelenet"
         },
         {
@@ -825,12 +874,12 @@
           "shop": "Morele.net",
           "price": 5251.4,
           "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "sourceAt": 1797726390,
-          "observedAt": 1797726390,
+          "sourceAt": 1797728190,
+          "observedAt": 1797728190,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "checkedAt": 1797726390,
+          "checkedAt": 1797728190,
           "group": "morelenet"
         },
         {
@@ -867,12 +916,12 @@
           "shop": "FoxKomputer",
           "price": 2399.99,
           "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "sourceAt": 1797712888,
-          "observedAt": 1797712888,
+          "sourceAt": 1797728194,
+          "observedAt": 1797728194,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "checkedAt": 1797712888,
+          "checkedAt": 1797728194,
           "group": "foxkomputer"
         },
         {
@@ -889,12 +938,12 @@
           "shop": "Morele.net",
           "price": 2379,
           "url": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "sourceAt": 1797726392,
-          "observedAt": 1797726392,
+          "sourceAt": 1797728192,
+          "observedAt": 1797728192,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "checkedAt": 1797726392,
+          "checkedAt": 1797728192,
           "group": "morelenet"
         },
         {
@@ -953,12 +1002,12 @@
           "shop": "Morele.net",
           "price": 1053.74,
           "url": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "sourceAt": 1797726394,
-          "observedAt": 1797726394,
+          "sourceAt": 1797728196,
+          "observedAt": 1797728196,
           "gtin": "4711377290616",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "checkedAt": 1797726394,
+          "checkedAt": 1797728196,
           "group": "morelenet"
         },
         {
@@ -995,12 +1044,12 @@
           "shop": "Morele.net",
           "price": 1183.31,
           "url": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "sourceAt": 1797726396,
-          "observedAt": 1797726396,
+          "sourceAt": 1797728198,
+          "observedAt": 1797728198,
           "gtin": "8806094215021",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "checkedAt": 1797726396,
+          "checkedAt": 1797728198,
           "group": "morelenet"
         },
         {
@@ -1047,24 +1096,24 @@
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1797726403,
-          "observedAt": 1797726403,
+          "sourceAt": 1797728200,
+          "observedAt": 1797728200,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1797726403,
+          "checkedAt": 1797728200,
           "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1797726405,
-          "observedAt": 1797726405,
+          "sourceAt": 1797728203,
+          "observedAt": 1797728203,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1797726405,
+          "checkedAt": 1797728203,
           "group": "morelenet"
         },
         {
