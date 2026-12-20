@@ -1,78 +1,44 @@
 {
-  "generated": 1797802007,
-  "lastSuccess": "20.12.2026, 22:26",
+  "generated": 1797802897,
+  "lastSuccess": "20.12.2026, 22:41",
   "run": {
-    "at": 1797802007,
-    "attempted": 11,
-    "success": 11,
-    "status": "ok"
+    "at": 1797802897,
+    "attempted": 6,
+    "success": 2,
+    "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
       "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
       "shop": "FoxKomputer",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_psu",
-      "shop": "CenyPC / Morele.net",
-      "status": 200,
-      "offers": 2
+      "model": "pc_ssd",
+      "shop": "Proline",
+      "error": "Produkt niedostępny"
     },
     {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
+      "model": "pc_ssd",
+      "shop": "FoxKomputer",
+      "error": "Produkt niedostępny"
     },
     {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "m_gpuamd_12",
+      "shop": "CenyPC",
+      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
     },
     {
-      "model": "m_cpuamd_4",
+      "model": "m_gpunv_6",
+      "shop": "CenyPC",
+      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
+    },
+    {
+      "model": "m_cpuintel_13",
       "shop": "CenyPC",
       "status": 200,
-      "offers": 3
+      "offers": 6
     }
   ],
   "models": {
@@ -350,12 +316,12 @@
           "shop": "FoxKomputer",
           "price": 2399.99,
           "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "sourceAt": 1797787597,
-          "observedAt": 1797787597,
+          "sourceAt": 1797802885,
+          "observedAt": 1797802885,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "checkedAt": 1797787597,
+          "checkedAt": 1797802885,
           "group": "foxkomputer"
         },
         {
@@ -598,12 +564,12 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1797798441
+          "lastAttempt": 1797802888
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1797798443
+          "lastAttempt": 1797802890
         },
         {
           "shop": "Media Expert",
@@ -951,12 +917,12 @@
           "shop": "FoxKomputer",
           "price": 2399.99,
           "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "sourceAt": 1797787597,
-          "observedAt": 1797787597,
+          "sourceAt": 1797802885,
+          "observedAt": 1797802885,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "checkedAt": 1797787597,
+          "checkedAt": 1797802885,
           "group": "foxkomputer"
         },
         {
@@ -1244,12 +1210,12 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1797798441
+          "lastAttempt": 1797802888
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1797798443
+          "lastAttempt": 1797802890
         },
         {
           "shop": "Media Expert",
@@ -4596,7 +4562,7 @@
         {
           "shop": "CenyPC",
           "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-          "lastAttempt": 1797798452
+          "lastAttempt": 1797802893
         }
       ]
     },
@@ -5402,7 +5368,7 @@
         {
           "shop": "CenyPC",
           "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-          "lastAttempt": 1797798454
+          "lastAttempt": 1797802895
         }
       ]
     },
@@ -7485,50 +7451,50 @@
           "shop": "FoxKomputer",
           "price": 1600,
           "url": "https://foxkomputer.pl/Intel-Procesor-Intel-Core-Ultra-7-Desktop-265KF-20-cores-up-to-5-5-GHz-p160861",
-          "sourceAt": 1797695340,
+          "sourceAt": 1797781980,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-intelr-coretm-ultra-7-265kf-box-bx80768265kf",
-          "checkedAt": 1797715614,
+          "checkedAt": 1797802896,
           "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
           "price": 1469,
           "url": "https://www.komputronik.pl/product/929489/procesor-intel-core-ultra-7-265kf.html",
-          "sourceAt": 1797695340,
+          "sourceAt": 1797781980,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-intelr-coretm-ultra-7-265kf-box-bx80768265kf",
-          "checkedAt": 1797715614,
+          "checkedAt": 1797802896,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
           "price": 1368.01,
           "url": "https://www.morele.net/procesor-intel-core-ultra-7-265kf-3-3-ghz-30-mb-box-bx80768265kf-14201779/?sprzedawca=m",
-          "sourceAt": 1797695340,
+          "sourceAt": 1797781980,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-intelr-coretm-ultra-7-265kf-box-bx80768265kf",
-          "checkedAt": 1797715614,
+          "checkedAt": 1797802896,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
           "price": 1579,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-417750)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fprocesor-intel-core-ultra-7-265kf-box-i417750)",
-          "sourceAt": 1797695340,
+          "sourceAt": 1797781980,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-intelr-coretm-ultra-7-265kf-box-bx80768265kf",
-          "checkedAt": 1797715614,
+          "checkedAt": 1797802896,
           "group": "sferis"
         },
         {
           "shop": "al.to",
           "price": 1499,
           "url": "https://www.al.to/p/1281234-procesor-intel-core-ultra-7-intel-core-ultra-7-265kf.html",
-          "sourceAt": 1797695340,
+          "sourceAt": 1797781980,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-intelr-coretm-ultra-7-265kf-box-bx80768265kf",
-          "checkedAt": 1797715614,
+          "checkedAt": 1797802896,
           "group": "XKOM"
         },
         {
