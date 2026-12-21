@@ -4170,11 +4170,23 @@
       ]
     },
     "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html": {
-      "lastAttempt": 1797857819,
-      "status": null,
-      "error": "fetch failed",
-      "code": null,
-      "offers": []
+      "lastAttempt": 1797862288,
+      "status": 200,
+      "error": null,
+      "offers": [
+        {
+          "shop": "CTI Store",
+          "price": 398.91,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1797862288,
+          "observedAt": 1797862288,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1797862288
+        }
+      ]
     },
     "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m": {
       "lastAttempt": 1797861409,
@@ -7040,7 +7052,7 @@
       ]
     },
     "https://cenypc.pl/karty-graficzne/asrock-radeon-rx-9070-challenger-16gb-gddr6-90-ga5nzz-00uanf": {
-      "lastAttempt": 1797857824,
+      "lastAttempt": 1797862290,
       "status": null,
       "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
       "code": null,
@@ -7291,7 +7303,7 @@
       ]
     },
     "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5060-windforce-oc-8gb-gddr7-dlss4-gv-n5060wf2oc-8gd": {
-      "lastAttempt": 1797857825,
+      "lastAttempt": 1797862292,
       "status": null,
       "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
       "code": null,
@@ -45378,6 +45390,13 @@
         "basis": "72065eca474c2a8c4422a256105c8e238e2e880d728d2e61ee14f329913dcdce",
         "token": "40b5c57384b58fb39c3ec81dd174ee4d095f9e3eb423a555990ea702a7a0f3bc",
         "observedMin": 1797779880
+      },
+      {
+        "t": 1797862293,
+        "v": 376.76,
+        "basis": "703b5427800cf47ffe5f1310ffaff0f6c5e14bdc1e48c18923dcd8f992fdbbe4",
+        "token": "f9e4e4689ac39a3a64838c803f09d608671f102b97e092a47569a63550126670",
+        "observedMin": 1797779880
       }
     ],
     "my_case": [
@@ -62225,12 +62244,12 @@
     ]
   },
   "run": {
-    "at": 1797861411,
-    "attempted": 9,
-    "success": 7,
+    "at": 1797862293,
+    "attempted": 3,
+    "success": 1,
     "status": "partial"
   },
-  "lastSuccess": 1797861409,
+  "lastSuccess": 1797862288,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",
@@ -86904,6 +86923,13 @@
           "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
           "token": "9f6aa44f6cd02fedb39ff789bd22c3c4ee242cfe3374fad137a2b990dff7e260",
           "observedMin": 1797856898
+        },
+        {
+          "t": 1797862293,
+          "v": 382.3,
+          "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
+          "token": "479075ccda041196c772c8ba3b3295d629360e137dc6fa90b8a12b0dd184b168",
+          "observedMin": 1797861409
         }
       ],
       "my_case": [
