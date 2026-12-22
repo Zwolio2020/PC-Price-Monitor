@@ -1,13 +1,85 @@
 {
-  "generated": 1797921683,
-  "lastSuccess": "22.12.2026, 07:26",
+  "generated": 1797922612,
+  "lastSuccess": "22.12.2026, 07:56",
   "run": {
-    "at": 1797921683,
-    "attempted": 0,
-    "success": 0,
-    "status": "cached"
+    "at": 1797922612,
+    "attempted": 12,
+    "success": 11,
+    "status": "partial"
   },
-  "checks": [],
+  "checks": [
+    {
+      "model": "m_gpuamd_1",
+      "shop": "RTV EURO AGD",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_cpu",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_gpu",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_ram",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_board",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_ssd",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_ssd",
+      "shop": "RTV EURO AGD",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_case",
+      "shop": "RTV EURO AGD",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_cooler",
+      "shop": "FoxKomputer",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_psu",
+      "shop": "CTI Store",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_psu",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_psu",
+      "shop": "Media Expert",
+      "error": "HTTP 403"
+    }
+  ],
   "models": {
     "my_cpu": {
       "valid": true,
@@ -73,12 +145,12 @@
           "shop": "Morele.net",
           "price": 1349,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "sourceAt": 1797920794,
-          "observedAt": 1797920794,
+          "sourceAt": 1797922591,
+          "observedAt": 1797922591,
           "gtin": "4251538815963",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "checkedAt": 1797920794,
+          "checkedAt": 1797922591,
           "group": "morelenet"
         },
         {
@@ -142,7 +214,7 @@
     },
     "my_gpu": {
       "valid": true,
-      "price": 5387.8,
+      "price": 5337.22,
       "groups": [
         "EURO",
         "foxkomputer",
@@ -199,14 +271,14 @@
         },
         {
           "shop": "Morele.net",
-          "price": 5251.4,
+          "price": 4897.29,
           "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "sourceAt": 1797920796,
-          "observedAt": 1797920796,
+          "sourceAt": 1797922593,
+          "observedAt": 1797922593,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "checkedAt": 1797920796,
+          "checkedAt": 1797922593,
           "group": "morelenet"
         },
         {
@@ -324,12 +396,12 @@
           "shop": "Morele.net",
           "price": 2379,
           "url": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "sourceAt": 1797920798,
-          "observedAt": 1797920798,
+          "sourceAt": 1797922595,
+          "observedAt": 1797922595,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "checkedAt": 1797920798,
+          "checkedAt": 1797922595,
           "group": "morelenet"
         },
         {
@@ -407,18 +479,18 @@
       "shops": [
         "Morele.net"
       ],
-      "sourceAt": 1797920800,
+      "sourceAt": 1797922597,
       "selected": [
         {
           "shop": "Morele.net",
           "price": 1166.24,
           "url": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "sourceAt": 1797920800,
-          "observedAt": 1797920800,
+          "sourceAt": 1797922597,
+          "observedAt": 1797922597,
           "gtin": "4711377290616",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "checkedAt": 1797920800,
+          "checkedAt": 1797922597,
           "group": "morelenet"
         }
       ],
@@ -492,12 +564,12 @@
           "shop": "Morele.net",
           "price": 1182.79,
           "url": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "sourceAt": 1797920802,
-          "observedAt": 1797920802,
+          "sourceAt": 1797922600,
+          "observedAt": 1797922600,
           "gtin": "8806094215021",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "checkedAt": 1797920802,
+          "checkedAt": 1797922600,
           "group": "morelenet"
         },
         {
@@ -573,18 +645,18 @@
       "shops": [
         "FoxKomputer"
       ],
-      "sourceAt": 1797920809,
+      "sourceAt": 1797922605,
       "selected": [
         {
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1797920809,
-          "observedAt": 1797920809,
+          "sourceAt": 1797922605,
+          "observedAt": 1797922605,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1797920809,
+          "checkedAt": 1797922605,
           "group": "foxkomputer"
         }
       ],
@@ -609,25 +681,25 @@
           "shop": "CTI Store",
           "price": 398.08,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1797920811,
-          "observedAt": 1797920811,
+          "sourceAt": 1797922608,
+          "observedAt": 1797922608,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1797920811,
+          "checkedAt": 1797922608,
           "group": "ctistore"
         },
         {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1797920813,
-          "observedAt": 1797920813,
+          "sourceAt": 1797922610,
+          "observedAt": 1797922610,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1797920813,
+          "checkedAt": 1797922610,
           "group": "morelenet"
         },
         {
@@ -645,7 +717,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1797900087
+          "lastAttempt": 1797922611
         }
       ]
     },
@@ -767,12 +839,12 @@
           "shop": "Morele.net",
           "price": 1349,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "sourceAt": 1797920794,
-          "observedAt": 1797920794,
+          "sourceAt": 1797922591,
+          "observedAt": 1797922591,
           "gtin": "4251538815963",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "checkedAt": 1797920794,
+          "checkedAt": 1797922591,
           "group": "morelenet"
         },
         {
@@ -859,14 +931,14 @@
         },
         {
           "shop": "Morele.net",
-          "price": 5251.4,
+          "price": 4897.29,
           "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "sourceAt": 1797920796,
-          "observedAt": 1797920796,
+          "sourceAt": 1797922593,
+          "observedAt": 1797922593,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "checkedAt": 1797920796,
+          "checkedAt": 1797922593,
           "group": "morelenet"
         },
         {
@@ -935,12 +1007,12 @@
           "shop": "Morele.net",
           "price": 2379,
           "url": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "sourceAt": 1797920798,
-          "observedAt": 1797920798,
+          "sourceAt": 1797922595,
+          "observedAt": 1797922595,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "checkedAt": 1797920798,
+          "checkedAt": 1797922595,
           "group": "morelenet"
         },
         {
@@ -999,12 +1071,12 @@
           "shop": "Morele.net",
           "price": 1166.24,
           "url": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "sourceAt": 1797920800,
-          "observedAt": 1797920800,
+          "sourceAt": 1797922597,
+          "observedAt": 1797922597,
           "gtin": "4711377290616",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "checkedAt": 1797920800,
+          "checkedAt": 1797922597,
           "group": "morelenet"
         },
         {
@@ -1041,12 +1113,12 @@
           "shop": "Morele.net",
           "price": 1182.79,
           "url": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "sourceAt": 1797920802,
-          "observedAt": 1797920802,
+          "sourceAt": 1797922600,
+          "observedAt": 1797922600,
           "gtin": "8806094215021",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "checkedAt": 1797920802,
+          "checkedAt": 1797922600,
           "group": "morelenet"
         },
         {
@@ -1093,37 +1165,37 @@
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1797920809,
-          "observedAt": 1797920809,
+          "sourceAt": 1797922605,
+          "observedAt": 1797922605,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1797920809,
+          "checkedAt": 1797922605,
           "group": "foxkomputer"
         },
         {
           "shop": "CTI Store",
           "price": 398.08,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1797920811,
-          "observedAt": 1797920811,
+          "sourceAt": 1797922608,
+          "observedAt": 1797922608,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1797920811,
+          "checkedAt": 1797922608,
           "group": "ctistore"
         },
         {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1797920813,
-          "observedAt": 1797920813,
+          "sourceAt": 1797922610,
+          "observedAt": 1797922610,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1797920813,
+          "checkedAt": 1797922610,
           "group": "morelenet"
         },
         {
@@ -1216,7 +1288,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1797900087
+          "lastAttempt": 1797922611
         },
         {
           "shop": "Media Expert",
