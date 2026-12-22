@@ -12322,7 +12322,7 @@
       "offers": []
     },
     "https://www.euro.com.pl/karty-graficzne/asrock-karta-graf-asrock-rx9070xt-challenger-16.bhtml": {
-      "lastAttempt": 1797892887,
+      "lastAttempt": 1797907288,
       "status": 200,
       "error": null,
       "offers": [
@@ -12330,12 +12330,12 @@
           "shop": "RTV EURO AGD",
           "price": 6099,
           "url": "https://www.euro.com.pl/karty-graficzne/asrock-karta-graf-asrock-rx9070xt-challenger-16.bhtml",
-          "sourceAt": 1797892887,
-          "observedAt": 1797892887,
+          "sourceAt": 1797907288,
+          "observedAt": 1797907288,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://www.euro.com.pl/karty-graficzne/asrock-karta-graf-asrock-rx9070xt-challenger-16.bhtml",
-          "checkedAt": 1797892887
+          "checkedAt": 1797907288
         }
       ]
     },
@@ -12448,22 +12448,11 @@
       ]
     },
     "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143": {
-      "lastAttempt": 1797892889,
-      "status": 200,
-      "error": null,
-      "offers": [
-        {
-          "shop": "FoxKomputer",
-          "price": 2399.99,
-          "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "sourceAt": 1797892889,
-          "observedAt": 1797892889,
-          "gtin": "5908267964934",
-          "via": "direct",
-          "sourceUrl": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "checkedAt": 1797892889
-        }
-      ]
+      "lastAttempt": 1797907290,
+      "status": 503,
+      "error": "HTTP 503",
+      "code": null,
+      "offers": []
     },
     "https://foxkomputer.pl/Samsung-Dysk-SSD-Samsung-990-PRO-PCle-4-0-NVMe-M-2-1TB-p158235": {
       "lastAttempt": 1797903720,
@@ -12480,7 +12469,7 @@
       "offers": []
     },
     "https://www.euro.com.pl/dyski-wewnetrzne-ssd/samsung-dysk-ssd-samsung-990-pro-1tb-mz-v9p1t0bw.bhtml": {
-      "lastAttempt": 1797892891,
+      "lastAttempt": 1797907293,
       "status": 200,
       "error": null,
       "offers": [
@@ -12488,12 +12477,12 @@
           "shop": "RTV EURO AGD",
           "price": 1149,
           "url": "https://www.euro.com.pl/dyski-wewnetrzne-ssd/samsung-dysk-ssd-samsung-990-pro-1tb-mz-v9p1t0bw.bhtml",
-          "sourceAt": 1797892891,
-          "observedAt": 1797892891,
+          "sourceAt": 1797907293,
+          "observedAt": 1797907293,
           "gtin": "8806094215021",
           "via": "direct",
           "sourceUrl": "https://www.euro.com.pl/dyski-wewnetrzne-ssd/samsung-dysk-ssd-samsung-990-pro-1tb-mz-v9p1t0bw.bhtml",
-          "checkedAt": 1797892891
+          "checkedAt": 1797907293
         }
       ]
     },
@@ -12505,7 +12494,7 @@
       "offers": []
     },
     "https://www.euro.com.pl/obudowy-pc/msi-obudowa-pc-msi-mag-forge-100m.bhtml": {
-      "lastAttempt": 1797892893,
+      "lastAttempt": 1797907295,
       "status": 200,
       "error": null,
       "offers": [
@@ -12513,12 +12502,12 @@
           "shop": "RTV EURO AGD",
           "price": 159,
           "url": "https://www.euro.com.pl/obudowy-pc/msi-obudowa-pc-msi-mag-forge-100m.bhtml",
-          "sourceAt": 1797892893,
-          "observedAt": 1797892893,
+          "sourceAt": 1797907295,
+          "observedAt": 1797907295,
           "gtin": "4719072676414",
           "via": "direct",
           "sourceUrl": "https://www.euro.com.pl/obudowy-pc/msi-obudowa-pc-msi-mag-forge-100m.bhtml",
-          "checkedAt": 1797892893
+          "checkedAt": 1797907295
         }
       ]
     },
@@ -36733,6 +36722,13 @@
         "v": 2503.44,
         "basis": "d3a9b0cbae059e7e588ad7d9eb64ee800ef4da8507cece536b0d5cd416c69c85",
         "token": "eaeb1d8e6cd79ce37ceb708b424ef51648ff290e1cf8480e42ef6118ab242313",
+        "observedMin": 1797868200
+      },
+      {
+        "t": 1797907296,
+        "v": 2503.44,
+        "basis": "d3a9b0cbae059e7e588ad7d9eb64ee800ef4da8507cece536b0d5cd416c69c85",
+        "token": "83f432d917ebde4fb853278aab729166fbf3084aeb0827fab706d4de487fa723",
         "observedMin": 1797868200
       }
     ],
@@ -63637,12 +63633,12 @@
     ]
   },
   "run": {
-    "at": 1797906409,
-    "attempted": 8,
-    "success": 7,
+    "at": 1797907296,
+    "attempted": 4,
+    "success": 3,
     "status": "partial"
   },
-  "lastSuccess": 1797906408,
+  "lastSuccess": 1797907295,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",
@@ -78391,6 +78387,13 @@
           "basis": "836c1903e0d1f2e536e317bf176676cc10296e5b8e2ef7d777f7ab190a17a66a",
           "token": "42c619936baed69128c3d630e3f15c9b2f89ae352cd489104e5198a3f68c8b6a",
           "observedMin": 1797892889
+        },
+        {
+          "t": 1797907296,
+          "v": 2392.66,
+          "basis": "836c1903e0d1f2e536e317bf176676cc10296e5b8e2ef7d777f7ab190a17a66a",
+          "token": "57f55f6e73de92bc7e2653297831e789ca01b6d1a3b613f57a2bab131dd60b95",
+          "observedMin": 1797868200
         }
       ],
       "my_board": [
