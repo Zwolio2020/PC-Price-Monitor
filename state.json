@@ -4197,11 +4197,23 @@
       ]
     },
     "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html": {
-      "lastAttempt": 1797924432,
-      "status": null,
-      "error": "fetch failed",
-      "code": null,
-      "offers": []
+      "lastAttempt": 1797928890,
+      "status": 200,
+      "error": null,
+      "offers": [
+        {
+          "shop": "CTI Store",
+          "price": 398.08,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1797928890,
+          "observedAt": 1797928890,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1797928890
+        }
+      ]
     },
     "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m": {
       "lastAttempt": 1797928004,
@@ -7067,7 +7079,7 @@
       ]
     },
     "https://cenypc.pl/karty-graficzne/asrock-radeon-rx-9070-challenger-16gb-gddr6-90-ga5nzz-00uanf": {
-      "lastAttempt": 1797924436,
+      "lastAttempt": 1797928892,
       "status": null,
       "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
       "code": null,
@@ -7318,7 +7330,7 @@
       ]
     },
     "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5060-windforce-oc-8gb-gddr7-dlss4-gv-n5060wf2oc-8gd": {
-      "lastAttempt": 1797924438,
+      "lastAttempt": 1797928894,
       "status": null,
       "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
       "code": null,
@@ -12257,7 +12269,7 @@
       "offers": []
     },
     "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067": {
-      "lastAttempt": 1797924413,
+      "lastAttempt": 1797928886,
       "status": null,
       "error": "Produkt niedostępny",
       "code": "UNAVAILABLE",
@@ -12487,7 +12499,7 @@
       ]
     },
     "https://foxkomputer.pl/Samsung-Dysk-SSD-Samsung-990-PRO-PCle-4-0-NVMe-M-2-1TB-p158235": {
-      "lastAttempt": 1797924415,
+      "lastAttempt": 1797928888,
       "status": null,
       "error": "Produkt niedostępny",
       "code": "UNAVAILABLE",
@@ -46727,6 +46739,13 @@
         "basis": "72065eca474c2a8c4422a256105c8e238e2e880d728d2e61ee14f329913dcdce",
         "token": "b29dc01eb9e47687c9f657bb974a8eae9eaf10129148879d20d51f2ef9b70623",
         "observedMin": 1797866040
+      },
+      {
+        "t": 1797928895,
+        "v": 376.48,
+        "basis": "703b5427800cf47ffe5f1310ffaff0f6c5e14bdc1e48c18923dcd8f992fdbbe4",
+        "token": "2b8b27a8397c01ddd763ce9de32624749d6d474b6bf059c78f9e9123ebaf0db2",
+        "observedMin": 1797866040
       }
     ],
     "my_case": [
@@ -64288,12 +64307,12 @@
     ]
   },
   "run": {
-    "at": 1797928005,
-    "attempted": 7,
-    "success": 7,
-    "status": "ok"
+    "at": 1797928895,
+    "attempted": 5,
+    "success": 1,
+    "status": "partial"
   },
-  "lastSuccess": 1797928004,
+  "lastSuccess": 1797928890,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",
@@ -90430,6 +90449,13 @@
           "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
           "token": "fe1381a62914eda61ed08ae42645acf49750e44400c8a60d320d43582cf60e21",
           "observedMin": 1797922608
+        },
+        {
+          "t": 1797928895,
+          "v": 381.88,
+          "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
+          "token": "c014b77d228088d3ca1568c5dee2810d0224b2e511a57dff794b16f28a74af09",
+          "observedMin": 1797928004
         }
       ],
       "my_case": [
