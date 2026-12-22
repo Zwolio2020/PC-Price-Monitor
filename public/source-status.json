@@ -1,80 +1,50 @@
 {
-  "generated": 1797931616,
-  "lastSuccess": "22.12.2026, 10:26",
+  "generated": 1797932504,
+  "lastSuccess": "22.12.2026, 10:41",
   "run": {
-    "at": 1797931616,
-    "attempted": 12,
-    "success": 8,
+    "at": 1797932504,
+    "attempted": 7,
+    "success": 3,
     "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
+      "model": "m_ram4_0",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "m_ram5_0",
       "shop": "Morele.net",
       "status": 200,
       "offers": 1
     },
     {
       "model": "pc_cpu",
-      "shop": "x-kom",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "x-kom",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_gpu",
       "shop": "Morele.net",
       "status": 200,
       "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "x-kom",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "x-kom",
-      "error": "HTTP 403"
     },
     {
       "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "Proline",
+      "error": "Produkt niedostępny"
     },
     {
-      "model": "pc_cooler",
+      "model": "pc_ssd",
       "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
+      "error": "Produkt niedostępny"
     },
     {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
+      "model": "m_gpuamd_12",
+      "shop": "CenyPC",
+      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
     },
     {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "m_gpunv_6",
+      "shop": "CenyPC",
+      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
     }
   ],
   "models": {
@@ -142,12 +112,12 @@
           "shop": "Morele.net",
           "price": 1349,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "sourceAt": 1797931593,
-          "observedAt": 1797931593,
+          "sourceAt": 1797932495,
+          "observedAt": 1797932495,
           "gtin": "4251538815963",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "checkedAt": 1797931593,
+          "checkedAt": 1797932495,
           "group": "morelenet"
         },
         {
@@ -619,12 +589,12 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1797928886
+          "lastAttempt": 1797932497
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1797928888
+          "lastAttempt": 1797932500
         },
         {
           "shop": "Media Expert",
@@ -836,12 +806,12 @@
           "shop": "Morele.net",
           "price": 1349,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "sourceAt": 1797931593,
-          "observedAt": 1797931593,
+          "sourceAt": 1797932495,
+          "observedAt": 1797932495,
           "gtin": "4251538815963",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "checkedAt": 1797931593,
+          "checkedAt": 1797932495,
           "group": "morelenet"
         },
         {
@@ -1270,12 +1240,12 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1797928886
+          "lastAttempt": 1797932497
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1797928888
+          "lastAttempt": 1797932500
         },
         {
           "shop": "Media Expert",
@@ -1365,12 +1335,12 @@
           "shop": "Morele.net",
           "price": 1415.87,
           "url": "https://www.morele.net/pamiec-goodram-irdm-pro-deep-black-ddr4-32-gb-3600mhz-cl18-irp-k3600d4v64l18-32gdc-8299671/?sprzedawca=m",
-          "sourceAt": 1797918086,
-          "observedAt": 1797918086,
+          "sourceAt": 1797932491,
+          "observedAt": 1797932491,
           "gtin": "5908267961018",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-goodram-irdm-pro-deep-black-ddr4-32-gb-3600mhz-cl18-irp-k3600d4v64l18-32gdc-8299671/?sprzedawca=m",
-          "checkedAt": 1797918086,
+          "checkedAt": 1797932491,
           "group": "morelenet"
         },
         {
@@ -2567,12 +2537,12 @@
           "shop": "Morele.net",
           "price": 2679.15,
           "url": "https://www.morele.net/pamiec-patriot-viper-venom-rgb-ddr5-32-gb-6000mhz-cl30-pvvr532g600c30k-13245763/?sprzedawca=m",
-          "sourceAt": 1797918088,
-          "observedAt": 1797918088,
+          "sourceAt": 1797932493,
+          "observedAt": 1797932493,
           "gtin": "4711378428209",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-patriot-viper-venom-rgb-ddr5-32-gb-6000mhz-cl30-pvvr532g600c30k-13245763/?sprzedawca=m",
-          "checkedAt": 1797918088,
+          "checkedAt": 1797932493,
           "group": "morelenet"
         },
         {
@@ -4597,7 +4567,7 @@
         {
           "shop": "CenyPC",
           "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-          "lastAttempt": 1797928892
+          "lastAttempt": 1797932501
         }
       ]
     },
@@ -5393,7 +5363,7 @@
         {
           "shop": "CenyPC",
           "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-          "lastAttempt": 1797928894
+          "lastAttempt": 1797932503
         }
       ]
     },
