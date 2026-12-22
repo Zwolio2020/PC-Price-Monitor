@@ -1,42 +1,22 @@
 {
-  "generated": 1797915409,
-  "lastSuccess": "22.12.2026, 05:56",
+  "generated": 1797916314,
+  "lastSuccess": "22.12.2026, 06:11",
   "run": {
-    "at": 1797915409,
-    "attempted": 8,
-    "success": 8,
-    "status": "ok"
+    "at": 1797916314,
+    "attempted": 7,
+    "success": 3,
+    "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "pc_ssd",
+      "shop": "Proline",
+      "error": "Produkt niedostępny"
     },
     {
       "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "FoxKomputer",
+      "error": "Produkt niedostępny"
     },
     {
       "model": "pc_cooler",
@@ -55,6 +35,16 @@
       "shop": "Morele.net",
       "status": 200,
       "offers": 1
+    },
+    {
+      "model": "m_gpuamd_12",
+      "shop": "CenyPC",
+      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
+    },
+    {
+      "model": "m_gpunv_6",
+      "shop": "CenyPC",
+      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
     }
   ],
   "models": {
@@ -599,12 +589,12 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1797911810
+          "lastAttempt": 1797916300
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1797911812
+          "lastAttempt": 1797916302
         },
         {
           "shop": "Media Expert",
@@ -622,18 +612,18 @@
       "shops": [
         "FoxKomputer"
       ],
-      "sourceAt": 1797915403,
+      "sourceAt": 1797916304,
       "selected": [
         {
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1797915403,
-          "observedAt": 1797915403,
+          "sourceAt": 1797916304,
+          "observedAt": 1797916304,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1797915403,
+          "checkedAt": 1797916304,
           "group": "foxkomputer"
         }
       ],
@@ -641,7 +631,7 @@
     },
     "my_psu": {
       "valid": true,
-      "price": 376.76,
+      "price": 376.48,
       "groups": [
         "ctistore",
         "morelenet",
@@ -656,27 +646,27 @@
       "selected": [
         {
           "shop": "CTI Store",
-          "price": 398.91,
+          "price": 398.08,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1797915405,
-          "observedAt": 1797915405,
+          "sourceAt": 1797916307,
+          "observedAt": 1797916307,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1797915405,
+          "checkedAt": 1797916307,
           "group": "ctistore"
         },
         {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1797915407,
-          "observedAt": 1797915407,
+          "sourceAt": 1797916309,
+          "observedAt": 1797916309,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1797915407,
+          "checkedAt": 1797916309,
           "group": "morelenet"
         },
         {
@@ -1142,37 +1132,37 @@
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1797915403,
-          "observedAt": 1797915403,
+          "sourceAt": 1797916304,
+          "observedAt": 1797916304,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1797915403,
+          "checkedAt": 1797916304,
           "group": "foxkomputer"
         },
         {
           "shop": "CTI Store",
-          "price": 398.91,
+          "price": 398.08,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1797915405,
-          "observedAt": 1797915405,
+          "sourceAt": 1797916307,
+          "observedAt": 1797916307,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1797915405,
+          "checkedAt": 1797916307,
           "group": "ctistore"
         },
         {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1797915407,
-          "observedAt": 1797915407,
+          "sourceAt": 1797916309,
+          "observedAt": 1797916309,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1797915407,
+          "checkedAt": 1797916309,
           "group": "morelenet"
         },
         {
@@ -1250,12 +1240,12 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1797911810
+          "lastAttempt": 1797916300
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1797911812
+          "lastAttempt": 1797916302
         },
         {
           "shop": "Media Expert",
@@ -4577,7 +4567,7 @@
         {
           "shop": "CenyPC",
           "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-          "lastAttempt": 1797911821
+          "lastAttempt": 1797916311
         }
       ]
     },
@@ -5373,7 +5363,7 @@
         {
           "shop": "CenyPC",
           "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-          "lastAttempt": 1797911823
+          "lastAttempt": 1797916313
         }
       ]
     },
