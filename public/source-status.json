@@ -1,85 +1,35 @@
 {
-  "generated": 1797989216,
-  "lastSuccess": "23.12.2026, 02:26",
+  "generated": 1797990090,
+  "lastSuccess": "23.12.2026, 02:41",
   "run": {
-    "at": 1797989216,
-    "attempted": 13,
-    "success": 8,
+    "at": 1797990090,
+    "attempted": 4,
+    "success": 3,
     "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
+      "model": "m_gpuamd_1",
+      "shop": "RTV EURO AGD",
       "status": 200,
       "offers": 1
     },
     {
       "model": "pc_ssd",
-      "shop": "Morele.net",
+      "shop": "RTV EURO AGD",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_ssd",
-      "shop": "Proline",
-      "error": "Produkt niedostępny"
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "FoxKomputer",
-      "error": "Produkt niedostępny"
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
+      "model": "pc_case",
       "shop": "Media Expert",
       "error": "HTTP 403"
     },
     {
-      "model": "m_gpuamd_12",
-      "shop": "CenyPC",
-      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
-    },
-    {
-      "model": "m_gpunv_6",
-      "shop": "CenyPC",
-      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
+      "model": "pc_case",
+      "shop": "RTV EURO AGD",
+      "status": 200,
+      "offers": 1
     }
   ],
   "models": {
@@ -763,7 +713,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1797968487
+          "lastAttempt": 1797990087
         }
       ]
     },
@@ -1296,7 +1246,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1797968487
+          "lastAttempt": 1797990087
         }
       ]
     },
