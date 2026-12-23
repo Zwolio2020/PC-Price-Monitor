@@ -1,5 +1,5 @@
 {
-  "generated": 1798003607,
+  "generated": 1798004485,
   "models": {
     "my_cpu": {
       "valid": true,
@@ -527,15 +527,30 @@
       "token": "796c1ddc4186af9bc52d578e0f748d714d81d71545f04206763b74b742014298"
     },
     "my_psu": {
-      "valid": false,
-      "price": null,
+      "valid": true,
+      "price": 382.55,
       "groups": [
+        "ctistore",
         "morelenet"
       ],
       "shops": [
-        "Morele.net"
+        "Morele.net",
+        "CTI Store"
       ],
       "selected": [
+        {
+          "shop": "CTI Store",
+          "price": 399.42,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1798004484,
+          "observedAt": 1798004484,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1798004484,
+          "group": "ctistore"
+        },
         {
           "shop": "Morele.net",
           "price": 365.68,
@@ -560,14 +575,21 @@
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
           "checkedAt": 1798003606
+        },
+        {
+          "shop": "CTI Store",
+          "price": 399.42,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1798004484,
+          "observedAt": 1798004484,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1798004484
         }
       ],
       "errors": [
-        {
-          "shop": "CTI Store",
-          "error": "fetch failed",
-          "lastAttempt": 1798000023
-        },
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
@@ -576,8 +598,8 @@
       ],
       "sourceAt": 1798003606,
       "name": "Zasilacz MSI MAG A850GN PCIE5",
-      "basis": "edbfef844a15eeec8f0189f68d350d91ea0e0436598ae43e57653f2b9d3eb971",
-      "token": "b98dff1933b14eefd4db53b1597e4c9668da82d2e5611d4a36c70bb50970645d"
+      "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
+      "token": "1bebbe651fa423901078dca86ac9a92e67c962819d9d3ddeb783570a79aab805"
     },
     "my_case": {
       "valid": true,
@@ -667,6 +689,7 @@
         "EURO",
         "foxkomputer",
         "proline",
+        "ctistore",
         "TERG"
       ],
       "shops": [
@@ -680,6 +703,7 @@
         "OleOle",
         "RTV EURO AGD",
         "Proline",
+        "CTI Store",
         "Media Expert"
       ],
       "selected": [
@@ -832,6 +856,19 @@
           "group": "foxkomputer"
         },
         {
+          "shop": "CTI Store",
+          "price": 399.42,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1798004484,
+          "observedAt": 1798004484,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1798004484,
+          "group": "ctistore"
+        },
+        {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
@@ -921,11 +958,6 @@
           "lastAttempt": 1797991001
         },
         {
-          "shop": "CTI Store",
-          "error": "fetch failed",
-          "lastAttempt": 1798000023
-        },
-        {
           "shop": "Media Expert",
           "error": "HTTP 403",
           "lastAttempt": 1797989211
@@ -937,8 +969,8 @@
         }
       ],
       "sourceAt": null,
-      "basis": "caf399efdb978f8ca61a8c3ac3257c856893fba6ce1d2e94958507240aafa7cf",
-      "token": "2bf319b25e2f08aaf12d3be9ea8ffa7968b2b0e2da306c2b71c360adff1831f5"
+      "basis": "dd93d6896276b901cd9e77e7819be26b81c05ae47613feb7b3e44afdf79b985d",
+      "token": "84d3be985b582fe11be79bdac62df18f055b9c142ebc358d273361a6243e3ebc"
     },
     "market_ram4": {
       "valid": false,
