@@ -1,5 +1,5 @@
 {
-  "generated": 1797998205,
+  "generated": 1797999096,
   "models": {
     "my_cpu": {
       "valid": true,
@@ -113,7 +113,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1797976650
+          "lastAttempt": 1797999089
         }
       ],
       "sourceAt": 1797954600,
@@ -150,12 +150,12 @@
           "shop": "FoxKomputer",
           "price": 5899.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "sourceAt": 1797984685,
-          "observedAt": 1797984685,
+          "sourceAt": 1797999088,
+          "observedAt": 1797999088,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "checkedAt": 1797984685,
+          "checkedAt": 1797999088,
           "group": "foxkomputer"
         },
         {
@@ -176,12 +176,12 @@
           "shop": "FoxKomputer",
           "price": 5899.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "sourceAt": 1797984685,
-          "observedAt": 1797984685,
+          "sourceAt": 1797999088,
+          "observedAt": 1797999088,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "checkedAt": 1797984685
+          "checkedAt": 1797999088
         },
         {
           "shop": "Morele.net",
@@ -219,7 +219,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1797976651
+          "lastAttempt": 1797999090
         },
         {
           "shop": "Komputronik",
@@ -235,7 +235,7 @@
       "sourceAt": 1797954600,
       "name": "ASROCK Radeon RX 9070 XT Challenger 16GB",
       "basis": "c67282067ecd11422eef44b4527d0831cc376b555faeefee0638b3cdc6a41a41",
-      "token": "699f9c2cc22078bf88343cbad3caa2d020cf0f74a062012655dc9e4da4d5b336"
+      "token": "1a0dadadbecb7ca8a5e9e86dcef6d7c3380e659e440230123cdcbb9db6a83d0a"
     },
     "my_ram": {
       "valid": true,
@@ -332,7 +332,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1797976659
+          "lastAttempt": 1797999091
         }
       ],
       "sourceAt": 1797986486,
@@ -380,7 +380,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1797976663
+          "lastAttempt": 1797999093
         }
       ],
       "sourceAt": 1797998197,
@@ -527,15 +527,30 @@
       "token": "963210a12ac3d8ac27a683e14c9cc67beb80cf653ecaf66798729a384a341b1b"
     },
     "my_psu": {
-      "valid": false,
-      "price": null,
+      "valid": true,
+      "price": 381.88,
       "groups": [
+        "ctistore",
         "morelenet"
       ],
       "shops": [
-        "Morele.net"
+        "Morele.net",
+        "CTI Store"
       ],
       "selected": [
+        {
+          "shop": "CTI Store",
+          "price": 398.08,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1797999095,
+          "observedAt": 1797999095,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1797999095,
+          "group": "ctistore"
+        },
         {
           "shop": "Morele.net",
           "price": 365.68,
@@ -560,14 +575,21 @@
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
           "checkedAt": 1797998204
+        },
+        {
+          "shop": "CTI Store",
+          "price": 398.08,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1797999095,
+          "observedAt": 1797999095,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1797999095
         }
       ],
       "errors": [
-        {
-          "shop": "CTI Store",
-          "error": "fetch failed",
-          "lastAttempt": 1797994627
-        },
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
@@ -576,8 +598,8 @@
       ],
       "sourceAt": 1797998204,
       "name": "Zasilacz MSI MAG A850GN PCIE5",
-      "basis": "edbfef844a15eeec8f0189f68d350d91ea0e0436598ae43e57653f2b9d3eb971",
-      "token": "cca6b297ea92e5f16b97ac103fc998d8299f7ea887685f7dd6879f976e704d7e"
+      "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
+      "token": "624b58b38e629312de1ca5272006297d547ad82b18aeb404ebe531c045cc5632"
     },
     "my_case": {
       "valid": true,
@@ -667,6 +689,7 @@
         "EURO",
         "foxkomputer",
         "proline",
+        "ctistore",
         "TERG"
       ],
       "shops": [
@@ -680,6 +703,7 @@
         "OleOle",
         "RTV EURO AGD",
         "Proline",
+        "CTI Store",
         "Media Expert"
       ],
       "selected": [
@@ -729,12 +753,12 @@
           "shop": "FoxKomputer",
           "price": 5899.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "sourceAt": 1797984685,
-          "observedAt": 1797984685,
+          "sourceAt": 1797999088,
+          "observedAt": 1797999088,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "checkedAt": 1797984685,
+          "checkedAt": 1797999088,
           "group": "foxkomputer"
         },
         {
@@ -832,6 +856,19 @@
           "group": "foxkomputer"
         },
         {
+          "shop": "CTI Store",
+          "price": 398.08,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1797999095,
+          "observedAt": 1797999095,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1797999095,
+          "group": "ctistore"
+        },
+        {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
@@ -868,12 +905,12 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1797976650
+          "lastAttempt": 1797999089
         },
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1797976651
+          "lastAttempt": 1797999090
         },
         {
           "shop": "Komputronik",
@@ -893,12 +930,12 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1797976659
+          "lastAttempt": 1797999091
         },
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1797976663
+          "lastAttempt": 1797999093
         },
         {
           "shop": "Komputronik",
@@ -921,11 +958,6 @@
           "lastAttempt": 1797991001
         },
         {
-          "shop": "CTI Store",
-          "error": "fetch failed",
-          "lastAttempt": 1797994627
-        },
-        {
           "shop": "Media Expert",
           "error": "HTTP 403",
           "lastAttempt": 1797989211
@@ -937,8 +969,8 @@
         }
       ],
       "sourceAt": null,
-      "basis": "caf399efdb978f8ca61a8c3ac3257c856893fba6ce1d2e94958507240aafa7cf",
-      "token": "7165ba22879cb7da3e869c6a2bd9711ab4cb3bdaf49b6d98a08bc2e525702766"
+      "basis": "dd93d6896276b901cd9e77e7819be26b81c05ae47613feb7b3e44afdf79b985d",
+      "token": "bd0331851242dd8614005f9cb533d1936e15dacbe729ca06c24fc1cf2998f6d1"
     },
     "market_ram4": {
       "valid": false,
@@ -1965,12 +1997,12 @@
           "shop": "FoxKomputer",
           "price": 5899.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "sourceAt": 1797984685,
-          "observedAt": 1797984685,
+          "sourceAt": 1797999088,
+          "observedAt": 1797999088,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "checkedAt": 1797984685,
+          "checkedAt": 1797999088,
           "group": "foxkomputer"
         },
         {
@@ -2288,7 +2320,7 @@
       ],
       "sourceAt": null,
       "basis": "98cab5b6f18e1b34b044d7ad23ba1ae54e1da2b2406d4eebe98ceaf668f56ca0",
-      "token": "f3c32246892ab649abf713d1277edae73b254a22298f10301c7a47a446997b08",
+      "token": "6fc486617353ccabb29a6338c929d96dfaa98504de45af2b0a1fea64a89a0b42",
       "modelCount": 11,
       "modelTotal": 15
     },

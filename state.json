@@ -3800,14 +3800,14 @@
       ]
     },
     "https://www.x-kom.pl/p/1349071-procesor-amd-ryzen-7-amd-ryzen-7-7800x3d-tray.html": {
-      "lastAttempt": 1797976650,
+      "lastAttempt": 1797999089,
       "status": 403,
       "error": "HTTP 403",
       "code": null,
       "offers": []
     },
     "https://www.x-kom.pl/p/1455300-karta-graficzna-amd-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6.html": {
-      "lastAttempt": 1797976651,
+      "lastAttempt": 1797999090,
       "status": 403,
       "error": "HTTP 403",
       "code": null,
@@ -3979,7 +3979,7 @@
       "offers": []
     },
     "https://www.x-kom.pl/p/1182225-pamiec-ram-ddr5-goodram-32gb--2x16gb--6400mhz-cl32-irdm-black-v-silver.html": {
-      "lastAttempt": 1797976659,
+      "lastAttempt": 1797999091,
       "status": 403,
       "error": "HTTP 403",
       "code": null,
@@ -4020,7 +4020,7 @@
       ]
     },
     "https://www.x-kom.pl/p/1306453-plyta-glowna-socket-am5-msi-mpg-b850-edge-ti-wifi.html": {
-      "lastAttempt": 1797976663,
+      "lastAttempt": 1797999093,
       "status": 403,
       "error": "HTTP 403",
       "code": null,
@@ -4233,11 +4233,23 @@
       ]
     },
     "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html": {
-      "lastAttempt": 1797994627,
-      "status": null,
-      "error": "fetch failed",
-      "code": null,
-      "offers": []
+      "lastAttempt": 1797999095,
+      "status": 200,
+      "error": null,
+      "offers": [
+        {
+          "shop": "CTI Store",
+          "price": 398.08,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1797999095,
+          "observedAt": 1797999095,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1797999095
+        }
+      ]
     },
     "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m": {
       "lastAttempt": 1797998204,
@@ -12471,7 +12483,7 @@
       ]
     },
     "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812": {
-      "lastAttempt": 1797984683,
+      "lastAttempt": 1797999086,
       "status": 200,
       "error": null,
       "offers": [
@@ -12479,17 +12491,17 @@
           "shop": "FoxKomputer",
           "price": 2099.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812",
-          "sourceAt": 1797984683,
-          "observedAt": 1797984683,
+          "sourceAt": 1797999086,
+          "observedAt": 1797999086,
           "gtin": "4719331313425",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812",
-          "checkedAt": 1797984683
+          "checkedAt": 1797999086
         }
       ]
     },
     "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322": {
-      "lastAttempt": 1797984685,
+      "lastAttempt": 1797999088,
       "status": 200,
       "error": null,
       "offers": [
@@ -12497,12 +12509,12 @@
           "shop": "FoxKomputer",
           "price": 5899.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "sourceAt": 1797984685,
-          "observedAt": 1797984685,
+          "sourceAt": 1797999088,
+          "observedAt": 1797999088,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "checkedAt": 1797984685
+          "checkedAt": 1797999088
         }
       ]
     },
@@ -29608,6 +29620,13 @@
         "v": 5362.13,
         "basis": "a74614b25ca94d002e36dba7203ca7e472157eaa664db5d5d3adafc10e820eb2",
         "token": "abdb4adb8a3d98ad10a4773c08fed7d012f1178cd33f2ddea0eb0f65d82479eb",
+        "observedMin": 1797954600
+      },
+      {
+        "t": 1797999096,
+        "v": 5362.13,
+        "basis": "a74614b25ca94d002e36dba7203ca7e472157eaa664db5d5d3adafc10e820eb2",
+        "token": "318e51d2078db02fed4b9ee68c47044379ccff3e873fb9a919a5c4aaea54902f",
         "observedMin": 1797954600
       }
     ],
@@ -48123,6 +48142,13 @@
         "basis": "72065eca474c2a8c4422a256105c8e238e2e880d728d2e61ee14f329913dcdce",
         "token": "a46162697230a087d1e4dc7000a35ffb370221f4e14a88e64c9c18351fdb3d56",
         "observedMin": 1797952440
+      },
+      {
+        "t": 1797999096,
+        "v": 376.48,
+        "basis": "703b5427800cf47ffe5f1310ffaff0f6c5e14bdc1e48c18923dcd8f992fdbbe4",
+        "token": "cc9e758309e931d75caef097c04e44657ab4b89a655c27b90da230df37892ff4",
+        "observedMin": 1797952440
       }
     ],
     "my_case": [
@@ -66482,12 +66508,12 @@
     ]
   },
   "run": {
-    "at": 1797998205,
+    "at": 1797999096,
     "attempted": 7,
-    "success": 7,
-    "status": "ok"
+    "success": 3,
+    "status": "partial"
   },
-  "lastSuccess": 1797998204,
+  "lastSuccess": 1797999095,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",
@@ -77089,6 +77115,13 @@
           "v": 5698.22,
           "basis": "c67282067ecd11422eef44b4527d0831cc376b555faeefee0638b3cdc6a41a41",
           "token": "699f9c2cc22078bf88343cbad3caa2d020cf0f74a062012655dc9e4da4d5b336",
+          "observedMin": 1797954600
+        },
+        {
+          "t": 1797999096,
+          "v": 5698.22,
+          "basis": "c67282067ecd11422eef44b4527d0831cc376b555faeefee0638b3cdc6a41a41",
+          "token": "1a0dadadbecb7ca8a5e9e86dcef6d7c3380e659e440230123cdcbb9db6a83d0a",
           "observedMin": 1797954600
         }
       ],
@@ -94101,6 +94134,13 @@
           "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
           "token": "47702670ba776ab5d1b6feb14d70134834b0d256ca263158a415a461dc2d1c5a",
           "observedMin": 1797992838
+        },
+        {
+          "t": 1797999096,
+          "v": 381.88,
+          "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
+          "token": "624b58b38e629312de1ca5272006297d547ad82b18aeb404ebe531c045cc5632",
+          "observedMin": 1797998204
         }
       ],
       "my_case": [
