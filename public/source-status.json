@@ -1,52 +1,28 @@
 {
-  "generated": 1798118806,
-  "lastSuccess": "24.12.2026, 14:26",
+  "generated": 1798119691,
+  "lastSuccess": "24.12.2026, 14:41",
   "run": {
-    "at": 1798118806,
-    "attempted": 7,
-    "success": 7,
+    "at": 1798119691,
+    "attempted": 3,
+    "success": 3,
     "status": "ok"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
+      "model": "m_gpuamd_0",
+      "shop": "FoxKomputer",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
+      "model": "m_gpuamd_1",
       "shop": "FoxKomputer",
       "status": 200,
       "offers": 1
     },
     {
       "model": "pc_psu",
-      "shop": "Morele.net",
+      "shop": "CTI Store",
       "status": 200,
       "offers": 1
     }
@@ -208,12 +184,12 @@
           "shop": "FoxKomputer",
           "price": 5899.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "sourceAt": 1798104395,
-          "observedAt": 1798104395,
+          "sourceAt": 1798119688,
+          "observedAt": 1798119688,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "checkedAt": 1798104395,
+          "checkedAt": 1798119688,
           "group": "foxkomputer"
         },
         {
@@ -610,16 +586,31 @@
       "errors": []
     },
     "my_psu": {
-      "valid": false,
-      "price": null,
+      "valid": true,
+      "price": 382.73,
       "groups": [
+        "ctistore",
         "morelenet"
       ],
       "shops": [
-        "Morele.net"
+        "Morele.net",
+        "CTI Store"
       ],
       "sourceAt": 1798118805,
       "selected": [
+        {
+          "shop": "CTI Store",
+          "price": 399.77,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1798119690,
+          "observedAt": 1798119690,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1798119690,
+          "group": "ctistore"
+        },
         {
           "shop": "Morele.net",
           "price": 365.68,
@@ -634,11 +625,6 @@
         }
       ],
       "errors": [
-        {
-          "shop": "CTI Store",
-          "error": "fetch failed",
-          "lastAttempt": 1798115231
-        },
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
@@ -693,7 +679,8 @@
         "komputronik",
         "mediamarkt",
         "TERG",
-        "vobis"
+        "vobis",
+        "ctistore"
       ],
       "shops": [
         "Sferis",
@@ -712,7 +699,8 @@
         "Komputronik",
         "Media Expert",
         "MediaMarkt",
-        "Vobis"
+        "Vobis",
+        "CTI Store"
       ],
       "sourceAt": null,
       "selected": [
@@ -812,12 +800,12 @@
           "shop": "FoxKomputer",
           "price": 5899.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "sourceAt": 1798104395,
-          "observedAt": 1798104395,
+          "sourceAt": 1798119688,
+          "observedAt": 1798119688,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "checkedAt": 1798104395,
+          "checkedAt": 1798119688,
           "group": "foxkomputer"
         },
         {
@@ -1065,6 +1053,19 @@
           "group": "foxkomputer"
         },
         {
+          "shop": "CTI Store",
+          "price": 399.77,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1798119690,
+          "observedAt": 1798119690,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1798119690,
+          "group": "ctistore"
+        },
+        {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
@@ -1142,11 +1143,6 @@
           "shop": "Media Expert",
           "error": "HTTP 403",
           "lastAttempt": 1798102603
-        },
-        {
-          "shop": "CTI Store",
-          "error": "fetch failed",
-          "lastAttempt": 1798115231
         },
         {
           "shop": "Media Expert",
@@ -3721,12 +3717,12 @@
           "shop": "FoxKomputer",
           "price": 2099.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812",
-          "sourceAt": 1798104393,
-          "observedAt": 1798104393,
+          "sourceAt": 1798119686,
+          "observedAt": 1798119686,
           "gtin": "4719331313425",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812",
-          "checkedAt": 1798104393,
+          "checkedAt": 1798119686,
           "group": "foxkomputer"
         },
         {
@@ -3803,12 +3799,12 @@
           "shop": "FoxKomputer",
           "price": 5899.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "sourceAt": 1798104395,
-          "observedAt": 1798104395,
+          "sourceAt": 1798119688,
+          "observedAt": 1798119688,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "checkedAt": 1798104395,
+          "checkedAt": 1798119688,
           "group": "foxkomputer"
         },
         {

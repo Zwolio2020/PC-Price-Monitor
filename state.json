@@ -4035,11 +4035,23 @@
       ]
     },
     "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html": {
-      "lastAttempt": 1798115231,
-      "status": null,
-      "error": "fetch failed",
-      "code": null,
-      "offers": []
+      "lastAttempt": 1798119690,
+      "status": 200,
+      "error": null,
+      "offers": [
+        {
+          "shop": "CTI Store",
+          "price": 399.77,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1798119690,
+          "observedAt": 1798119690,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1798119690
+        }
+      ]
     },
     "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m": {
       "lastAttempt": 1798118805,
@@ -11931,7 +11943,7 @@
       ]
     },
     "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812": {
-      "lastAttempt": 1798104393,
+      "lastAttempt": 1798119686,
       "status": 200,
       "error": null,
       "offers": [
@@ -11939,17 +11951,17 @@
           "shop": "FoxKomputer",
           "price": 2099.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812",
-          "sourceAt": 1798104393,
-          "observedAt": 1798104393,
+          "sourceAt": 1798119686,
+          "observedAt": 1798119686,
           "gtin": "4719331313425",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812",
-          "checkedAt": 1798104393
+          "checkedAt": 1798119686
         }
       ]
     },
     "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322": {
-      "lastAttempt": 1798104395,
+      "lastAttempt": 1798119688,
       "status": 200,
       "error": null,
       "offers": [
@@ -11957,12 +11969,12 @@
           "shop": "FoxKomputer",
           "price": 5899.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "sourceAt": 1798104395,
-          "observedAt": 1798104395,
+          "sourceAt": 1798119688,
+          "observedAt": 1798119688,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "checkedAt": 1798104395
+          "checkedAt": 1798119688
         }
       ]
     },
@@ -30195,6 +30207,13 @@
         "v": 5556.92,
         "basis": "4b470548535a9bd879298c3d4644908d55ab525e0012f291d6d05c3b6c2d7bf7",
         "token": "19d7be8aa7f124a2fb327016eeb30585154f0d59579860451c06f4ec3a2d47b8",
+        "observedMin": 1798041060
+      },
+      {
+        "t": 1798119691,
+        "v": 5556.92,
+        "basis": "4b470548535a9bd879298c3d4644908d55ab525e0012f291d6d05c3b6c2d7bf7",
+        "token": "63429d8d817acae287777415bde92e9c2982ba0a0411e08b5207e89faeaa1cdc",
         "observedMin": 1798041060
       }
     ],
@@ -49809,6 +49828,13 @@
         "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
         "token": "7aefd5e78902233ec5b8218bd3589f81f3f85d90fe58f1d8e15cc33c519ef13b",
         "observedMin": 1798113417
+      },
+      {
+        "t": 1798119691,
+        "v": 382.73,
+        "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
+        "token": "001acaee5fb4fff98c2561968f146d9ac6ecb3039c44484c5ae295b6b3e082c6",
+        "observedMin": 1798118805
       }
     ],
     "my_case": [
@@ -69603,12 +69629,12 @@
     ]
   },
   "run": {
-    "at": 1798118806,
-    "attempted": 7,
-    "success": 7,
+    "at": 1798119691,
+    "attempted": 3,
+    "success": 3,
     "status": "ok"
   },
-  "lastSuccess": 1798118805,
+  "lastSuccess": 1798119690,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",
@@ -81337,6 +81363,13 @@
           "v": 5698.22,
           "basis": "c67282067ecd11422eef44b4527d0831cc376b555faeefee0638b3cdc6a41a41",
           "token": "e70133484ff904e2da96f5f500b440b84b9d5f9717181e4797c0a68b57c89a04",
+          "observedMin": 1798041060
+        },
+        {
+          "t": 1798119691,
+          "v": 5698.22,
+          "basis": "c67282067ecd11422eef44b4527d0831cc376b555faeefee0638b3cdc6a41a41",
+          "token": "0e3aba772186a6ee1acf8bc73ef4cb3f6125cbdc01bade34a54d81bffe00ce1f",
           "observedMin": 1798041060
         }
       ],
@@ -99945,6 +99978,13 @@
           "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
           "token": "7aefd5e78902233ec5b8218bd3589f81f3f85d90fe58f1d8e15cc33c519ef13b",
           "observedMin": 1798113417
+        },
+        {
+          "t": 1798119691,
+          "v": 382.73,
+          "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
+          "token": "001acaee5fb4fff98c2561968f146d9ac6ecb3039c44484c5ae295b6b3e082c6",
+          "observedMin": 1798118805
         }
       ],
       "my_case": [
