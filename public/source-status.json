@@ -1,24 +1,52 @@
 {
-  "generated": 1798077390,
-  "lastSuccess": "24.12.2026, 02:56",
+  "generated": 1798078296,
+  "lastSuccess": "24.12.2026, 03:11",
   "run": {
-    "at": 1798077390,
-    "attempted": 2,
-    "success": 2,
-    "status": "ok"
+    "at": 1798078296,
+    "attempted": 7,
+    "success": 5,
+    "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
+      "model": "pc_ram",
       "shop": "Morele.net",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_gpu",
+      "model": "pc_board",
       "shop": "Morele.net",
       "status": 200,
       "offers": 1
+    },
+    {
+      "model": "pc_ssd",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_case",
+      "shop": "Media Expert",
+      "error": "HTTP 403"
+    },
+    {
+      "model": "pc_cooler",
+      "shop": "FoxKomputer",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_psu",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_psu",
+      "shop": "Media Expert",
+      "error": "HTTP 403"
     }
   ],
   "models": {
@@ -313,12 +341,12 @@
           "shop": "Morele.net",
           "price": 2379,
           "url": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "sourceAt": 1798076491,
-          "observedAt": 1798076491,
+          "sourceAt": 1798078283,
+          "observedAt": 1798078283,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "checkedAt": 1798076491,
+          "checkedAt": 1798078283,
           "group": "morelenet"
         },
         {
@@ -396,18 +424,18 @@
       "shops": [
         "Morele.net"
       ],
-      "sourceAt": 1798076495,
+      "sourceAt": 1798078285,
       "selected": [
         {
           "shop": "Morele.net",
           "price": 1053.87,
           "url": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "sourceAt": 1798076495,
-          "observedAt": 1798076495,
+          "sourceAt": 1798078285,
+          "observedAt": 1798078285,
           "gtin": "4711377290616",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "checkedAt": 1798076495,
+          "checkedAt": 1798078285,
           "group": "morelenet"
         }
       ],
@@ -481,12 +509,12 @@
           "shop": "Morele.net",
           "price": 1182.19,
           "url": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "sourceAt": 1798076498,
-          "observedAt": 1798076498,
+          "sourceAt": 1798078287,
+          "observedAt": 1798078287,
           "gtin": "8806094215021",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "checkedAt": 1798076498,
+          "checkedAt": 1798078287,
           "group": "morelenet"
         },
         {
@@ -562,18 +590,18 @@
       "shops": [
         "FoxKomputer"
       ],
-      "sourceAt": 1798076500,
+      "sourceAt": 1798078291,
       "selected": [
         {
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1798076500,
-          "observedAt": 1798076500,
+          "sourceAt": 1798078291,
+          "observedAt": 1798078291,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1798076500,
+          "checkedAt": 1798078291,
           "group": "foxkomputer"
         }
       ],
@@ -588,18 +616,18 @@
       "shops": [
         "Morele.net"
       ],
-      "sourceAt": 1798076502,
+      "sourceAt": 1798078294,
       "selected": [
         {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1798076502,
-          "observedAt": 1798076502,
+          "sourceAt": 1798078294,
+          "observedAt": 1798078294,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1798076502,
+          "checkedAt": 1798078294,
           "group": "morelenet"
         }
       ],
@@ -612,7 +640,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798055808
+          "lastAttempt": 1798078295
         }
       ]
     },
@@ -643,7 +671,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798055801
+          "lastAttempt": 1798078289
         }
       ]
     },
@@ -868,12 +896,12 @@
           "shop": "Morele.net",
           "price": 2379,
           "url": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "sourceAt": 1798076491,
-          "observedAt": 1798076491,
+          "sourceAt": 1798078283,
+          "observedAt": 1798078283,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "checkedAt": 1798076491,
+          "checkedAt": 1798078283,
           "group": "morelenet"
         },
         {
@@ -932,12 +960,12 @@
           "shop": "Morele.net",
           "price": 1053.87,
           "url": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "sourceAt": 1798076495,
-          "observedAt": 1798076495,
+          "sourceAt": 1798078285,
+          "observedAt": 1798078285,
           "gtin": "4711377290616",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "checkedAt": 1798076495,
+          "checkedAt": 1798078285,
           "group": "morelenet"
         },
         {
@@ -974,12 +1002,12 @@
           "shop": "Morele.net",
           "price": 1182.19,
           "url": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "sourceAt": 1798076498,
-          "observedAt": 1798076498,
+          "sourceAt": 1798078287,
+          "observedAt": 1798078287,
           "gtin": "8806094215021",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "checkedAt": 1798076498,
+          "checkedAt": 1798078287,
           "group": "morelenet"
         },
         {
@@ -1026,24 +1054,24 @@
           "shop": "FoxKomputer",
           "price": 219.99,
           "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1798076500,
-          "observedAt": 1798076500,
+          "sourceAt": 1798078291,
+          "observedAt": 1798078291,
           "gtin": "0814256018258",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1798076500,
+          "checkedAt": 1798078291,
           "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1798076502,
-          "observedAt": 1798076502,
+          "sourceAt": 1798078294,
+          "observedAt": 1798078294,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1798076502,
+          "checkedAt": 1798078294,
           "group": "morelenet"
         },
         {
@@ -1121,12 +1149,12 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798055808
+          "lastAttempt": 1798078295
         },
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798055801
+          "lastAttempt": 1798078289
         }
       ]
     },
