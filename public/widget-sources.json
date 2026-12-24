@@ -1,5 +1,5 @@
 {
-  "generated": 1798070231,
+  "generated": 1798071091,
   "models": {
     "my_cpu": {
       "valid": true,
@@ -527,15 +527,30 @@
       "token": "a076f05e8464cc7128b4e10f78095b443c6aca365da3cde67c57989a2b065e31"
     },
     "my_psu": {
-      "valid": false,
-      "price": null,
+      "valid": true,
+      "price": 382.55,
       "groups": [
+        "ctistore",
         "morelenet"
       ],
       "shops": [
-        "Morele.net"
+        "Morele.net",
+        "CTI Store"
       ],
       "selected": [
+        {
+          "shop": "CTI Store",
+          "price": 399.42,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1798071090,
+          "observedAt": 1798071090,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1798071090,
+          "group": "ctistore"
+        },
         {
           "shop": "Morele.net",
           "price": 365.68,
@@ -560,14 +575,21 @@
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
           "checkedAt": 1798070227
+        },
+        {
+          "shop": "CTI Store",
+          "price": 399.42,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1798071090,
+          "observedAt": 1798071090,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1798071090
         }
       ],
       "errors": [
-        {
-          "shop": "CTI Store",
-          "error": "fetch failed",
-          "lastAttempt": 1798066626
-        },
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
@@ -576,8 +598,8 @@
       ],
       "sourceAt": 1798070227,
       "name": "Zasilacz MSI MAG A850GN PCIE5",
-      "basis": "edbfef844a15eeec8f0189f68d350d91ea0e0436598ae43e57653f2b9d3eb971",
-      "token": "e9e2f421f8ae3c5ab3a319ae0279daf9d387674d1d626d37ea7566b9e26126b3"
+      "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
+      "token": "b0a3fb839c00463de5e141b9ade93e5bc6471b7e18d19fdbcd0b074409a9fc8e"
     },
     "my_case": {
       "valid": false,
@@ -645,7 +667,8 @@
         "XKOM",
         "EURO",
         "foxkomputer",
-        "proline"
+        "proline",
+        "ctistore"
       ],
       "shops": [
         "al.to",
@@ -657,7 +680,8 @@
         "FoxKomputer",
         "OleOle",
         "RTV EURO AGD",
-        "Proline"
+        "Proline",
+        "CTI Store"
       ],
       "selected": [
         {
@@ -809,6 +833,19 @@
           "group": "foxkomputer"
         },
         {
+          "shop": "CTI Store",
+          "price": 399.42,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1798071090,
+          "observedAt": 1798071090,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1798071090,
+          "group": "ctistore"
+        },
+        {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
@@ -888,11 +925,6 @@
           "lastAttempt": 1798057604
         },
         {
-          "shop": "CTI Store",
-          "error": "fetch failed",
-          "lastAttempt": 1798066626
-        },
-        {
           "shop": "Media Expert",
           "error": "HTTP 403",
           "lastAttempt": 1798055808
@@ -904,8 +936,8 @@
         }
       ],
       "sourceAt": null,
-      "basis": "0bc4d72bc1673de55263e71af5057a88314d6bbf0225414fa22fe6d5d89c247b",
-      "token": "eddad57b49329f88bdf0fb66a0a9414b11caa7384e56feb096e682710cf1cdd2"
+      "basis": "e61c0e2e9e0044e8faae95c0ebb57cba0cb5d68c43cb4abe7abb61a992fdfdd9",
+      "token": "34ea4ef7c2bedf78784ba448ebd2395b6597c4d341ad9bb0f6882fd256997faa"
     },
     "market_ram4": {
       "valid": false,
