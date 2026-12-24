@@ -1,77 +1,18 @@
 {
-  "generated": 1798147608,
-  "lastSuccess": "24.12.2026, 22:26",
+  "generated": 1798148487,
+  "lastSuccess": "24.12.2026, 22:41",
   "run": {
-    "at": 1798147608,
-    "attempted": 11,
-    "success": 10,
-    "status": "partial"
+    "at": 1798148487,
+    "attempted": 1,
+    "success": 1,
+    "status": "ok"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
+      "model": "m_cpuamd_4",
       "shop": "CenyPC",
       "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Media Expert",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CenyPC / Morele.net",
-      "status": 200,
-      "offers": 2
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "offers": 4
     }
   ],
   "models": {
@@ -5149,7 +5090,8 @@
         "techlord",
         "XKOM",
         "zadowolenie",
-        "EURO"
+        "EURO",
+        "TERG"
       ],
       "shops": [
         "al.to",
@@ -5165,7 +5107,8 @@
         "Alsen",
         "Kakto",
         "OleOle",
-        "RTV EURO AGD"
+        "RTV EURO AGD",
+        "Media Expert"
       ],
       "sourceAt": null,
       "selected": [
@@ -5545,30 +5488,40 @@
           "shop": "Komputronik",
           "price": 479,
           "url": "https://www.komputronik.pl/product/751479/amd-ryzen-5-5500.html",
-          "sourceAt": 1798040820,
+          "sourceAt": 1798126980,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-5-5500-box-100-100000457box",
-          "checkedAt": 1798061228,
+          "checkedAt": 1798148486,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
-          "price": 441.98,
+          "price": 442.4,
           "url": "https://www.morele.net/procesor-amd-ryzen-5-5500-3-6-ghz-16-mb-box-100-100000457box-10120240/?sprzedawca=m",
-          "sourceAt": 1798040820,
+          "sourceAt": 1798126980,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-5-5500-box-100-100000457box",
-          "checkedAt": 1798061228,
+          "checkedAt": 1798148486,
           "group": "morelenet"
+        },
+        {
+          "shop": "Media Expert",
+          "price": 389,
+          "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/procesory/procesor-amd-ryzen-5-5500",
+          "sourceAt": 1798126980,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-5-5500-box-100-100000457box",
+          "checkedAt": 1798148486,
+          "group": "TERG"
         },
         {
           "shop": "Neonet",
           "price": 499,
           "url": "https://www.neonet.pl/p/735696-procesor-amd-ryzen-5-5500.html",
-          "sourceAt": 1798040820,
+          "sourceAt": 1798126980,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-5-5500-box-100-100000457box",
-          "checkedAt": 1798061228,
+          "checkedAt": 1798148486,
           "group": "XKOM"
         },
         {
