@@ -1,66 +1,42 @@
 {
-  "generated": 1798154811,
+  "generated": 1798155698,
   "lastSuccess": "25.12.2026, 00:26",
   "run": {
-    "at": 1798154811,
-    "attempted": 9,
-    "success": 9,
-    "status": "ok"
+    "at": 1798155698,
+    "attempted": 6,
+    "success": 0,
+    "status": "error"
   },
   "checks": [
     {
-      "model": "m_gpuamd_1",
-      "shop": "RTV EURO AGD",
-      "status": 200,
-      "offers": 1
-    },
-    {
       "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "x-kom",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "x-kom",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "x-kom",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "x-kom",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "RTV EURO AGD",
+      "error": "HTTP 403"
     },
     {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "pc_case",
+      "shop": "RTV EURO AGD",
+      "error": "HTTP 403"
     }
   ],
   "models": {
@@ -179,7 +155,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798133196
+          "lastAttempt": 1798155691
         }
       ]
     },
@@ -275,7 +251,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798133198
+          "lastAttempt": 1798155692
         },
         {
           "shop": "Komputronik",
@@ -413,7 +389,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798133203
+          "lastAttempt": 1798155693
         }
       ]
     },
@@ -445,7 +421,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798133207
+          "lastAttempt": 1798155695
         }
       ]
     },
@@ -568,6 +544,11 @@
           "shop": "Media Expert",
           "error": "HTTP 403",
           "lastAttempt": 1798147598
+        },
+        {
+          "shop": "RTV EURO AGD",
+          "error": "HTTP 403",
+          "lastAttempt": 1798155696
         }
       ]
     },
@@ -696,6 +677,11 @@
           "shop": "Media Expert",
           "error": "HTTP 403",
           "lastAttempt": 1798144898
+        },
+        {
+          "shop": "RTV EURO AGD",
+          "error": "HTTP 403",
+          "lastAttempt": 1798155697
         }
       ]
     },
@@ -1128,12 +1114,12 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798133196
+          "lastAttempt": 1798155691
         },
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798133198
+          "lastAttempt": 1798155692
         },
         {
           "shop": "Komputronik",
@@ -1153,12 +1139,12 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798133203
+          "lastAttempt": 1798155693
         },
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798133207
+          "lastAttempt": 1798155695
         },
         {
           "shop": "Komputronik",
@@ -1181,6 +1167,11 @@
           "lastAttempt": 1798147598
         },
         {
+          "shop": "RTV EURO AGD",
+          "error": "HTTP 403",
+          "lastAttempt": 1798155696
+        },
+        {
           "shop": "Media Expert",
           "error": "HTTP 403",
           "lastAttempt": 1798144905
@@ -1189,6 +1180,11 @@
           "shop": "Media Expert",
           "error": "HTTP 403",
           "lastAttempt": 1798144898
+        },
+        {
+          "shop": "RTV EURO AGD",
+          "error": "HTTP 403",
+          "lastAttempt": 1798155697
         }
       ]
     },
