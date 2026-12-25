@@ -1,114 +1,18 @@
 {
-  "generated": 1798232228,
-  "lastSuccess": "25.12.2026, 21:57",
+  "generated": 1798233087,
+  "lastSuccess": "25.12.2026, 22:11",
   "run": {
-    "at": 1798232228,
-    "attempted": 17,
-    "success": 17,
+    "at": 1798233087,
+    "attempted": 1,
+    "success": 1,
     "status": "ok"
   },
   "checks": [
     {
-      "model": "m_ram4_0",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_ram5_0",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_gpunv_0",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_cpuamd_0",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_cpuintel_0",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_ssd_0",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_boards_0",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Proline",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
       "model": "pc_psu",
-      "shop": "CTI Store",
+      "shop": "CenyPC / Morele.net",
       "status": 200,
       "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_gpuamd_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 2
     }
   ],
   "models": {
@@ -652,18 +556,16 @@
     },
     "my_psu": {
       "valid": true,
-      "price": 377.04,
+      "price": 382.73,
       "groups": [
         "ctistore",
-        "morelenet",
-        "TERG"
+        "morelenet"
       ],
       "shops": [
-        "Media Expert",
         "Morele.net",
         "CTI Store"
       ],
-      "sourceAt": 1798125060,
+      "sourceAt": 1798232223,
       "selected": [
         {
           "shop": "CTI Store",
@@ -689,16 +591,6 @@
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
           "checkedAt": 1798232225,
           "group": "morelenet"
-        },
-        {
-          "shop": "Media Expert",
-          "price": 365.68,
-          "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/zasilacze/zasilacz-msi-mag-a850gn-pcie5-850w-80-plus-gold",
-          "sourceAt": 1798125060,
-          "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/zasilacze/msi-mag-a850gn-pcie5-850w-mag-a850gn-pcie5",
-          "checkedAt": 1798147602,
-          "group": "TERG"
         }
       ],
       "errors": [
@@ -1150,16 +1042,6 @@
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
           "checkedAt": 1798232225,
           "group": "morelenet"
-        },
-        {
-          "shop": "Media Expert",
-          "price": 365.68,
-          "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/zasilacze/zasilacz-msi-mag-a850gn-pcie5-850w-80-plus-gold",
-          "sourceAt": 1798125060,
-          "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/zasilacze/msi-mag-a850gn-pcie5-850w-mag-a850gn-pcie5",
-          "checkedAt": 1798147602,
-          "group": "TERG"
         },
         {
           "shop": "OleOle",
