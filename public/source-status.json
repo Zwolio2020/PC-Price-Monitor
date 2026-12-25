@@ -1,60 +1,50 @@
 {
-  "generated": 1798241210,
-  "lastSuccess": "26.12.2026, 00:26",
+  "generated": 1798242096,
+  "lastSuccess": "26.12.2026, 00:41",
   "run": {
-    "at": 1798241210,
-    "attempted": 8,
-    "success": 8,
-    "status": "ok"
+    "at": 1798242096,
+    "attempted": 7,
+    "success": 3,
+    "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
+      "model": "m_gpuamd_0",
       "shop": "FoxKomputer",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_psu",
-      "shop": "CTI Store",
+      "model": "m_gpuamd_1",
+      "shop": "FoxKomputer",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_psu",
-      "shop": "Morele.net",
+      "model": "pc_ram",
+      "shop": "FoxKomputer",
       "status": 200,
       "offers": 1
+    },
+    {
+      "model": "pc_ssd",
+      "shop": "Proline",
+      "error": "Produkt niedostępny"
+    },
+    {
+      "model": "pc_ssd",
+      "shop": "FoxKomputer",
+      "error": "Produkt niedostępny"
+    },
+    {
+      "model": "m_gpuamd_12",
+      "shop": "CenyPC",
+      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
+    },
+    {
+      "model": "m_gpunv_6",
+      "shop": "CenyPC",
+      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
     }
   ],
   "models": {
@@ -231,12 +221,12 @@
           "shop": "FoxKomputer",
           "price": 5899.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "sourceAt": 1798226802,
-          "observedAt": 1798226802,
+          "sourceAt": 1798242085,
+          "observedAt": 1798242085,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "checkedAt": 1798226802,
+          "checkedAt": 1798242085,
           "group": "foxkomputer"
         },
         {
@@ -364,12 +354,12 @@
           "shop": "FoxKomputer",
           "price": 2399.99,
           "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "sourceAt": 1798226811,
-          "observedAt": 1798226811,
+          "sourceAt": 1798242087,
+          "observedAt": 1798242087,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "checkedAt": 1798226811,
+          "checkedAt": 1798242087,
           "group": "foxkomputer"
         },
         {
@@ -600,12 +590,12 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798237615
+          "lastAttempt": 1798242090
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798237617
+          "lastAttempt": 1798242091
         },
         {
           "shop": "Media Expert",
@@ -887,12 +877,12 @@
           "shop": "FoxKomputer",
           "price": 5899.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "sourceAt": 1798226802,
-          "observedAt": 1798226802,
+          "sourceAt": 1798242085,
+          "observedAt": 1798242085,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "checkedAt": 1798226802,
+          "checkedAt": 1798242085,
           "group": "foxkomputer"
         },
         {
@@ -971,12 +961,12 @@
           "shop": "FoxKomputer",
           "price": 2399.99,
           "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "sourceAt": 1798226811,
-          "observedAt": 1798226811,
+          "sourceAt": 1798242087,
+          "observedAt": 1798242087,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "checkedAt": 1798226811,
+          "checkedAt": 1798242087,
           "group": "foxkomputer"
         },
         {
@@ -1239,12 +1229,12 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798237615
+          "lastAttempt": 1798242090
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798237617
+          "lastAttempt": 1798242091
         },
         {
           "shop": "Media Expert",
@@ -3872,12 +3862,12 @@
           "shop": "FoxKomputer",
           "price": 2099.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812",
-          "sourceAt": 1798226800,
-          "observedAt": 1798226800,
+          "sourceAt": 1798242083,
+          "observedAt": 1798242083,
           "gtin": "4719331313425",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812",
-          "checkedAt": 1798226800,
+          "checkedAt": 1798242083,
           "group": "foxkomputer"
         },
         {
@@ -3964,12 +3954,12 @@
           "shop": "FoxKomputer",
           "price": 5899.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "sourceAt": 1798226802,
-          "observedAt": 1798226802,
+          "sourceAt": 1798242085,
+          "observedAt": 1798242085,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "checkedAt": 1798226802,
+          "checkedAt": 1798242085,
           "group": "foxkomputer"
         },
         {
@@ -4702,7 +4692,7 @@
         {
           "shop": "CenyPC",
           "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-          "lastAttempt": 1798237629
+          "lastAttempt": 1798242093
         }
       ]
     },
@@ -5488,7 +5478,7 @@
         {
           "shop": "CenyPC",
           "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-          "lastAttempt": 1798237630
+          "lastAttempt": 1798242095
         }
       ]
     },
