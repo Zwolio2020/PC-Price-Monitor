@@ -3882,7 +3882,7 @@
       ]
     },
     "https://www.komputronik.pl/product/862737/ram-goodram-irdm-32gb-2x16gb-6400mhz-ddr5-cl32-dimm-.html": {
-      "lastAttempt": 1798207011,
+      "lastAttempt": 1798229487,
       "status": 403,
       "error": "HTTP 403",
       "code": null,
@@ -7079,7 +7079,7 @@
       ]
     },
     "https://cenypc.pl/karty-graficzne/asrock-radeon-rx-9070-challenger-16gb-gddr6-90-ga5nzz-00uanf": {
-      "lastAttempt": 1798225018,
+      "lastAttempt": 1798229494,
       "status": null,
       "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
       "code": null,
@@ -7330,7 +7330,7 @@
       ]
     },
     "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5060-windforce-oc-8gb-gddr7-dlss4-gv-n5060wf2oc-8gd": {
-      "lastAttempt": 1798225020,
+      "lastAttempt": 1798229495,
       "status": null,
       "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
       "code": null,
@@ -12206,7 +12206,7 @@
       "offers": []
     },
     "https://proline.pl/dysk-samsung-ssd-990-pro-mz-v9p1t0bw-1tb-m-2-pcie-nvme-gen4-p8116067": {
-      "lastAttempt": 1798225007,
+      "lastAttempt": 1798229490,
       "status": null,
       "error": "Produkt niedostępny",
       "code": "UNAVAILABLE",
@@ -12285,18 +12285,29 @@
       ]
     },
     "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/karty-graficzne/karta-graficzna-asrock-radeon-rx-9700-xt-challenger-16gb": {
-      "lastAttempt": 1798207002,
+      "lastAttempt": 1798229484,
       "status": 403,
       "error": "HTTP 403",
       "code": null,
       "offers": []
     },
     "https://www.euro.com.pl/karty-graficzne/asrock-karta-graf-asrock-rx9070xt-challenger-16.bhtml": {
-      "lastAttempt": 1798207003,
-      "status": 403,
-      "error": "HTTP 403",
-      "code": null,
-      "offers": []
+      "lastAttempt": 1798229486,
+      "status": 200,
+      "error": null,
+      "offers": [
+        {
+          "shop": "RTV EURO AGD",
+          "price": 6099,
+          "url": "https://www.euro.com.pl/karty-graficzne/asrock-karta-graf-asrock-rx9070xt-challenger-16.bhtml",
+          "sourceAt": 1798229486,
+          "observedAt": 1798229486,
+          "gtin": "4710483942761",
+          "via": "direct",
+          "sourceUrl": "https://www.euro.com.pl/karty-graficzne/asrock-karta-graf-asrock-rx9070xt-challenger-16.bhtml",
+          "checkedAt": 1798229486
+        }
+      ]
     },
     "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-dlss4-gv-n506teagleoc-ice-16gd-14848068/?sprzedawca=m": {
       "lastAttempt": 1798217792,
@@ -12425,7 +12436,7 @@
       ]
     },
     "https://foxkomputer.pl/Samsung-Dysk-SSD-Samsung-990-PRO-PCle-4-0-NVMe-M-2-1TB-p158235": {
-      "lastAttempt": 1798225009,
+      "lastAttempt": 1798229492,
       "status": null,
       "error": "Produkt niedostępny",
       "code": "UNAVAILABLE",
@@ -73059,12 +73070,12 @@
     ]
   },
   "run": {
-    "at": 1798228608,
-    "attempted": 8,
-    "success": 8,
-    "status": "ok"
+    "at": 1798229497,
+    "attempted": 7,
+    "success": 1,
+    "status": "partial"
   },
-  "lastSuccess": 1798228607,
+  "lastSuccess": 1798229486,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",

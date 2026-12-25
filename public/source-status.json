@@ -1,60 +1,48 @@
 {
-  "generated": 1798228608,
-  "lastSuccess": "25.12.2026, 20:56",
+  "generated": 1798229497,
+  "lastSuccess": "25.12.2026, 21:11",
   "run": {
-    "at": 1798228608,
-    "attempted": 8,
-    "success": 8,
-    "status": "ok"
+    "at": 1798229497,
+    "attempted": 7,
+    "success": 1,
+    "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "m_gpuamd_1",
+      "shop": "Media Expert",
+      "error": "HTTP 403"
     },
     {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
+      "model": "m_gpuamd_1",
+      "shop": "RTV EURO AGD",
       "status": 200,
       "offers": 1
     },
     {
       "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "Komputronik",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "Proline",
+      "error": "Produkt niedostępny"
     },
     {
-      "model": "pc_cooler",
+      "model": "pc_ssd",
       "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
+      "error": "Produkt niedostępny"
     },
     {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
+      "model": "m_gpuamd_12",
+      "shop": "CenyPC",
+      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
     },
     {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "m_gpunv_6",
+      "shop": "CenyPC",
+      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
     }
   ],
   "models": {
@@ -279,12 +267,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798207002
-        },
-        {
-          "shop": "RTV EURO AGD",
-          "error": "HTTP 403",
-          "lastAttempt": 1798207003
+          "lastAttempt": 1798229484
         }
       ]
     },
@@ -407,7 +390,7 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1798207011
+          "lastAttempt": 1798229487
         },
         {
           "shop": "x-kom",
@@ -556,12 +539,12 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798225007
+          "lastAttempt": 1798229490
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798225009
+          "lastAttempt": 1798229492
         },
         {
           "shop": "Media Expert",
@@ -1152,17 +1135,12 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798207002
-        },
-        {
-          "shop": "RTV EURO AGD",
-          "error": "HTTP 403",
-          "lastAttempt": 1798207003
+          "lastAttempt": 1798229484
         },
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1798207011
+          "lastAttempt": 1798229487
         },
         {
           "shop": "x-kom",
@@ -1182,12 +1160,12 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798225007
+          "lastAttempt": 1798229490
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798225009
+          "lastAttempt": 1798229492
         },
         {
           "shop": "Media Expert",
@@ -4610,17 +4588,12 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798207002
-        },
-        {
-          "shop": "RTV EURO AGD",
-          "error": "HTTP 403",
-          "lastAttempt": 1798207003
+          "lastAttempt": 1798229484
         },
         {
           "shop": "CenyPC",
           "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-          "lastAttempt": 1798225018
+          "lastAttempt": 1798229494
         }
       ]
     },
@@ -5416,7 +5389,7 @@
         {
           "shop": "CenyPC",
           "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-          "lastAttempt": 1798225020
+          "lastAttempt": 1798229495
         }
       ]
     },
