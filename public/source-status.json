@@ -1,18 +1,28 @@
 {
-  "generated": 1798243008,
-  "lastSuccess": "26.12.2026, 00:56",
+  "generated": 1798243897,
+  "lastSuccess": "26.12.2026, 01:11",
   "run": {
-    "at": 1798243008,
-    "attempted": 8,
-    "success": 8,
-    "status": "ok"
+    "at": 1798243897,
+    "attempted": 6,
+    "success": 2,
+    "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
+      "model": "m_gpuamd_1",
+      "shop": "RTV EURO AGD",
       "status": 200,
       "offers": 1
+    },
+    {
+      "model": "pc_cpu",
+      "shop": "x-kom",
+      "error": "HTTP 403"
+    },
+    {
+      "model": "pc_gpu",
+      "shop": "x-kom",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_gpu",
@@ -22,39 +32,13 @@
     },
     {
       "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "x-kom",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "x-kom",
+      "error": "HTTP 403"
     }
   ],
   "models": {
@@ -186,7 +170,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798222286
+          "lastAttempt": 1798243890
         }
       ]
     },
@@ -253,12 +237,12 @@
           "shop": "Morele.net",
           "price": 5095.66,
           "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "sourceAt": 1798242993,
-          "observedAt": 1798242993,
+          "sourceAt": 1798243894,
+          "observedAt": 1798243894,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "checkedAt": 1798242993,
+          "checkedAt": 1798243894,
           "group": "morelenet"
         },
         {
@@ -306,7 +290,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798222287
+          "lastAttempt": 1798243891
         },
         {
           "shop": "Komputronik",
@@ -456,7 +440,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798222288
+          "lastAttempt": 1798243895
         }
       ]
     },
@@ -488,7 +472,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798222289
+          "lastAttempt": 1798243896
         }
       ]
     },
@@ -909,12 +893,12 @@
           "shop": "Morele.net",
           "price": 5095.66,
           "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "sourceAt": 1798242993,
-          "observedAt": 1798242993,
+          "sourceAt": 1798243894,
+          "observedAt": 1798243894,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "checkedAt": 1798242993,
+          "checkedAt": 1798243894,
           "group": "morelenet"
         },
         {
@@ -1199,12 +1183,12 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798222286
+          "lastAttempt": 1798243890
         },
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798222287
+          "lastAttempt": 1798243891
         },
         {
           "shop": "Komputronik",
@@ -1224,12 +1208,12 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798222288
+          "lastAttempt": 1798243895
         },
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798222289
+          "lastAttempt": 1798243896
         },
         {
           "shop": "Komputronik",
