@@ -1,17 +1,30 @@
 {
-  "generated": 1798316813,
-  "lastSuccess": "26.12.2026, 21:26",
+  "generated": 1798317700,
+  "lastSuccess": "26.12.2026, 21:41",
   "run": {
-    "at": 1798316813,
-    "attempted": 11,
-    "success": 9,
-    "status": "partial"
+    "at": 1798317700,
+    "attempted": 6,
+    "success": 6,
+    "status": "ok"
   },
   "checks": [
     {
+      "model": "m_gpuamd_0",
+      "shop": "FoxKomputer",
+      "status": 200,
+      "offers": 1
+    },
+    {
       "model": "m_gpuamd_1",
-      "shop": "Media Expert",
-      "error": "HTTP 403"
+      "shop": "FoxKomputer",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "m_gpuamd_1",
+      "shop": "RTV EURO AGD",
+      "status": 200,
+      "offers": 1
     },
     {
       "model": "pc_cpu",
@@ -27,47 +40,6 @@
     },
     {
       "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Komputronik",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_ram",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
       "shop": "Morele.net",
       "status": 200,
       "offers": 1
@@ -139,12 +111,12 @@
           "shop": "Morele.net",
           "price": 1319.85,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "sourceAt": 1798316792,
-          "observedAt": 1798316792,
+          "sourceAt": 1798317694,
+          "observedAt": 1798317694,
           "gtin": "4251538815963",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "checkedAt": 1798316792,
+          "checkedAt": 1798317694,
           "group": "morelenet"
         },
         {
@@ -247,12 +219,12 @@
           "shop": "FoxKomputer",
           "price": 5899.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "sourceAt": 1798302391,
-          "observedAt": 1798302391,
+          "sourceAt": 1798317690,
+          "observedAt": 1798317690,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "checkedAt": 1798302391,
+          "checkedAt": 1798317690,
           "group": "foxkomputer"
         },
         {
@@ -269,12 +241,12 @@
           "shop": "Morele.net",
           "price": 5095.66,
           "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "sourceAt": 1798316794,
-          "observedAt": 1798316794,
+          "sourceAt": 1798317697,
+          "observedAt": 1798317697,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "checkedAt": 1798316794,
+          "checkedAt": 1798317697,
           "group": "morelenet"
         },
         {
@@ -402,12 +374,12 @@
           "shop": "Morele.net",
           "price": 2379,
           "url": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "sourceAt": 1798316796,
-          "observedAt": 1798316796,
+          "sourceAt": 1798317699,
+          "observedAt": 1798317699,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "checkedAt": 1798316796,
+          "checkedAt": 1798317699,
           "group": "morelenet"
         },
         {
@@ -831,12 +803,12 @@
           "shop": "Morele.net",
           "price": 1319.85,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "sourceAt": 1798316792,
-          "observedAt": 1798316792,
+          "sourceAt": 1798317694,
+          "observedAt": 1798317694,
           "gtin": "4251538815963",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "checkedAt": 1798316792,
+          "checkedAt": 1798317694,
           "group": "morelenet"
         },
         {
@@ -903,12 +875,12 @@
           "shop": "FoxKomputer",
           "price": 5899.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "sourceAt": 1798302391,
-          "observedAt": 1798302391,
+          "sourceAt": 1798317690,
+          "observedAt": 1798317690,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "checkedAt": 1798302391,
+          "checkedAt": 1798317690,
           "group": "foxkomputer"
         },
         {
@@ -925,12 +897,12 @@
           "shop": "Morele.net",
           "price": 5095.66,
           "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "sourceAt": 1798316794,
-          "observedAt": 1798316794,
+          "sourceAt": 1798317697,
+          "observedAt": 1798317697,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/?sprzedawca=m",
-          "checkedAt": 1798316794,
+          "checkedAt": 1798317697,
           "group": "morelenet"
         },
         {
@@ -1009,12 +981,12 @@
           "shop": "Morele.net",
           "price": 2379,
           "url": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "sourceAt": 1798316796,
-          "observedAt": 1798316796,
+          "sourceAt": 1798317699,
+          "observedAt": 1798317699,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "checkedAt": 1798316796,
+          "checkedAt": 1798317699,
           "group": "morelenet"
         },
         {
@@ -3888,12 +3860,12 @@
           "shop": "FoxKomputer",
           "price": 2099.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812",
-          "sourceAt": 1798302390,
-          "observedAt": 1798302390,
+          "sourceAt": 1798317688,
+          "observedAt": 1798317688,
           "gtin": "4719331313425",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812",
-          "checkedAt": 1798302390,
+          "checkedAt": 1798317688,
           "group": "foxkomputer"
         },
         {
@@ -3980,12 +3952,12 @@
           "shop": "FoxKomputer",
           "price": 5899.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "sourceAt": 1798302391,
-          "observedAt": 1798302391,
+          "sourceAt": 1798317690,
+          "observedAt": 1798317690,
           "gtin": "4710483942761",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322",
-          "checkedAt": 1798302391,
+          "checkedAt": 1798317690,
           "group": "foxkomputer"
         },
         {
