@@ -1,60 +1,22 @@
 {
-  "generated": 1798343821,
+  "generated": 1798344688,
   "lastSuccess": "27.12.2026, 04:56",
   "run": {
-    "at": 1798343821,
-    "attempted": 8,
-    "success": 8,
-    "status": "ok"
+    "at": 1798344688,
+    "attempted": 2,
+    "success": 0,
+    "status": "error"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
+      "model": "pc_case",
+      "shop": "Media Expert",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "Media Expert",
+      "error": "HTTP 403"
     }
   ],
   "models": {
@@ -701,7 +663,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798322278
+          "lastAttempt": 1798344687
         }
       ]
     },
@@ -732,7 +694,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798322270
+          "lastAttempt": 1798344686
         }
       ]
     },
@@ -1257,12 +1219,12 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798322278
+          "lastAttempt": 1798344687
         },
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798322270
+          "lastAttempt": 1798344686
         }
       ]
     },
