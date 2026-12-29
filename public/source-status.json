@@ -1,59 +1,32 @@
 {
-  "generated": 1798585010,
+  "generated": 1798585894,
   "lastSuccess": "29.12.2026, 23:56",
   "run": {
-    "at": 1798585010,
-    "attempted": 8,
-    "success": 7,
-    "status": "partial"
+    "at": 1798585894,
+    "attempted": 4,
+    "success": 0,
+    "status": "error"
   },
   "checks": [
     {
-      "model": "m_gpuamd_1",
+      "model": "pc_ssd",
+      "shop": "Proline",
+      "error": "Produkt niedostępny"
+    },
+    {
+      "model": "pc_ssd",
       "shop": "FoxKomputer",
       "error": "Produkt niedostępny"
     },
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
       "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "RTV EURO AGD",
+      "error": "Produkt niedostępny"
     },
     {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "m_ram4_8",
+      "shop": "CenyPC",
+      "error": "Brak daty obserwacji cen"
     }
   ],
   "models": {
@@ -543,12 +516,12 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798581457
+          "lastAttempt": 1798585887
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798581459
+          "lastAttempt": 1798585889
         },
         {
           "shop": "Media Expert",
@@ -558,7 +531,7 @@
         {
           "shop": "RTV EURO AGD",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798581461
+          "lastAttempt": 1798585891
         }
       ]
     },
@@ -1134,12 +1107,12 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798581457
+          "lastAttempt": 1798585887
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798581459
+          "lastAttempt": 1798585889
         },
         {
           "shop": "Media Expert",
@@ -1149,7 +1122,7 @@
         {
           "shop": "RTV EURO AGD",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798581461
+          "lastAttempt": 1798585891
         },
         {
           "shop": "FoxKomputer",
@@ -2254,7 +2227,7 @@
         {
           "shop": "CenyPC",
           "error": "Brak daty obserwacji cen",
-          "lastAttempt": 1798581477
+          "lastAttempt": 1798585893
         }
       ]
     },
