@@ -1,66 +1,13 @@
 {
-  "generated": 1798550825,
+  "generated": 1798551682,
   "lastSuccess": "29.12.2026, 14:27",
   "run": {
-    "at": 1798550825,
-    "attempted": 9,
-    "success": 7,
-    "status": "partial"
+    "at": 1798551682,
+    "attempted": 0,
+    "success": 0,
+    "status": "cached"
   },
-  "checks": [
-    {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "RTV EURO AGD",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_gpunv_6",
-      "shop": "CenyPC",
-      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
-    }
-  ],
+  "checks": [],
   "models": {
     "my_cpu": {
       "valid": true,
