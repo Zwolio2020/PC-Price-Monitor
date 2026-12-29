@@ -1,59 +1,27 @@
 {
-  "generated": 1798554408,
+  "generated": 1798555291,
   "lastSuccess": "29.12.2026, 15:26",
   "run": {
-    "at": 1798554408,
-    "attempted": 8,
-    "success": 7,
-    "status": "partial"
+    "at": 1798555291,
+    "attempted": 3,
+    "success": 0,
+    "status": "error"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
       "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "Komputronik",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "Komputronik",
+      "error": "HTTP 403"
     },
     {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "error": "Produkt niedostępny"
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "m_gpunv_6",
+      "shop": "CenyPC",
+      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
     }
   ],
   "models": {
@@ -285,7 +253,7 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1798532807
+          "lastAttempt": 1798555286
         },
         {
           "shop": "Media Expert",
@@ -580,7 +548,7 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1798532821
+          "lastAttempt": 1798555288
         },
         {
           "shop": "Proline",
@@ -1178,7 +1146,7 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1798532807
+          "lastAttempt": 1798555286
         },
         {
           "shop": "Media Expert",
@@ -1203,7 +1171,7 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1798532821
+          "lastAttempt": 1798555288
         },
         {
           "shop": "Proline",
@@ -5380,7 +5348,7 @@
         {
           "shop": "CenyPC",
           "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-          "lastAttempt": 1798550824
+          "lastAttempt": 1798555290
         }
       ]
     },
