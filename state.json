@@ -12274,11 +12274,22 @@
       "offers": []
     },
     "https://www.euro.com.pl/karty-graficzne/asrock-karta-graf-asrock-rx9070xt-challenger-16.bhtml": {
-      "lastAttempt": 1798505804,
-      "status": 403,
-      "error": "HTTP 403",
-      "code": null,
-      "offers": []
+      "lastAttempt": 1798528285,
+      "status": 200,
+      "error": null,
+      "offers": [
+        {
+          "shop": "RTV EURO AGD",
+          "price": 6099,
+          "url": "https://www.euro.com.pl/karty-graficzne/asrock-karta-graf-asrock-rx9070xt-challenger-16.bhtml",
+          "sourceAt": 1798528285,
+          "observedAt": 1798528285,
+          "gtin": "4710483942761",
+          "via": "direct",
+          "sourceUrl": "https://www.euro.com.pl/karty-graficzne/asrock-karta-graf-asrock-rx9070xt-challenger-16.bhtml",
+          "checkedAt": 1798528285
+        }
+      ]
     },
     "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-dlss4-gv-n506teagleoc-ice-16gd-14848068/?sprzedawca=m": {
       "lastAttempt": 1798518393,
@@ -82040,12 +82051,12 @@
     ]
   },
   "run": {
-    "at": 1798527421,
-    "attempted": 13,
-    "success": 11,
-    "status": "partial"
+    "at": 1798528286,
+    "attempted": 1,
+    "success": 1,
+    "status": "ok"
   },
-  "lastSuccess": 1798527419,
+  "lastSuccess": 1798528285,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",
