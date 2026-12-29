@@ -1,47 +1,29 @@
 {
-  "generated": 1798545404,
-  "lastSuccess": "29.12.2026, 12:56",
+  "generated": 1798546290,
+  "lastSuccess": "29.12.2026, 13:11",
   "run": {
-    "at": 1798545404,
-    "attempted": 6,
-    "success": 5,
+    "at": 1798546290,
+    "attempted": 3,
+    "success": 2,
     "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
+      "model": "pc_cooler",
+      "shop": "FoxKomputer",
+      "error": "Produkt niedostępny"
+    },
+    {
+      "model": "pc_psu",
+      "shop": "CTI Store",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_gpu",
+      "model": "pc_psu",
       "shop": "Morele.net",
       "status": 200,
       "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Media Expert",
-      "error": "HTTP 403"
     }
   ],
   "models": {
@@ -581,30 +563,19 @@
       ]
     },
     "my_cooler": {
-      "valid": true,
-      "price": 219.99,
-      "groups": [
-        "foxkomputer"
-      ],
-      "shops": [
-        "FoxKomputer"
-      ],
-      "sourceAt": 1798544507,
-      "selected": [
+      "valid": false,
+      "price": null,
+      "groups": [],
+      "shops": [],
+      "sourceAt": null,
+      "selected": [],
+      "errors": [
         {
           "shop": "FoxKomputer",
-          "price": 219.99,
-          "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1798544507,
-          "observedAt": 1798544507,
-          "gtin": "0814256018258",
-          "via": "direct",
-          "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1798544507,
-          "group": "foxkomputer"
+          "error": "Produkt niedostępny",
+          "lastAttempt": 1798546285
         }
-      ],
-      "errors": []
+      ]
     },
     "my_psu": {
       "valid": true,
@@ -625,25 +596,25 @@
           "shop": "CTI Store",
           "price": 399.77,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1798544509,
-          "observedAt": 1798544509,
+          "sourceAt": 1798546287,
+          "observedAt": 1798546287,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1798544509,
+          "checkedAt": 1798546287,
           "group": "ctistore"
         },
         {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1798544511,
-          "observedAt": 1798544511,
+          "sourceAt": 1798546289,
+          "observedAt": 1798546289,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1798544511,
+          "checkedAt": 1798546289,
           "group": "morelenet"
         },
         {
@@ -1086,40 +1057,28 @@
           "group": "XKOM"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 219.99,
-          "url": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "sourceAt": 1798544507,
-          "observedAt": 1798544507,
-          "gtin": "0814256018258",
-          "via": "direct",
-          "sourceUrl": "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259",
-          "checkedAt": 1798544507,
-          "group": "foxkomputer"
-        },
-        {
           "shop": "CTI Store",
           "price": 399.77,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1798544509,
-          "observedAt": 1798544509,
+          "sourceAt": 1798546287,
+          "observedAt": 1798546287,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1798544509,
+          "checkedAt": 1798546287,
           "group": "ctistore"
         },
         {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1798544511,
-          "observedAt": 1798544511,
+          "sourceAt": 1798546289,
+          "observedAt": 1798546289,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1798544511,
+          "checkedAt": 1798546289,
           "group": "morelenet"
         },
         {
@@ -1213,6 +1172,11 @@
           "shop": "RTV EURO AGD",
           "error": "Produkt niedostępny",
           "lastAttempt": 1798542707
+        },
+        {
+          "shop": "FoxKomputer",
+          "error": "Produkt niedostępny",
+          "lastAttempt": 1798546285
         },
         {
           "shop": "Media Expert",
