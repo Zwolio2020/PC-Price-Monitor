@@ -1,59 +1,39 @@
 {
-  "generated": 1798648005,
-  "lastSuccess": "30.12.2026, 17:26",
+  "generated": 1798648896,
+  "lastSuccess": "30.12.2026, 17:41",
   "run": {
-    "at": 1798648005,
-    "attempted": 8,
-    "success": 7,
+    "at": 1798648896,
+    "attempted": 5,
+    "success": 2,
     "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "m_gpuamd_1",
+      "shop": "FoxKomputer",
+      "error": "Produkt niedostępny"
     },
     {
       "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Komputronik",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
+      "shop": "FoxKomputer",
       "status": 200,
       "offers": 1
     },
     {
       "model": "pc_ssd",
-      "shop": "Morele.net",
+      "shop": "Proline",
+      "error": "Produkt niedostępny"
+    },
+    {
+      "model": "pc_ssd",
+      "shop": "FoxKomputer",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "m_ram4_8",
+      "shop": "CenyPC",
+      "error": "Brak daty obserwacji cen"
     }
   ],
   "models": {
@@ -250,7 +230,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798644390
+          "lastAttempt": 1798648886
         },
         {
           "shop": "Media Expert",
@@ -303,12 +283,12 @@
           "shop": "FoxKomputer",
           "price": 2399.99,
           "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "sourceAt": 1798634486,
-          "observedAt": 1798634486,
+          "sourceAt": 1798648887,
+          "observedAt": 1798648887,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "checkedAt": 1798634486,
+          "checkedAt": 1798648887,
           "group": "foxkomputer"
         },
         {
@@ -433,8 +413,9 @@
     },
     "my_ssd": {
       "valid": true,
-      "price": 1159.35,
+      "price": 1171.56,
       "groups": [
+        "foxkomputer",
         "komputronik",
         "mediamarkt",
         "morelenet",
@@ -447,6 +428,7 @@
         "Komputronik",
         "Media Expert",
         "MediaMarkt",
+        "FoxKomputer",
         "Morele.net",
         "al.to",
         "Vobis",
@@ -456,6 +438,18 @@
       ],
       "sourceAt": 1798559280,
       "selected": [
+        {
+          "shop": "FoxKomputer",
+          "price": 1257,
+          "url": "https://foxkomputer.pl/Samsung-Dysk-SSD-Samsung-990-PRO-PCle-4-0-NVMe-M-2-1TB-p158235",
+          "sourceAt": 1798648893,
+          "observedAt": 1798648893,
+          "gtin": "8806094215021",
+          "via": "direct",
+          "sourceUrl": "https://foxkomputer.pl/Samsung-Dysk-SSD-Samsung-990-PRO-PCle-4-0-NVMe-M-2-1TB-p158235",
+          "checkedAt": 1798648893,
+          "group": "foxkomputer"
+        },
         {
           "shop": "Komputronik",
           "price": 1039,
@@ -538,12 +532,7 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798644403
-        },
-        {
-          "shop": "FoxKomputer",
-          "error": "Produkt niedostępny",
-          "lastAttempt": 1798644405
+          "lastAttempt": 1798648890
         },
         {
           "shop": "Media Expert",
@@ -853,12 +842,12 @@
           "shop": "FoxKomputer",
           "price": 2399.99,
           "url": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "sourceAt": 1798634486,
-          "observedAt": 1798634486,
+          "sourceAt": 1798648887,
+          "observedAt": 1798648887,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/GOODRAM-Pamiec-DDR5-IRDM-32GB-216GB-6400-CL32-czarna-p106143",
-          "checkedAt": 1798634486,
+          "checkedAt": 1798648887,
           "group": "foxkomputer"
         },
         {
@@ -946,6 +935,18 @@
           "sourceUrl": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
           "checkedAt": 1798647997,
           "group": "morelenet"
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 1257,
+          "url": "https://foxkomputer.pl/Samsung-Dysk-SSD-Samsung-990-PRO-PCle-4-0-NVMe-M-2-1TB-p158235",
+          "sourceAt": 1798648893,
+          "observedAt": 1798648893,
+          "gtin": "8806094215021",
+          "via": "direct",
+          "sourceUrl": "https://foxkomputer.pl/Samsung-Dysk-SSD-Samsung-990-PRO-PCle-4-0-NVMe-M-2-1TB-p158235",
+          "checkedAt": 1798648893,
+          "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
@@ -1094,7 +1095,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798644390
+          "lastAttempt": 1798648886
         },
         {
           "shop": "Media Expert",
@@ -1124,12 +1125,7 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798644403
-        },
-        {
-          "shop": "FoxKomputer",
-          "error": "Produkt niedostępny",
-          "lastAttempt": 1798644405
+          "lastAttempt": 1798648890
         },
         {
           "shop": "Media Expert",
@@ -2244,7 +2240,7 @@
         {
           "shop": "CenyPC",
           "error": "Brak daty obserwacji cen",
-          "lastAttempt": 1798644411
+          "lastAttempt": 1798648895
         }
       ]
     },
@@ -4344,7 +4340,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798644390
+          "lastAttempt": 1798648886
         },
         {
           "shop": "Media Expert",
