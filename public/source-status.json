@@ -1,69 +1,23 @@
 {
-  "generated": 1798646210,
-  "lastSuccess": "30.12.2026, 16:56",
+  "generated": 1798647087,
+  "lastSuccess": "30.12.2026, 17:11",
   "run": {
-    "at": 1798646210,
-    "attempted": 10,
-    "success": 7,
+    "at": 1798647087,
+    "attempted": 2,
+    "success": 1,
     "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
+      "model": "m_gpuamd_0",
       "shop": "FoxKomputer",
-      "error": "Produkt niedostępny"
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_gpuamd_12",
-      "shop": "CenyPC",
-      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
-    },
-    {
-      "model": "m_gpunv_6",
-      "shop": "CenyPC",
-      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
+      "model": "m_gpuamd_1",
+      "shop": "Media Expert",
+      "error": "HTTP 403"
     }
   ],
   "models": {
@@ -265,7 +219,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798625483
+          "lastAttempt": 1798647086
         }
       ]
     },
@@ -1109,7 +1063,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798625483
+          "lastAttempt": 1798647086
         },
         {
           "shop": "Komputronik",
@@ -3559,14 +3513,14 @@
         },
         {
           "shop": "FoxKomputer",
-          "price": 2099.99,
+          "price": 2199.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812",
-          "sourceAt": 1798631801,
-          "observedAt": 1798631801,
+          "sourceAt": 1798647085,
+          "observedAt": 1798647085,
           "gtin": "4719331313425",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812",
-          "checkedAt": 1798631801,
+          "checkedAt": 1798647085,
           "group": "foxkomputer"
         },
         {
@@ -4359,7 +4313,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798625483
+          "lastAttempt": 1798647086
         },
         {
           "shop": "CenyPC",
