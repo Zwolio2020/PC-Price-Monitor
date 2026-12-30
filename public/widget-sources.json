@@ -1,5 +1,5 @@
 {
-  "generated": 1798635405,
+  "generated": 1798636296,
   "models": {
     "my_cpu": {
       "valid": false,
@@ -372,12 +372,12 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798631815
+          "lastAttempt": 1798636289
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798631817
+          "lastAttempt": 1798636291
         },
         {
           "shop": "Media Expert",
@@ -415,15 +415,30 @@
       "token": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     },
     "my_psu": {
-      "valid": false,
-      "price": null,
+      "valid": true,
+      "price": 383.47,
       "groups": [
+        "ctistore",
         "morelenet"
       ],
       "shops": [
-        "Morele.net"
+        "Morele.net",
+        "CTI Store"
       ],
       "selected": [
+        {
+          "shop": "CTI Store",
+          "price": 401.26,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1798636293,
+          "observedAt": 1798636293,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1798636293,
+          "group": "ctistore"
+        },
         {
           "shop": "Morele.net",
           "price": 365.68,
@@ -448,14 +463,21 @@
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
           "checkedAt": 1798635404
+        },
+        {
+          "shop": "CTI Store",
+          "price": 401.26,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1798636293,
+          "observedAt": 1798636293,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1798636293
         }
       ],
       "errors": [
-        {
-          "shop": "CTI Store",
-          "error": "fetch failed",
-          "lastAttempt": 1798631830
-        },
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
@@ -464,8 +486,8 @@
       ],
       "sourceAt": 1798635404,
       "name": "Zasilacz MSI MAG A850GN PCIE5",
-      "basis": "edbfef844a15eeec8f0189f68d350d91ea0e0436598ae43e57653f2b9d3eb971",
-      "token": "c25c852a8065e2e3184633770cdf2bb620d7bd0ad67df7ecbd9f141203167b4e"
+      "basis": "dc687f3716ea804247b63030ecef480b3adce4c292c4e309ad75d8e23e6b66f4",
+      "token": "0202a97e10bc68042f984c45bc51c32de790acbdc4e7a70e78f5528d9ba3666b"
     },
     "my_case": {
       "valid": true,
@@ -554,6 +576,7 @@
         "EURO",
         "foxkomputer",
         "proline",
+        "ctistore",
         "TERG"
       ],
       "shops": [
@@ -564,6 +587,7 @@
         "RTV EURO AGD",
         "Proline",
         "FoxKomputer",
+        "CTI Store",
         "Media Expert"
       ],
       "selected": [
@@ -672,6 +696,19 @@
           "group": "morelenet"
         },
         {
+          "shop": "CTI Store",
+          "price": 401.26,
+          "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "sourceAt": 1798636293,
+          "observedAt": 1798636293,
+          "observationKind": "odczyt strony sklepu",
+          "gtin": "4711377244275",
+          "via": "direct",
+          "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
+          "checkedAt": 1798636293,
+          "group": "ctistore"
+        },
+        {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
@@ -753,12 +790,12 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798631815
+          "lastAttempt": 1798636289
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798631817
+          "lastAttempt": 1798636291
         },
         {
           "shop": "Media Expert",
@@ -776,11 +813,6 @@
           "lastAttempt": 1798634487
         },
         {
-          "shop": "CTI Store",
-          "error": "fetch failed",
-          "lastAttempt": 1798631830
-        },
-        {
           "shop": "Media Expert",
           "error": "HTTP 403",
           "lastAttempt": 1798631834
@@ -792,8 +824,8 @@
         }
       ],
       "sourceAt": null,
-      "basis": "7dbdba349ec3d24b1a750f12918a44c7b65c2e5ae8b6993e76571a856fdafc99",
-      "token": "bb37ec8c32cc8a876d6334a8d070f500e236c54d0c576b98cc49c41c478f5d16"
+      "basis": "10f3d1300e32ca53647dda173f78db31de99bb7730a3a3d640e3e8c413ad3f71",
+      "token": "9e28b92f32809ea00beb78f99f0cf66331bc37428c9f7ddc9d006ccfce24838c"
     },
     "market_ram4": {
       "valid": false,
@@ -1207,7 +1239,7 @@
         {
           "shop": "CenyPC",
           "error": "Brak daty obserwacji cen",
-          "lastAttempt": 1798631836
+          "lastAttempt": 1798636295
         }
       ],
       "sourceAt": null,
