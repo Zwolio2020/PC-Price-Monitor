@@ -1,64 +1,22 @@
 {
-  "generated": 1798739803,
+  "generated": 1798740688,
   "lastSuccess": "31.12.2026, 18:56",
   "run": {
-    "at": 1798739803,
-    "attempted": 9,
-    "success": 7,
-    "status": "partial"
+    "at": 1798740688,
+    "attempted": 2,
+    "success": 0,
+    "status": "error"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
       "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
+      "shop": "Proline",
       "error": "Produkt niedostępny"
     },
     {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_gpuamd_12",
+      "model": "m_ram4_8",
       "shop": "CenyPC",
-      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
+      "error": "Brak daty obserwacji cen"
     }
   ],
   "models": {
@@ -594,7 +552,7 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798736203
+          "lastAttempt": 1798740686
         },
         {
           "shop": "Media Expert",
@@ -1222,7 +1180,7 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798736203
+          "lastAttempt": 1798740686
         },
         {
           "shop": "Media Expert",
@@ -2352,7 +2310,7 @@
         {
           "shop": "CenyPC",
           "error": "Brak daty obserwacji cen",
-          "lastAttempt": 1798736210
+          "lastAttempt": 1798740687
         }
       ]
     },
