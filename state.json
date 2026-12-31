@@ -4035,7 +4035,7 @@
       "offers": []
     },
     "https://cenypc.pl/zasilacze/msi-mag-a850gn-pcie5-850w-mag-a850gn-pcie5": {
-      "lastAttempt": 1798664226,
+      "lastAttempt": 1798751481,
       "status": 200,
       "error": null,
       "offers": [
@@ -4043,19 +4043,28 @@
           "shop": "Media Expert",
           "price": 365.68,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/zasilacze/zasilacz-msi-mag-a850gn-pcie5-850w-80-plus-gold",
-          "sourceAt": 1798643520,
+          "sourceAt": 1798729740,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/zasilacze/msi-mag-a850gn-pcie5-850w-mag-a850gn-pcie5",
-          "checkedAt": 1798664226
+          "checkedAt": 1798751481
         },
         {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1798643520,
+          "sourceAt": 1798729740,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/zasilacze/msi-mag-a850gn-pcie5-850w-mag-a850gn-pcie5",
-          "checkedAt": 1798664226
+          "checkedAt": 1798751481
+        },
+        {
+          "shop": "FoxKomputer",
+          "price": 406,
+          "url": "https://foxkomputer.pl/MSI-Zasilacz-MSI-MAG-A850GN-PCIE5-850W-p162126",
+          "sourceAt": 1798729740,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/zasilacze/msi-mag-a850gn-pcie5-850w-mag-a850gn-pcie5",
+          "checkedAt": 1798751481
         }
       ]
     },
@@ -11878,7 +11887,7 @@
       ]
     },
     "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812": {
-      "lastAttempt": 1798736187,
+      "lastAttempt": 1798751479,
       "status": 200,
       "error": null,
       "offers": [
@@ -11886,12 +11895,12 @@
           "shop": "FoxKomputer",
           "price": 2199.99,
           "url": "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812",
-          "sourceAt": 1798736187,
-          "observedAt": 1798736187,
+          "sourceAt": 1798751479,
+          "observedAt": 1798751479,
           "gtin": "4719331313425",
           "via": "direct",
           "sourceUrl": "https://foxkomputer.pl/Karta-graficzna-Gigabyte-Radeon-RX-7600-Gaming-OC-8GB-GDDR6-GV-R76GAMING-OC-8GD-p159812",
-          "checkedAt": 1798736187
+          "checkedAt": 1798751479
         }
       ]
     },
@@ -61466,6 +61475,13 @@
         "basis": "703b5427800cf47ffe5f1310ffaff0f6c5e14bdc1e48c18923dcd8f992fdbbe4",
         "token": "0e45be98d13763f894d377c8e4d78db82636699ff61be06726c8abc45353dd6d",
         "observedMin": 1798643520
+      },
+      {
+        "t": 1798751483,
+        "v": 384.66,
+        "basis": "601593755713ff58c0dbe03633260c74907d214ca7f56eba9db436e3fd43dd20",
+        "token": "7d96b531b38ac5b28c19990a2193af7b5cc7935239156ed8cf33f63db4c2d8ed",
+        "observedMin": 1798729740
       }
     ],
     "my_case": [
@@ -87546,12 +87562,12 @@
     ]
   },
   "run": {
-    "at": 1798750602,
-    "attempted": 9,
-    "success": 8,
-    "status": "partial"
+    "at": 1798751483,
+    "attempted": 2,
+    "success": 2,
+    "status": "ok"
   },
-  "lastSuccess": 1798750600,
+  "lastSuccess": 1798751481,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",
