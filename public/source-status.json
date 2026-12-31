@@ -1,101 +1,23 @@
 {
-  "generated": 1798709219,
-  "lastSuccess": "31.12.2026, 10:26",
+  "generated": 1798710091,
+  "lastSuccess": "31.12.2026, 10:41",
   "run": {
-    "at": 1798709219,
-    "attempted": 16,
-    "success": 9,
+    "at": 1798710091,
+    "attempted": 2,
+    "success": 1,
     "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cpu",
-      "shop": "x-kom",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "x-kom",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "x-kom",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_ram",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "x-kom",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "FoxKomputer",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "RTV EURO AGD",
-      "error": "Produkt niedostępny"
-    },
-    {
-      "model": "pc_cooler",
+      "model": "m_gpuamd_1",
       "shop": "FoxKomputer",
       "error": "Produkt niedostępny"
     },
     {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
+      "model": "pc_cpu",
       "shop": "Morele.net",
       "status": 200,
       "offers": 1
-    },
-    {
-      "model": "m_gpuamd_12",
-      "shop": "CenyPC",
-      "error": "Brak daty obserwacji cen"
     }
   ],
   "models": {
@@ -162,12 +84,12 @@
           "shop": "Morele.net",
           "price": 1370.99,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "sourceAt": 1798709188,
-          "observedAt": 1798709188,
+          "sourceAt": 1798710090,
+          "observedAt": 1798710090,
           "gtin": "4251538815963",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "checkedAt": 1798709188,
+          "checkedAt": 1798710090,
           "group": "morelenet"
         },
         {
@@ -329,7 +251,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798705590
+          "lastAttempt": 1798710087
         },
         {
           "shop": "Media Expert",
@@ -842,12 +764,12 @@
           "shop": "Morele.net",
           "price": 1370.99,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "sourceAt": 1798709188,
-          "observedAt": 1798709188,
+          "sourceAt": 1798710090,
+          "observedAt": 1798710090,
           "gtin": "4251538815963",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/procesor-amd-ryzen-7-7800x3d-4-2-ghz-96-mb-oem-100-000000910-12807924/?sprzedawca=m",
-          "checkedAt": 1798709188,
+          "checkedAt": 1798710090,
           "group": "morelenet"
         },
         {
@@ -1229,7 +1151,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798705590
+          "lastAttempt": 1798710087
         },
         {
           "shop": "Media Expert",
@@ -4449,7 +4371,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798705590
+          "lastAttempt": 1798710087
         },
         {
           "shop": "Media Expert",
