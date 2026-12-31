@@ -1,21 +1,59 @@
 {
-  "generated": 1798685793,
-  "lastSuccess": "31.12.2026, 03:56",
+  "generated": 1798686702,
+  "lastSuccess": "31.12.2026, 04:11",
   "run": {
-    "at": 1798685793,
-    "attempted": 2,
-    "success": 2,
-    "status": "ok"
+    "at": 1798686702,
+    "attempted": 9,
+    "success": 5,
+    "status": "partial"
   },
   "checks": [
     {
       "model": "pc_cpu",
+      "shop": "x-kom",
+      "error": "HTTP 403"
+    },
+    {
+      "model": "pc_gpu",
+      "shop": "x-kom",
+      "error": "HTTP 403"
+    },
+    {
+      "model": "pc_ram",
       "shop": "Morele.net",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_gpu",
+      "model": "pc_ram",
+      "shop": "x-kom",
+      "error": "HTTP 403"
+    },
+    {
+      "model": "pc_board",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_board",
+      "shop": "x-kom",
+      "error": "HTTP 403"
+    },
+    {
+      "model": "pc_ssd",
+      "shop": "Morele.net",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_psu",
+      "shop": "CTI Store",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_psu",
       "shop": "Morele.net",
       "status": 200,
       "offers": 1
@@ -148,7 +186,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798664206
+          "lastAttempt": 1798686686
         }
       ]
     },
@@ -242,7 +280,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798664208
+          "lastAttempt": 1798686687
         },
         {
           "shop": "Komputronik",
@@ -327,12 +365,12 @@
           "shop": "Morele.net",
           "price": 2379,
           "url": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "sourceAt": 1798684894,
-          "observedAt": 1798684894,
+          "sourceAt": 1798686689,
+          "observedAt": 1798686689,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "checkedAt": 1798684894,
+          "checkedAt": 1798686689,
           "group": "morelenet"
         },
         {
@@ -397,7 +435,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798664213
+          "lastAttempt": 1798686691
         }
       ]
     },
@@ -410,18 +448,18 @@
       "shops": [
         "Morele.net"
       ],
-      "sourceAt": 1798684896,
+      "sourceAt": 1798686693,
       "selected": [
         {
           "shop": "Morele.net",
           "price": 1043.3,
           "url": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "sourceAt": 1798684896,
-          "observedAt": 1798684896,
+          "sourceAt": 1798686693,
+          "observedAt": 1798686693,
           "gtin": "4711377290616",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "checkedAt": 1798684896,
+          "checkedAt": 1798686693,
           "group": "morelenet"
         }
       ],
@@ -429,7 +467,7 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798664219
+          "lastAttempt": 1798686694
         }
       ]
     },
@@ -496,12 +534,12 @@
           "shop": "Morele.net",
           "price": 1181.46,
           "url": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "sourceAt": 1798684899,
-          "observedAt": 1798684899,
+          "sourceAt": 1798686696,
+          "observedAt": 1798686696,
           "gtin": "8806094215021",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "checkedAt": 1798684899,
+          "checkedAt": 1798686696,
           "group": "morelenet"
         },
         {
@@ -602,25 +640,25 @@
           "shop": "CTI Store",
           "price": 401.26,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1798684904,
-          "observedAt": 1798684904,
+          "sourceAt": 1798686699,
+          "observedAt": 1798686699,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1798684904,
+          "checkedAt": 1798686699,
           "group": "ctistore"
         },
         {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1798684906,
-          "observedAt": 1798684906,
+          "sourceAt": 1798686701,
+          "observedAt": 1798686701,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1798684906,
+          "checkedAt": 1798686701,
           "group": "morelenet"
         },
         {
@@ -916,12 +954,12 @@
           "shop": "Morele.net",
           "price": 2379,
           "url": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "sourceAt": 1798684894,
-          "observedAt": 1798684894,
+          "sourceAt": 1798686689,
+          "observedAt": 1798686689,
           "gtin": "5908267964934",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/pamiec-goodram-irdm-ddr5-32-gb-6400mhz-cl32-ir-6400d564l32s-32gdc-13121355/?sprzedawca=m",
-          "checkedAt": 1798684894,
+          "checkedAt": 1798686689,
           "group": "morelenet"
         },
         {
@@ -980,12 +1018,12 @@
           "shop": "Morele.net",
           "price": 1043.3,
           "url": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "sourceAt": 1798684896,
-          "observedAt": 1798684896,
+          "sourceAt": 1798686693,
+          "observedAt": 1798686693,
           "gtin": "4711377290616",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "checkedAt": 1798684896,
+          "checkedAt": 1798686693,
           "group": "morelenet"
         },
         {
@@ -1024,12 +1062,12 @@
           "shop": "Morele.net",
           "price": 1181.46,
           "url": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "sourceAt": 1798684899,
-          "observedAt": 1798684899,
+          "sourceAt": 1798686696,
+          "observedAt": 1798686696,
           "gtin": "8806094215021",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "checkedAt": 1798684899,
+          "checkedAt": 1798686696,
           "group": "morelenet"
         },
         {
@@ -1076,25 +1114,25 @@
           "shop": "CTI Store",
           "price": 401.26,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1798684904,
-          "observedAt": 1798684904,
+          "sourceAt": 1798686699,
+          "observedAt": 1798686699,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1798684904,
+          "checkedAt": 1798686699,
           "group": "ctistore"
         },
         {
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1798684906,
-          "observedAt": 1798684906,
+          "sourceAt": 1798686701,
+          "observedAt": 1798686701,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1798684906,
+          "checkedAt": 1798686701,
           "group": "morelenet"
         },
         {
@@ -1132,12 +1170,12 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798664206
+          "lastAttempt": 1798686686
         },
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798664208
+          "lastAttempt": 1798686687
         },
         {
           "shop": "Komputronik",
@@ -1162,12 +1200,12 @@
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798664213
+          "lastAttempt": 1798686691
         },
         {
           "shop": "x-kom",
           "error": "HTTP 403",
-          "lastAttempt": 1798664219
+          "lastAttempt": 1798686694
         },
         {
           "shop": "Komputronik",
