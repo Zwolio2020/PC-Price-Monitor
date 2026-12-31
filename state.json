@@ -4028,7 +4028,7 @@
       "offers": []
     },
     "https://foxkomputer.pl/Thermalright-Thermalright-Royal-Pretor-Procesor-Radiator-Czarny-p103259": {
-      "lastAttempt": 1798693010,
+      "lastAttempt": 1798697488,
       "status": null,
       "error": "Produkt niedostępny",
       "code": "UNAVAILABLE",
@@ -6771,7 +6771,7 @@
       ]
     },
     "https://cenypc.pl/karty-graficzne/asrock-radeon-rx-9070-challenger-16gb-gddr6-90-ga5nzz-00uanf": {
-      "lastAttempt": 1798693017,
+      "lastAttempt": 1798697490,
       "status": null,
       "error": "Brak daty obserwacji cen",
       "code": null,
@@ -7013,11 +7013,20 @@
       ]
     },
     "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5060-windforce-oc-8gb-gddr7-dlss4-gv-n5060wf2oc-8gd": {
-      "lastAttempt": 1798693019,
-      "status": null,
-      "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-      "code": null,
-      "offers": []
+      "lastAttempt": 1798697492,
+      "status": 200,
+      "error": null,
+      "offers": [
+        {
+          "shop": "Morele.net",
+          "price": 2891.53,
+          "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-windforce-oc-8gb-gddr7-dlss4-gv-n5060wf2oc-8gd-15234816/?sprzedawca=m",
+          "sourceAt": 1798693920,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5060-windforce-oc-8gb-gddr7-dlss4-gv-n5060wf2oc-8gd",
+          "checkedAt": 1798697492
+        }
+      ]
     },
     "https://cenypc.pl/karty-graficzne/asus-dual-geforce-rtx-5060-oc-advanced-8gb-gddr7-dlss4-dual-rtx5060-o8g-a": {
       "lastAttempt": 1798667949,
@@ -11887,7 +11896,7 @@
       ]
     },
     "https://foxkomputer.pl/Karta-graficzna-ASRock-Radeon-RX-9070-XT-Challenger-16GB-GDDR6-RX9070XT-CL-16G-p156322": {
-      "lastAttempt": 1798692993,
+      "lastAttempt": 1798697485,
       "status": null,
       "error": "Produkt niedostępny",
       "code": "UNAVAILABLE",
@@ -12070,7 +12079,7 @@
       "offers": []
     },
     "https://www.euro.com.pl/dyski-wewnetrzne-ssd/samsung-dysk-ssd-samsung-990-pro-1tb-mz-v9p1t0bw.bhtml": {
-      "lastAttempt": 1798693007,
+      "lastAttempt": 1798697487,
       "status": null,
       "error": "Produkt niedostępny",
       "code": "UNAVAILABLE",
@@ -86151,12 +86160,12 @@
     ]
   },
   "run": {
-    "at": 1798696607,
-    "attempted": 7,
-    "success": 7,
-    "status": "ok"
+    "at": 1798697493,
+    "attempted": 5,
+    "success": 1,
+    "status": "partial"
   },
-  "lastSuccess": 1798696606,
+  "lastSuccess": 1798697492,
   "migration": {
     "at": 1795970170,
     "reason": "FoxKomputer incorrectly matched x-kom by substring; all previous calculated series excluded from new baseline",

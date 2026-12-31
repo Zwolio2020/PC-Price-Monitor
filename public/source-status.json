@@ -1,52 +1,36 @@
 {
-  "generated": 1798696607,
-  "lastSuccess": "31.12.2026, 06:56",
+  "generated": 1798697493,
+  "lastSuccess": "31.12.2026, 07:11",
   "run": {
-    "at": 1798696607,
-    "attempted": 7,
-    "success": 7,
-    "status": "ok"
+    "at": 1798697493,
+    "attempted": 5,
+    "success": 1,
+    "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "m_gpuamd_1",
+      "shop": "FoxKomputer",
+      "error": "Produkt niedostępny"
     },
     {
       "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "RTV EURO AGD",
+      "error": "Produkt niedostępny"
     },
     {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
+      "model": "pc_cooler",
+      "shop": "FoxKomputer",
+      "error": "Produkt niedostępny"
     },
     {
-      "model": "pc_psu",
-      "shop": "Morele.net",
+      "model": "m_gpuamd_12",
+      "shop": "CenyPC",
+      "error": "Brak daty obserwacji cen"
+    },
+    {
+      "model": "m_gpunv_6",
+      "shop": "CenyPC",
       "status": 200,
       "offers": 1
     }
@@ -282,7 +266,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798692993
+          "lastAttempt": 1798697485
         },
         {
           "shop": "Media Expert",
@@ -594,7 +578,7 @@
         {
           "shop": "RTV EURO AGD",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798693007
+          "lastAttempt": 1798697487
         }
       ]
     },
@@ -609,7 +593,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798693010
+          "lastAttempt": 1798697488
         }
       ]
     },
@@ -1182,7 +1166,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798692993
+          "lastAttempt": 1798697485
         },
         {
           "shop": "Media Expert",
@@ -1222,12 +1206,12 @@
         {
           "shop": "RTV EURO AGD",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798693007
+          "lastAttempt": 1798697487
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798693010
+          "lastAttempt": 1798697488
         },
         {
           "shop": "Media Expert",
@@ -4402,7 +4386,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798692993
+          "lastAttempt": 1798697485
         },
         {
           "shop": "Media Expert",
@@ -4412,7 +4396,7 @@
         {
           "shop": "CenyPC",
           "error": "Brak daty obserwacji cen",
-          "lastAttempt": 1798693017
+          "lastAttempt": 1798697490
         }
       ]
     },
@@ -4834,6 +4818,16 @@
           "group": "TERG"
         },
         {
+          "shop": "Morele.net",
+          "price": 2891.53,
+          "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-windforce-oc-8gb-gddr7-dlss4-gv-n5060wf2oc-8gd-15234816/?sprzedawca=m",
+          "sourceAt": 1798693920,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5060-windforce-oc-8gb-gddr7-dlss4-gv-n5060wf2oc-8gd",
+          "checkedAt": 1798697492,
+          "group": "morelenet"
+        },
+        {
           "shop": "OleOle",
           "price": 2999,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1422690)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fasus-karta-graf-asus-dual-rtx5060-o8g-a.bhtml%3Ffrom%3Dtd%26p%3D2999.00)",
@@ -5144,13 +5138,7 @@
           "group": "XKOM"
         }
       ],
-      "errors": [
-        {
-          "shop": "CenyPC",
-          "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-          "lastAttempt": 1798693019
-        }
-      ]
+      "errors": []
     },
     "market_cpuamd": {
       "valid": false,
