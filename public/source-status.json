@@ -1,27 +1,38 @@
 {
-  "generated": 1798799190,
-  "lastSuccess": "01.01.2027, 11:26",
+  "generated": 1798800090,
+  "lastSuccess": "01.01.2027, 11:41",
   "run": {
-    "at": 1798799190,
-    "attempted": 3,
-    "success": 3,
-    "status": "ok"
+    "at": 1798800090,
+    "attempted": 5,
+    "success": 4,
+    "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
+      "model": "pc_board",
       "shop": "Morele.net",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_gpu",
+      "model": "pc_ssd",
       "shop": "Morele.net",
       "status": 200,
       "offers": 1
     },
     {
-      "model": "pc_ram",
+      "model": "pc_ssd",
+      "shop": "Komputronik",
+      "error": "HTTP 403"
+    },
+    {
+      "model": "pc_psu",
+      "shop": "CTI Store",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_psu",
       "shop": "Morele.net",
       "status": 200,
       "offers": 1
@@ -404,18 +415,18 @@
       "shops": [
         "Morele.net"
       ],
-      "sourceAt": 1798798294,
+      "sourceAt": 1798800081,
       "selected": [
         {
           "shop": "Morele.net",
           "price": 1054.05,
           "url": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "sourceAt": 1798798294,
-          "observedAt": 1798798294,
+          "sourceAt": 1798800081,
+          "observedAt": 1798800081,
           "gtin": "4711377290616",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "checkedAt": 1798798294,
+          "checkedAt": 1798800081,
           "group": "morelenet"
         }
       ],
@@ -492,12 +503,12 @@
           "shop": "Morele.net",
           "price": 1181.46,
           "url": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "sourceAt": 1798798297,
-          "observedAt": 1798798297,
+          "sourceAt": 1798800083,
+          "observedAt": 1798800083,
           "gtin": "8806094215021",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "checkedAt": 1798798297,
+          "checkedAt": 1798800083,
           "group": "morelenet"
         },
         {
@@ -555,7 +566,7 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1798778484
+          "lastAttempt": 1798800084
         },
         {
           "shop": "Proline",
@@ -610,13 +621,13 @@
           "shop": "CTI Store",
           "price": 401.26,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1798798307,
-          "observedAt": 1798798307,
+          "sourceAt": 1798800087,
+          "observedAt": 1798800087,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1798798307,
+          "checkedAt": 1798800087,
           "group": "ctistore"
         },
         {
@@ -633,12 +644,12 @@
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1798798310,
-          "observedAt": 1798798310,
+          "sourceAt": 1798800089,
+          "observedAt": 1798800089,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1798798310,
+          "checkedAt": 1798800089,
           "group": "morelenet"
         },
         {
@@ -988,12 +999,12 @@
           "shop": "Morele.net",
           "price": 1054.05,
           "url": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "sourceAt": 1798798294,
-          "observedAt": 1798798294,
+          "sourceAt": 1798800081,
+          "observedAt": 1798800081,
           "gtin": "4711377290616",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/plyta-glowna-msi-mpg-b850-edge-ti-wifi-14522882/?sprzedawca=m",
-          "checkedAt": 1798798294,
+          "checkedAt": 1798800081,
           "group": "morelenet"
         },
         {
@@ -1032,12 +1043,12 @@
           "shop": "Morele.net",
           "price": 1181.46,
           "url": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "sourceAt": 1798798297,
-          "observedAt": 1798798297,
+          "sourceAt": 1798800083,
+          "observedAt": 1798800083,
           "gtin": "8806094215021",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/dysk-ssd-samsung-990-pro-1tb-m-2-2280-pci-e-x4-gen4-nvme-mz-v9p1t0bw-12231202/?sprzedawca=m",
-          "checkedAt": 1798798297,
+          "checkedAt": 1798800083,
           "group": "morelenet"
         },
         {
@@ -1094,13 +1105,13 @@
           "shop": "CTI Store",
           "price": 401.26,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1798798307,
-          "observedAt": 1798798307,
+          "sourceAt": 1798800087,
+          "observedAt": 1798800087,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1798798307,
+          "checkedAt": 1798800087,
           "group": "ctistore"
         },
         {
@@ -1117,12 +1128,12 @@
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1798798310,
-          "observedAt": 1798798310,
+          "sourceAt": 1798800089,
+          "observedAt": 1798800089,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1798798310,
+          "checkedAt": 1798800089,
           "group": "morelenet"
         },
         {
@@ -1200,7 +1211,7 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1798778484
+          "lastAttempt": 1798800084
         },
         {
           "shop": "Proline",
