@@ -1,84 +1,17 @@
 {
-  "generated": 1798844214,
+  "generated": 1798845081,
   "lastSuccess": "01.01.2027, 23:56",
   "run": {
-    "at": 1798844214,
-    "attempted": 13,
-    "success": 7,
-    "status": "partial"
+    "at": 1798845081,
+    "attempted": 1,
+    "success": 0,
+    "status": "error"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
       "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
       "shop": "Komputronik",
       "error": "HTTP 403"
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Proline",
-      "error": "Produkt niedostępny"
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "RTV EURO AGD",
-      "error": "Produkt niedostępny"
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "error": "Produkt niedostępny"
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_ram4_8",
-      "shop": "CenyPC",
-      "error": "Brak daty obserwacji cen"
-    },
-    {
-      "model": "m_gpuamd_12",
-      "shop": "CenyPC",
-      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
     }
   ],
   "models": {
@@ -295,7 +228,7 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1798822588
+          "lastAttempt": 1798845079
         },
         {
           "shop": "FoxKomputer",
@@ -1246,7 +1179,7 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1798822588
+          "lastAttempt": 1798845079
         },
         {
           "shop": "FoxKomputer",
