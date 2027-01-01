@@ -1,60 +1,18 @@
 {
-  "generated": 1798837000,
-  "lastSuccess": "01.01.2027, 21:56",
+  "generated": 1798837881,
+  "lastSuccess": "01.01.2027, 22:11",
   "run": {
-    "at": 1798837000,
-    "attempted": 8,
-    "success": 8,
+    "at": 1798837881,
+    "attempted": 1,
+    "success": 1,
     "status": "ok"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
       "model": "pc_psu",
-      "shop": "CTI Store",
+      "shop": "CenyPC / Morele.net",
       "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_gpuamd_6",
-      "shop": "CenyPC",
-      "status": 200,
-      "offers": 2
+      "offers": 4
     }
   ],
   "models": {
@@ -621,20 +579,22 @@
     },
     "my_psu": {
       "valid": true,
-      "price": 385.6,
+      "price": 389.68,
       "groups": [
         "ctistore",
         "foxkomputer",
         "morelenet",
+        "sferis",
         "TERG"
       ],
       "shops": [
         "Media Expert",
         "Morele.net",
+        "Sferis",
         "FoxKomputer",
         "CTI Store"
       ],
-      "sourceAt": 1798729740,
+      "sourceAt": 1798817880,
       "selected": [
         {
           "shop": "CTI Store",
@@ -653,10 +613,10 @@
           "shop": "FoxKomputer",
           "price": 406,
           "url": "https://foxkomputer.pl/MSI-Zasilacz-MSI-MAG-A850GN-PCIE5-850W-p162126",
-          "sourceAt": 1798729740,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/zasilacze/msi-mag-a850gn-pcie5-850w-mag-a850gn-pcie5",
-          "checkedAt": 1798751481,
+          "checkedAt": 1798837880,
           "group": "foxkomputer"
         },
         {
@@ -672,13 +632,23 @@
           "group": "morelenet"
         },
         {
+          "shop": "Sferis",
+          "price": 406,
+          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-787911)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fzasilacz-msi-mag-a850gn-pcie5-850w-i787911)",
+          "sourceAt": 1798817880,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/zasilacze/msi-mag-a850gn-pcie5-850w-mag-a850gn-pcie5",
+          "checkedAt": 1798837880,
+          "group": "sferis"
+        },
+        {
           "shop": "Media Expert",
           "price": 365.68,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/zasilacze/zasilacz-msi-mag-a850gn-pcie5-850w-80-plus-gold",
-          "sourceAt": 1798729740,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/zasilacze/msi-mag-a850gn-pcie5-850w-mag-a850gn-pcie5",
-          "checkedAt": 1798751481,
+          "checkedAt": 1798837880,
           "group": "TERG"
         }
       ],
@@ -1137,10 +1107,10 @@
           "shop": "FoxKomputer",
           "price": 406,
           "url": "https://foxkomputer.pl/MSI-Zasilacz-MSI-MAG-A850GN-PCIE5-850W-p162126",
-          "sourceAt": 1798729740,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/zasilacze/msi-mag-a850gn-pcie5-850w-mag-a850gn-pcie5",
-          "checkedAt": 1798751481,
+          "checkedAt": 1798837880,
           "group": "foxkomputer"
         },
         {
@@ -1156,13 +1126,23 @@
           "group": "morelenet"
         },
         {
+          "shop": "Sferis",
+          "price": 406,
+          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-787911)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fzasilacz-msi-mag-a850gn-pcie5-850w-i787911)",
+          "sourceAt": 1798817880,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/zasilacze/msi-mag-a850gn-pcie5-850w-mag-a850gn-pcie5",
+          "checkedAt": 1798837880,
+          "group": "sferis"
+        },
+        {
           "shop": "Media Expert",
           "price": 365.68,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/zasilacze/zasilacz-msi-mag-a850gn-pcie5-850w-80-plus-gold",
-          "sourceAt": 1798729740,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/zasilacze/msi-mag-a850gn-pcie5-850w-mag-a850gn-pcie5",
-          "checkedAt": 1798751481,
+          "checkedAt": 1798837880,
           "group": "TERG"
         },
         {
