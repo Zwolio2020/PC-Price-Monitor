@@ -1,39 +1,26 @@
 {
-  "generated": 1798761394,
-  "lastSuccess": "01.01.2027, 00:56",
+  "generated": 1798762287,
+  "lastSuccess": "01.01.2027, 01:11",
   "run": {
-    "at": 1798761394,
-    "attempted": 5,
-    "success": 5,
-    "status": "ok"
+    "at": 1798762287,
+    "attempted": 3,
+    "success": 2,
+    "status": "partial"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
       "model": "pc_ssd",
+      "shop": "RTV EURO AGD",
+      "error": "Produkt niedostępny"
+    },
+    {
+      "model": "pc_psu",
+      "shop": "CTI Store",
+      "status": 200,
+      "offers": 1
+    },
+    {
+      "model": "pc_psu",
       "shop": "Morele.net",
       "status": 200,
       "offers": 1
@@ -582,7 +569,7 @@
         {
           "shop": "RTV EURO AGD",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798757797
+          "lastAttempt": 1798762282
         }
       ]
     },
@@ -622,13 +609,13 @@
           "shop": "CTI Store",
           "price": 401.26,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1798760499,
-          "observedAt": 1798760499,
+          "sourceAt": 1798762284,
+          "observedAt": 1798762284,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1798760499,
+          "checkedAt": 1798762284,
           "group": "ctistore"
         },
         {
@@ -645,12 +632,12 @@
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1798760503,
-          "observedAt": 1798760503,
+          "sourceAt": 1798762286,
+          "observedAt": 1798762286,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1798760503,
+          "checkedAt": 1798762286,
           "group": "morelenet"
         },
         {
@@ -1106,13 +1093,13 @@
           "shop": "CTI Store",
           "price": 401.26,
           "url": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "sourceAt": 1798760499,
-          "observedAt": 1798760499,
+          "sourceAt": 1798762284,
+          "observedAt": 1798762284,
           "observationKind": "odczyt strony sklepu",
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.ctistore.pl/msi-mag-a850gn-pcie5-850w-power-supply-p-299876.html",
-          "checkedAt": 1798760499,
+          "checkedAt": 1798762284,
           "group": "ctistore"
         },
         {
@@ -1129,12 +1116,12 @@
           "shop": "Morele.net",
           "price": 365.68,
           "url": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "sourceAt": 1798760503,
-          "observedAt": 1798760503,
+          "sourceAt": 1798762286,
+          "observedAt": 1798762286,
           "gtin": "4711377244275",
           "via": "direct",
           "sourceUrl": "https://www.morele.net/zasilacz-msi-mag-a850gn-pcie5-850w-306-7zpbx11-ce0-15417186/?sprzedawca=m",
-          "checkedAt": 1798760503,
+          "checkedAt": 1798762286,
           "group": "morelenet"
         },
         {
@@ -1227,7 +1214,7 @@
         {
           "shop": "RTV EURO AGD",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798757797
+          "lastAttempt": 1798762282
         },
         {
           "shop": "FoxKomputer",
