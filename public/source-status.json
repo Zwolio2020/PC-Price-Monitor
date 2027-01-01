@@ -1,79 +1,22 @@
 {
-  "generated": 1798802808,
+  "generated": 1798803682,
   "lastSuccess": "01.01.2027, 12:26",
   "run": {
-    "at": 1798802808,
-    "attempted": 12,
-    "success": 7,
-    "status": "partial"
+    "at": 1798803682,
+    "attempted": 2,
+    "success": 0,
+    "status": "error"
   },
   "checks": [
     {
       "model": "m_gpuamd_1",
-      "shop": "FoxKomputer",
-      "error": "Produkt niedostępny"
-    },
-    {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "Media Expert",
+      "error": "HTTP 403"
     },
     {
       "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ssd",
-      "shop": "Proline",
-      "error": "Produkt niedostępny"
-    },
-    {
-      "model": "pc_cooler",
-      "shop": "FoxKomputer",
-      "error": "Produkt niedostępny"
-    },
-    {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "m_ram4_8",
-      "shop": "CenyPC",
-      "error": "Brak daty obserwacji cen"
-    },
-    {
-      "model": "m_gpuamd_12",
-      "shop": "CenyPC",
-      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
+      "shop": "Komputronik",
+      "error": "HTTP 403"
     }
   ],
   "models": {
@@ -300,7 +243,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798781185
+          "lastAttempt": 1798803680
         }
       ]
     },
@@ -435,7 +378,7 @@
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1798781193
+          "lastAttempt": 1798803681
         },
         {
           "shop": "x-kom",
@@ -1229,12 +1172,12 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798781185
+          "lastAttempt": 1798803680
         },
         {
           "shop": "Komputronik",
           "error": "HTTP 403",
-          "lastAttempt": 1798781193
+          "lastAttempt": 1798803681
         },
         {
           "shop": "x-kom",
@@ -4476,7 +4419,7 @@
         {
           "shop": "Media Expert",
           "error": "HTTP 403",
-          "lastAttempt": 1798781185
+          "lastAttempt": 1798803680
         },
         {
           "shop": "CenyPC",
