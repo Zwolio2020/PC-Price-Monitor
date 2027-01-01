@@ -12210,22 +12210,11 @@
       "offers": []
     },
     "https://www.euro.com.pl/obudowy-pc/msi-obudowa-pc-msi-mag-forge-100m.bhtml": {
-      "lastAttempt": 1798756004,
-      "status": 200,
-      "error": null,
-      "offers": [
-        {
-          "shop": "RTV EURO AGD",
-          "price": 159,
-          "url": "https://www.euro.com.pl/obudowy-pc/msi-obudowa-pc-msi-mag-forge-100m.bhtml",
-          "sourceAt": 1798756004,
-          "observedAt": 1798756004,
-          "gtin": "4719072676414",
-          "via": "direct",
-          "sourceUrl": "https://www.euro.com.pl/obudowy-pc/msi-obudowa-pc-msi-mag-forge-100m.bhtml",
-          "checkedAt": 1798756004
-        }
-      ]
+      "lastAttempt": 1798771286,
+      "status": 403,
+      "error": "HTTP 403",
+      "code": null,
+      "offers": []
     },
     "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/zasilacze/zasilacz-msi-mag-a850gn-pcie5-850w-80-plus-gold": {
       "lastAttempt": 1798765021,
@@ -88248,10 +88237,10 @@
     ]
   },
   "run": {
-    "at": 1798770403,
-    "attempted": 8,
-    "success": 7,
-    "status": "partial"
+    "at": 1798771287,
+    "attempted": 1,
+    "success": 0,
+    "status": "error"
   },
   "lastSuccess": 1798770402,
   "migration": {
