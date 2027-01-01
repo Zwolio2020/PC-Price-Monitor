@@ -1,77 +1,193 @@
 {
-  "generated": 1798838809,
-  "lastSuccess": "01.01.2027, 22:26",
+  "generated": 1798839731,
+  "lastSuccess": "01.01.2027, 22:42",
   "run": {
-    "at": 1798838809,
-    "attempted": 10,
-    "success": 9,
+    "at": 1798839731,
+    "attempted": 30,
+    "success": 25,
     "status": "partial"
   },
   "checks": [
     {
-      "model": "m_gpuamd_1",
+      "model": "m_gpunv_1",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 6
+    },
+    {
+      "model": "pc_cpu",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 10
+    },
+    {
+      "model": "pc_ssd",
+      "shop": "Proline",
+      "error": "Produkt niedostępny"
+    },
+    {
+      "model": "pc_ssd",
+      "shop": "RTV EURO AGD",
+      "error": "Produkt niedostępny"
+    },
+    {
+      "model": "pc_case",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 3
+    },
+    {
+      "model": "pc_cooler",
       "shop": "FoxKomputer",
       "error": "Produkt niedostępny"
     },
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "m_ram4_8",
+      "shop": "CenyPC",
+      "error": "Brak daty obserwacji cen"
     },
     {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
+      "model": "m_ram4_14",
       "shop": "CenyPC",
       "status": 200,
-      "offers": 1
+      "offers": 5
     },
     {
-      "model": "pc_board",
-      "shop": "Morele.net",
+      "model": "m_gpuamd_4",
+      "shop": "CenyPC",
       "status": 200,
-      "offers": 1
+      "offers": 5
     },
     {
-      "model": "pc_ssd",
-      "shop": "Morele.net",
+      "model": "m_gpuamd_5",
+      "shop": "CenyPC",
       "status": 200,
-      "offers": 1
+      "offers": 4
     },
     {
-      "model": "pc_case",
-      "shop": "RTV EURO AGD",
+      "model": "m_gpuamd_7",
+      "shop": "CenyPC",
       "status": 200,
-      "offers": 1
+      "offers": 3
     },
     {
-      "model": "pc_psu",
-      "shop": "CTI Store",
+      "model": "m_gpuamd_8",
+      "shop": "CenyPC",
       "status": 200,
-      "offers": 1
+      "offers": 7
     },
     {
-      "model": "pc_psu",
-      "shop": "Morele.net",
+      "model": "m_gpuamd_9",
+      "shop": "CenyPC",
       "status": 200,
-      "offers": 1
+      "offers": 6
+    },
+    {
+      "model": "m_gpuamd_10",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 11
+    },
+    {
+      "model": "m_gpuamd_11",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 3
+    },
+    {
+      "model": "m_gpuamd_12",
+      "shop": "CenyPC",
+      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
+    },
+    {
+      "model": "m_gpuamd_13",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 4
+    },
+    {
+      "model": "m_gpuamd_14",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 5
+    },
+    {
+      "model": "m_gpunv_5",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 3
+    },
+    {
+      "model": "m_gpunv_7",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 7
+    },
+    {
+      "model": "m_gpunv_8",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 4
+    },
+    {
+      "model": "m_gpunv_9",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 3
+    },
+    {
+      "model": "m_gpunv_11",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 7
+    },
+    {
+      "model": "m_gpunv_12",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 3
+    },
+    {
+      "model": "m_gpunv_13",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 2
+    },
+    {
+      "model": "m_cpuamd_4",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 4
+    },
+    {
+      "model": "m_cpuamd_10",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 3
+    },
+    {
+      "model": "m_cpuintel_10",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 7
+    },
+    {
+      "model": "m_boards_7",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 5
+    },
+    {
+      "model": "m_boards_9",
+      "shop": "CenyPC",
+      "status": 200,
+      "offers": 8
     }
   ],
   "models": {
     "my_cpu": {
       "valid": true,
-      "price": 1379.49,
+      "price": 1383.24,
       "groups": [
         "AB",
         "EURO",
@@ -83,47 +199,47 @@
         "zadowolenie"
       ],
       "shops": [
-        "OleOle",
         "Sferis",
+        "OleOle",
         "Proline",
         "FoxKomputer",
         "Morele.net",
-        "Zadowolenie",
         "TechLord",
+        "Zadowolenie",
         "Alsen",
         "Kakto",
         "RTV EURO AGD"
       ],
-      "sourceAt": 1798731600,
+      "sourceAt": 1798817880,
       "selected": [
         {
           "shop": "Alsen",
-          "price": 1436,
+          "price": 1446,
           "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-162992)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Famd-procesor-ryzen-7-7800x3d-4-2-ghz-100-100000910-tray-36-pcs)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
-          "checkedAt": 1798754241,
+          "checkedAt": 1798839683,
           "group": "AB"
         },
         {
           "shop": "OleOle",
-          "price": 1349,
-          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1379998)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fprocesory%2Famd-procesor-amd-ryzen-7-7800x3d-am5-oem.bhtml%3Ffrom%3Dtd%26p%3D1349.00)",
-          "sourceAt": 1798731600,
+          "price": 1359,
+          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1379998)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fprocesory%2Famd-procesor-amd-ryzen-7-7800x3d-am5-oem.bhtml%3Ffrom%3Dtd%26p%3D1359.00)",
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
-          "checkedAt": 1798754241,
+          "checkedAt": 1798839683,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
           "price": 1366,
           "url": "https://foxkomputer.pl/AMD-Procesor-Ryzen-7-7800X3D-4-2-GHz-100-100000910-TRAY-p156440",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
-          "checkedAt": 1798754241,
+          "checkedAt": 1798839683,
           "group": "foxkomputer"
         },
         {
@@ -142,40 +258,40 @@
           "shop": "Proline",
           "price": 1359,
           "url": "https://proline.pl/procesor-amd-ryzen-7-7800x3d-am5-tray-100-000000910-p8124905",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
-          "checkedAt": 1798754241,
+          "checkedAt": 1798839683,
           "group": "proline"
         },
         {
           "shop": "Sferis",
           "price": 1349.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-371788)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fprocesor-amd-ryzen-7-7800x3d-tray-i371788)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
-          "checkedAt": 1798754241,
+          "checkedAt": 1798839683,
           "group": "sferis"
         },
         {
           "shop": "TechLord",
           "price": 1399,
           "url": "https://techlord.pl/amd-ryzen-7-7800x3d-tray-am5-p-39032.html",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
-          "checkedAt": 1798754241,
+          "checkedAt": 1798839683,
           "group": "techlord"
         },
         {
           "shop": "Zadowolenie",
-          "price": 1396,
+          "price": 1406,
           "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-162992)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Famd-procesor-ryzen-7-7800x3d-4-2-ghz-100-100000910-tray-36-pcs)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
-          "checkedAt": 1798754241,
+          "checkedAt": 1798839683,
           "group": "zadowolenie"
         }
       ],
@@ -601,7 +717,7 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798835215
+          "lastAttempt": 1798839685
         },
         {
           "shop": "Media Expert",
@@ -611,7 +727,7 @@
         {
           "shop": "RTV EURO AGD",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798835217
+          "lastAttempt": 1798839687
         }
       ]
     },
@@ -626,7 +742,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798835219
+          "lastAttempt": 1798839691
         }
       ]
     },
@@ -725,26 +841,26 @@
         "OleOle",
         "RTV EURO AGD"
       ],
-      "sourceAt": 1798731540,
+      "sourceAt": 1798817820,
       "selected": [
         {
           "shop": "OleOle",
           "price": 159,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1209345)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fobudowy-pc%2Fmsi-obudowa-pc-msi-mag-forge-100m.bhtml%3Ffrom%3Dtd%26p%3D159.00)",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1798753297,
+          "checkedAt": 1798839689,
           "group": "EURO"
         },
         {
           "shop": "Media Expert",
           "price": 159,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/obudowy/obudowa-msi-mag-forge-100m",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1798753297,
+          "checkedAt": 1798839689,
           "group": "TERG"
         }
       ],
@@ -776,13 +892,13 @@
         "ctistore"
       ],
       "shops": [
-        "OleOle",
         "Sferis",
+        "OleOle",
         "Proline",
         "FoxKomputer",
         "Morele.net",
-        "Zadowolenie",
         "TechLord",
+        "Zadowolenie",
         "Alsen",
         "Kakto",
         "RTV EURO AGD",
@@ -799,32 +915,32 @@
       "selected": [
         {
           "shop": "Alsen",
-          "price": 1436,
+          "price": 1446,
           "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-162992)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Famd-procesor-ryzen-7-7800x3d-4-2-ghz-100-100000910-tray-36-pcs)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
-          "checkedAt": 1798754241,
+          "checkedAt": 1798839683,
           "group": "AB"
         },
         {
           "shop": "OleOle",
-          "price": 1349,
-          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1379998)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fprocesory%2Famd-procesor-amd-ryzen-7-7800x3d-am5-oem.bhtml%3Ffrom%3Dtd%26p%3D1349.00)",
-          "sourceAt": 1798731600,
+          "price": 1359,
+          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1379998)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fprocesory%2Famd-procesor-amd-ryzen-7-7800x3d-am5-oem.bhtml%3Ffrom%3Dtd%26p%3D1359.00)",
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
-          "checkedAt": 1798754241,
+          "checkedAt": 1798839683,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
           "price": 1366,
           "url": "https://foxkomputer.pl/AMD-Procesor-Ryzen-7-7800X3D-4-2-GHz-100-100000910-TRAY-p156440",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
-          "checkedAt": 1798754241,
+          "checkedAt": 1798839683,
           "group": "foxkomputer"
         },
         {
@@ -843,40 +959,40 @@
           "shop": "Proline",
           "price": 1359,
           "url": "https://proline.pl/procesor-amd-ryzen-7-7800x3d-am5-tray-100-000000910-p8124905",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
-          "checkedAt": 1798754241,
+          "checkedAt": 1798839683,
           "group": "proline"
         },
         {
           "shop": "Sferis",
           "price": 1349.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-371788)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fprocesor-amd-ryzen-7-7800x3d-tray-i371788)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
-          "checkedAt": 1798754241,
+          "checkedAt": 1798839683,
           "group": "sferis"
         },
         {
           "shop": "TechLord",
           "price": 1399,
           "url": "https://techlord.pl/amd-ryzen-7-7800x3d-tray-am5-p-39032.html",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
-          "checkedAt": 1798754241,
+          "checkedAt": 1798839683,
           "group": "techlord"
         },
         {
           "shop": "Zadowolenie",
-          "price": 1396,
+          "price": 1406,
           "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-162992)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Famd-procesor-ryzen-7-7800x3d-4-2-ghz-100-100000910-tray-36-pcs)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7800x3d-42-ghz-96-mb-oem-100-000000910",
-          "checkedAt": 1798754241,
+          "checkedAt": 1798839683,
           "group": "zadowolenie"
         },
         {
@@ -1202,20 +1318,20 @@
           "shop": "OleOle",
           "price": 159,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1209345)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fobudowy-pc%2Fmsi-obudowa-pc-msi-mag-forge-100m.bhtml%3Ffrom%3Dtd%26p%3D159.00)",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1798753297,
+          "checkedAt": 1798839689,
           "group": "EURO"
         },
         {
           "shop": "Media Expert",
           "price": 159,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/obudowy/obudowa-msi-mag-forge-100m",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/obudowy/msi-mag-forge-100m-czarny-306-7g03m11-809",
-          "checkedAt": 1798753297,
+          "checkedAt": 1798839689,
           "group": "TERG"
         }
       ],
@@ -1268,7 +1384,7 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798835215
+          "lastAttempt": 1798839685
         },
         {
           "shop": "Media Expert",
@@ -1278,12 +1394,12 @@
         {
           "shop": "RTV EURO AGD",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798835217
+          "lastAttempt": 1798839687
         },
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798835219
+          "lastAttempt": 1798839691
         },
         {
           "shop": "Media Expert",
@@ -2360,52 +2476,52 @@
         },
         {
           "shop": "Empik",
-          "price": 1399.99,
+          "price": 1373.99,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(289664)product(52029-p1357947918)ttid(3)url(https%3A%2F%2Fwww.empik.com%2Fpamiec-ram-g-skill-32gb-2x16gb-3600mhz-ddr4-cl16-g-skill%2Cp1357947918%2Celektronika-p%3FmpShopId%3D0)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl16-f4-3600c16d-32gvkc",
-          "checkedAt": 1798754280,
+          "checkedAt": 1798839695,
           "group": "empik"
         },
         {
           "shop": "FoxKomputer",
           "price": 1353,
           "url": "https://foxkomputer.pl/G-SKILL-Zestaw-pamieci-G-SKILL-RipjawsV-F4-3600C16D-32GVKC-DDR4-DIMM-2-x-16-GB-3600-MHz-CL16-p154651",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl16-f4-3600c16d-32gvkc",
-          "checkedAt": 1798754280,
+          "checkedAt": 1798839695,
           "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
-          "price": 1322.25,
+          "price": 1317.72,
           "url": "https://www.morele.net/pamiec-g-skill-ripjaws-v-ddr4-32-gb-3600mhz-cl16-f4-3600c16d-32gvkc-6471696/?sprzedawca=m",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl16-f4-3600c16d-32gvkc",
-          "checkedAt": 1798754280,
+          "checkedAt": 1798839695,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
           "price": 1655.1,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-200555)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fg-skill-ddr4-ripjawsv-2x16gb-3600mhz-cl16-xmp2-black-i200555)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl16-f4-3600c16d-32gvkc",
-          "checkedAt": 1798754280,
+          "checkedAt": 1798839695,
           "group": "sferis"
         },
         {
           "shop": "TechLord",
           "price": 1349,
           "url": "https://techlord.pl/gskill-ripjaws-v-32gb-2x16gb-ddr4-3600mhz-cl16-p-1362.html",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/pamieci-ram/gskill-ripjaws-v-ddr4-32-gb-3600mhz-cl16-f4-3600c16d-32gvkc",
-          "checkedAt": 1798754280,
+          "checkedAt": 1798839695,
           "group": "techlord"
         }
       ],
@@ -2413,7 +2529,7 @@
         {
           "shop": "CenyPC",
           "error": "Brak daty obserwacji cen",
-          "lastAttempt": 1798835226
+          "lastAttempt": 1798839693
         }
       ]
     },
@@ -4034,80 +4150,80 @@
           "shop": "FoxKomputer",
           "price": 2324,
           "url": "https://foxkomputer.pl/Sapphire-Karta-graficzna-SAPPHIRE-Radeon-RX-7600-PULSE-Gaming-OC-8GB-p155790",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pulse-radeon-rx-7600-gaming-oc-8gb-gddr6-11324-01-20g",
-          "checkedAt": 1798754303,
+          "checkedAt": 1798839696,
           "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
           "price": 2599,
           "url": "https://www.komputronik.pl/product/830672/sapphire-radeon-rx-7600-pulse-8gb-oc.html",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pulse-radeon-rx-7600-gaming-oc-8gb-gddr6-11324-01-20g",
-          "checkedAt": 1798754303,
+          "checkedAt": 1798839696,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
           "price": 2325.9,
           "url": "https://www.morele.net/karta-graficzna-sapphire-pulse-radeon-rx-7600-gaming-oc-8gb-gddr6-11324-01-20g-12899797/?sprzedawca=m",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pulse-radeon-rx-7600-gaming-oc-8gb-gddr6-11324-01-20g",
-          "checkedAt": 1798754303,
+          "checkedAt": 1798839696,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
           "price": 2325.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-339197)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fkarta-graficzna-sapphire-radeon-rx-7600-pulse-gaming-oc-8gb-i339197)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pulse-radeon-rx-7600-gaming-oc-8gb-gddr6-11324-01-20g",
-          "checkedAt": 1798754303,
+          "checkedAt": 1798839696,
           "group": "sferis"
         },
         {
           "shop": "Media Expert",
           "price": 2599,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/karty-graficzne/karta-graficzna-sapphire-radeon-rx-7600-pulse-8gb",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pulse-radeon-rx-7600-gaming-oc-8gb-gddr6-11324-01-20g",
-          "checkedAt": 1798754303,
+          "checkedAt": 1798839696,
           "group": "TERG"
         },
         {
           "shop": "OleOle",
           "price": 2299,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1384512)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fpowercolor-karta-graficzna-pwrc-fighter-rx7600-8g-f.bhtml%3Ffrom%3Dtd%26p%3D2299.00)",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/tul-fighter-v2-radeon-rx-7600-8gb-gddr6-rx-7600-8g-f-v2",
-          "checkedAt": 1798753299,
+          "checkedAt": 1798839698,
           "group": "EURO"
         },
         {
           "shop": "Morele.net",
           "price": 2323.12,
           "url": "https://www.morele.net/karta-graficzna-powercolor-fighter-v2-radeon-rx-7600-8gb-gddr6-rx-7600-8g-f-v2-15545497/?sprzedawca=m",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/tul-fighter-v2-radeon-rx-7600-8gb-gddr6-rx-7600-8g-f-v2",
-          "checkedAt": 1798753299,
+          "checkedAt": 1798839698,
           "group": "morelenet"
         },
         {
           "shop": "Media Expert",
           "price": 2099.99,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/karty-graficzne/karta-graficzna-powercolor-radeon-rx-7600-fighter-8g-f-v2-8gb",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/tul-fighter-v2-radeon-rx-7600-8gb-gddr6-rx-7600-8g-f-v2",
-          "checkedAt": 1798753299,
+          "checkedAt": 1798839698,
           "group": "TERG"
         },
         {
@@ -4134,350 +4250,320 @@
           "shop": "OleOle",
           "price": 4579,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1356709)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fasus-karta-graf-asus-prime-rx9060xt-oc-16gb.bhtml%3Ffrom%3Dtd%26p%3D4579.00)",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/asus-prime-radeon-rx-9060-xt-oc-16gb-gddr6-prime-rx9060xt-o16g",
-          "checkedAt": 1798753300,
+          "checkedAt": 1798839699,
           "group": "EURO"
         },
         {
           "shop": "Media Expert",
           "price": 4299.99,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/karty-graficzne/karta-graficzna-asus-prime-radeon-rx-9060-xt-oc-edition-16gb",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/asus-prime-radeon-rx-9060-xt-oc-16gb-gddr6-prime-rx9060xt-o16g",
-          "checkedAt": 1798753300,
+          "checkedAt": 1798839699,
           "group": "TERG"
         },
         {
           "shop": "OleOle",
           "price": 4399,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1356636)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fsapphire-ka-graf-sapphire-pure-rx9060xt-gam-16g.bhtml%3Ffrom%3Dtd%26p%3D4399.00)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6-11350-03-20g",
-          "checkedAt": 1798754305,
+          "checkedAt": 1798839701,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
           "price": 3936,
           "url": "https://foxkomputer.pl/Sapphire-Karta-graf-SAPPHIRE-PULSE-RX-9060-XT-GAMING-16GB-p155788",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6-11350-03-20g",
-          "checkedAt": 1798754305,
+          "checkedAt": 1798839701,
           "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
           "price": 3784.09,
           "url": "https://www.morele.net/karta-graficzna-sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6-11350-03-20g-15250944/?sprzedawca=m",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6-11350-03-20g",
-          "checkedAt": 1798754305,
+          "checkedAt": 1798839701,
           "group": "morelenet"
         },
         {
           "shop": "Proline",
           "price": 3699,
           "url": "https://proline.pl/sapphire-radeon-rx-9060-xt-pulse-16gb-pci-e-gddr6-11350-03-20g-p8209861",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6-11350-03-20g",
-          "checkedAt": 1798754305,
+          "checkedAt": 1798839701,
           "group": "proline"
         },
         {
           "shop": "Sferis",
           "price": 3937.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-579563)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fkarta-graficzna-sapphire-radeon-rx-9060-xt-pulse-gaming-16-gb-gddr6-i579563)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6-11350-03-20g",
-          "checkedAt": 1798754305,
+          "checkedAt": 1798839701,
           "group": "sferis"
         },
         {
           "shop": "Media Expert",
           "price": 3799.99,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/karty-graficzne/karta-graficzna-sapphire-radeon-rx-9060-xt-oc-16gb",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6-11350-03-20g",
-          "checkedAt": 1798754305,
+          "checkedAt": 1798839701,
           "group": "TERG"
         },
         {
           "shop": "OleOle",
           "price": 3699,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1356637)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fsapphire-k-graf-sapphire-pure-rx9060xt-ga-o-16g.bhtml%3Ffrom%3Dtd%26p%3D3699.00)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pure-radeon-rx-9060-xt-16gb-gddr6-11350-02-20g",
-          "checkedAt": 1798754307,
+          "checkedAt": 1798839703,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
           "price": 4143,
           "url": "https://foxkomputer.pl/Sapphire-Karta-graf-SAPPHIRE-PURE-RX-9060-XT-GAMING-OC-16GB-p155795",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pure-radeon-rx-9060-xt-16gb-gddr6-11350-02-20g",
-          "checkedAt": 1798754307,
+          "checkedAt": 1798839703,
           "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
           "price": 3699,
           "url": "https://www.komputronik.pl/product/969628/karta-graficzna-sapphire-radeon-rx-9060-xt-pure-8gb-oc.html",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pure-radeon-rx-9060-xt-16gb-gddr6-11350-02-20g",
-          "checkedAt": 1798754307,
+          "checkedAt": 1798839703,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
           "price": 3706.19,
           "url": "https://www.morele.net/karta-graficzna-sapphire-pure-radeon-rx-9060-xt-16gb-gddr6-11350-02-20g-15250946/?sprzedawca=m",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pure-radeon-rx-9060-xt-16gb-gddr6-11350-02-20g",
-          "checkedAt": 1798754307,
+          "checkedAt": 1798839703,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
           "price": 4143.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-579362)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fkarta-graficzna-sapphire-radeon-rx-9060-xt-pure-gaming-oc-16-gb-gddr6-i579362)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pure-radeon-rx-9060-xt-16gb-gddr6-11350-02-20g",
-          "checkedAt": 1798754307,
+          "checkedAt": 1798839703,
           "group": "sferis"
         },
         {
-          "shop": "Media Expert",
-          "price": 3699,
-          "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/karty-graficzne/karta-graficzna-sapphire-radeon-rx-9060-xt-pure-16gb",
-          "sourceAt": 1798731600,
-          "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-pure-radeon-rx-9060-xt-16gb-gddr6-11350-02-20g",
-          "checkedAt": 1798754307,
-          "group": "TERG"
-        },
-        {
           "shop": "Alsen",
-          "price": 4145,
+          "price": 4175,
           "url": "https://a.alsen.pl/click?a(3501841)p(225721)product(23363-151966)ttid(3)url(https%3A%2F%2Fwww.alsen.pl%2Fgigabyte-karta-graficzna-radeon-rx-9060-xt-gaming-oc-16g-gv-r9060xtgaming-oc-16g)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-gv-r9060xtgaming-oc-16gd",
-          "checkedAt": 1798754309,
+          "checkedAt": 1798839704,
           "group": "AB"
+        },
+        {
+          "shop": "Empik",
+          "price": 4169.99,
+          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(289664)product(52029-p1623921095)ttid(3)url(https%3A%2F%2Fwww.empik.com%2Fgigabyte-radeon-rx-9060-xt-gaming-oc-16g-16gb-gddr6-128bit-hdmi-2xdp-pcie5-0-gv-r9060xtgaming-oc-16g-gigabyte%2Cp1623921095%2Celektronika-p%3FmpShopId%3D0)",
+          "sourceAt": 1798817880,
+          "via": "CenyPC",
+          "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-gv-r9060xtgaming-oc-16gd",
+          "checkedAt": 1798839704,
+          "group": "empik"
         },
         {
           "shop": "OleOle",
           "price": 4199,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1355591)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fgigabyte-karta-graf-giga-rx9060xt-gaming-oc-16gb.bhtml%3Ffrom%3Dtd%26p%3D4199.00)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-gv-r9060xtgaming-oc-16gd",
-          "checkedAt": 1798754309,
+          "checkedAt": 1798839704,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
           "price": 3943,
           "url": "https://foxkomputer.pl/Gigabyte-Karta-graficzna-Radeon-RX-9060-XT-GAMING-OC-16G-p160063",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-gv-r9060xtgaming-oc-16gd",
-          "checkedAt": 1798754309,
+          "checkedAt": 1798839704,
           "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
           "price": 4249,
           "url": "https://www.komputronik.pl/product/969342/karta-graficzna-gigabyte-radeon-rx-9060-xt-gaming-16gb-oc.html",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-gv-r9060xtgaming-oc-16gd",
-          "checkedAt": 1798754309,
+          "checkedAt": 1798839704,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
           "price": 4199,
           "url": "https://www.morele.net/karta-graficzna-gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-gv-r9060xtgaming-oc-16gd-15250895/?sprzedawca=m",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-gv-r9060xtgaming-oc-16gd",
-          "checkedAt": 1798754309,
+          "checkedAt": 1798839704,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
           "price": 4009.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-586255)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fkarta-graficzna-gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gv-r9060xtgaming-oc-16gd-i586255)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-gv-r9060xtgaming-oc-16gd",
-          "checkedAt": 1798754309,
+          "checkedAt": 1798839704,
           "group": "sferis"
         },
         {
           "shop": "Media Expert",
           "price": 4249,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/karty-graficzne/karta-graficzna-gigabyte-radeon-rx-9060xt-gaming-oc-16g",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-gv-r9060xtgaming-oc-16gd",
-          "checkedAt": 1798754309,
+          "checkedAt": 1798839704,
           "group": "TERG"
         },
         {
           "shop": "Zadowolenie",
-          "price": 4030,
+          "price": 4059,
           "url": "https://a.zadowolenie.pl/click?a(3501841)p(271896)product(24688-151966)ttid(3)url(https%3A%2F%2Fwww.zadowolenie.pl%2Fgigabyte-karta-graficzna-radeon-rx-9060-xt-gaming-oc-16g-gv-r9060xtgaming-oc-16g)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-gv-r9060xtgaming-oc-16gd",
-          "checkedAt": 1798754309,
+          "checkedAt": 1798839704,
           "group": "zadowolenie"
         },
         {
           "shop": "OleOle",
           "price": 4999,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1345529)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fgigabyte-karta-graf-giga-rx9070-gaming-oc-16g.bhtml%3Ffrom%3Dtd%26p%3D4999.00)",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6-gv-r9070gaming-oc-16gd",
-          "checkedAt": 1798753302,
+          "checkedAt": 1798839706,
           "group": "EURO"
         },
         {
           "shop": "Morele.net",
           "price": 4913.16,
           "url": "https://www.morele.net/karta-graficzna-gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6-gv-r9070gaming-oc-16gd-14731782/?sprzedawca=m",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-radeon-rx-9070-gaming-oc-16gb-gddr6-gv-r9070gaming-oc-16gd",
-          "checkedAt": 1798753302,
+          "checkedAt": 1798839706,
           "group": "morelenet"
-        },
-        {
-          "shop": "Empik",
-          "price": 4524.99,
-          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(289664)product(52029-p1634684622)ttid(3)url(https%3A%2F%2Fwww.empik.com%2Fkarta-graficzna-powercolor-radeon-rx-9070-reaper-16gb-gddr6-powercolor%2Cp1634684622%2Celektronika-p%3FmpShopId%3D0)",
-          "sourceAt": 1798731600,
-          "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/karty-graficzne/powercolor-reaper-radeon-rx-9070-16gb-gddr6-rx9070-16g-a",
-          "checkedAt": 1798754311,
-          "group": "empik"
         },
         {
           "shop": "OleOle",
           "price": 4999,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1345591)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fpowercolor-karta-graf-pwrc-reaper-rx9070-o16g.bhtml%3Ffrom%3Dtd%26p%3D4999.00)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/powercolor-reaper-radeon-rx-9070-16gb-gddr6-rx9070-16g-a",
-          "checkedAt": 1798754311,
+          "checkedAt": 1798839709,
           "group": "EURO"
         },
         {
-          "shop": "FoxKomputer",
-          "price": 4330,
-          "url": "https://foxkomputer.pl/PowerColor-Karta-graf-PowerColor-Reaper-RX9070-16G-A-p160579",
-          "sourceAt": 1798731600,
-          "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/karty-graficzne/powercolor-reaper-radeon-rx-9070-16gb-gddr6-rx9070-16g-a",
-          "checkedAt": 1798754311,
-          "group": "foxkomputer"
-        },
-        {
           "shop": "Morele.net",
-          "price": 4457.68,
+          "price": 4798.38,
           "url": "https://www.morele.net/karta-graficzna-powercolor-reaper-radeon-rx-9070-16gb-gddr6-rx9070-16g-a-14739188/?sprzedawca=m",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/powercolor-reaper-radeon-rx-9070-16gb-gddr6-rx9070-16g-a",
-          "checkedAt": 1798754311,
+          "checkedAt": 1798839709,
           "group": "morelenet"
-        },
-        {
-          "shop": "Sferis",
-          "price": 4373.9,
-          "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-465365)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fkarta-graf-powercolor-reaper-rx9070-16g-a-i465365)",
-          "sourceAt": 1798731600,
-          "via": "CenyPC",
-          "sourceUrl": "https://cenypc.pl/karty-graficzne/powercolor-reaper-radeon-rx-9070-16gb-gddr6-rx9070-16g-a",
-          "checkedAt": 1798754311,
-          "group": "sferis"
         },
         {
           "shop": "Media Expert",
           "price": 4999.99,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/karty-graficzne/karta-graficzna-powercolor-radeon-rx-9070-reaper-16gb",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/powercolor-reaper-radeon-rx-9070-16gb-gddr6-rx9070-16g-a",
-          "checkedAt": 1798754311,
+          "checkedAt": 1798839709,
           "group": "TERG"
         },
         {
           "shop": "FoxKomputer",
           "price": 6116,
           "url": "https://foxkomputer.pl/Sapphire-Karta-graf-SAPPHIRE-NITRO-RX-9070-XT-GAMING-OC-16-p155791",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-nitro-radeon-rx-9070-xt-16gb-gddr6-11348-01-20g",
-          "checkedAt": 1798754312,
+          "checkedAt": 1798839711,
           "group": "foxkomputer"
         },
         {
           "shop": "Morele.net",
           "price": 5613.3,
           "url": "https://www.morele.net/karta-graficzna-sapphire-nitro-radeon-rx-9070-xt-16gb-gddr6-11348-01-20g-14732572/?sprzedawca=m",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-nitro-radeon-rx-9070-xt-16gb-gddr6-11348-01-20g",
-          "checkedAt": 1798754312,
+          "checkedAt": 1798839711,
           "group": "morelenet"
         },
         {
           "shop": "Proline",
           "price": 5799,
           "url": "https://proline.pl/sapphire-radeon-rx-9070-xt-nitro-16gb-pci-e-gddr6-11348-01-20g-p8222128",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-nitro-radeon-rx-9070-xt-16gb-gddr6-11348-01-20g",
-          "checkedAt": 1798754312,
+          "checkedAt": 1798839711,
           "group": "proline"
         },
         {
           "shop": "Sferis",
           "price": 6115.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-466735)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fkarta-graficzna-sapphire-radeon-rx-9070-xt-nitro-gaming-oc-16-gb-gddr6-i466735)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-nitro-radeon-rx-9070-xt-16gb-gddr6-11348-01-20g",
-          "checkedAt": 1798754312,
+          "checkedAt": 1798839711,
           "group": "sferis"
         },
         {
           "shop": "Media Expert",
           "price": 5599.99,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/karty-graficzne/karta-graficzna-sapphire-nitro-radeon-rx-9070-xt-oc-16gb",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/sapphire-nitro-radeon-rx-9070-xt-16gb-gddr6-11348-01-20g",
-          "checkedAt": 1798754312,
+          "checkedAt": 1798839711,
           "group": "TERG"
         }
       ],
@@ -4495,7 +4581,7 @@
         {
           "shop": "CenyPC",
           "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-          "lastAttempt": 1798835228
+          "lastAttempt": 1798839708
         }
       ]
     },
@@ -4640,50 +4726,50 @@
           "shop": "OleOle",
           "price": 4799,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1342815)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fgigabyte-karta-graf-giga-rtx-5070-gaming-oc-12g.bhtml%3Ffrom%3Dtd%26p%3D4799.00)",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5070-gaming-oc-12gb-gddr7-dlss4-gv-n5070gaming-oc-12gd",
-          "checkedAt": 1798753284,
+          "checkedAt": 1798839681,
           "group": "EURO"
         },
         {
           "shop": "Komputronik",
           "price": 4799,
           "url": "https://www.komputronik.pl/product/959027/karta-graficzna-gigabyte-geforce-rtx-5070-gaming-oc-12gb-dlss-4.html",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5070-gaming-oc-12gb-gddr7-dlss4-gv-n5070gaming-oc-12gd",
-          "checkedAt": 1798753284,
+          "checkedAt": 1798839681,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
           "price": 4799,
           "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5070-gaming-oc-12gb-gddr7-dlss4-gv-n5070gaming-oc-12gd-14485482/?sprzedawca=m",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5070-gaming-oc-12gb-gddr7-dlss4-gv-n5070gaming-oc-12gd",
-          "checkedAt": 1798753284,
+          "checkedAt": 1798839681,
           "group": "morelenet"
         },
         {
           "shop": "Proline",
           "price": 4599,
           "url": "https://proline.pl/gigabyte-geforce-rtx-5070-gaming-oc-12gb-gddr7-dlss-4-gv-n5070gaming-oc-12gd-p8124966",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5070-gaming-oc-12gb-gddr7-dlss4-gv-n5070gaming-oc-12gd",
-          "checkedAt": 1798753284,
+          "checkedAt": 1798839681,
           "group": "proline"
         },
         {
           "shop": "Media Expert",
           "price": 4999.99,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/karty-graficzne/karta-graficzna-gigabyte-geforce-rtx-5070-gaming-oc-12gb-dlss-4",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5070-gaming-oc-12gb-gddr7-dlss4-gv-n5070gaming-oc-12gd",
-          "checkedAt": 1798753284,
+          "checkedAt": 1798839681,
           "group": "TERG"
         },
         {
@@ -4900,20 +4986,20 @@
           "shop": "OleOle",
           "price": 1999,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1364289)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fgigabyte-geforce-rtx-5050-windforce-oc-8gb-gddr6-128bit-dlss-4.bhtml%3Ffrom%3Dtd%26p%3D1999.00)",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5050-windforce-oc-8gb-gddr6-dlss4-gv-n5050wf2oc-8gd",
-          "checkedAt": 1798753304,
+          "checkedAt": 1798839712,
           "group": "EURO"
         },
         {
           "shop": "Media Expert",
           "price": 2099.99,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/karty-graficzne/karta-graficzna-gigabyte-geforce-rtx-5050-windforce-oc-8gb-dlss-4",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5050-windforce-oc-8gb-gddr6-dlss4-gv-n5050wf2oc-8gd",
-          "checkedAt": 1798753304,
+          "checkedAt": 1798839712,
           "group": "TERG"
         },
         {
@@ -4930,110 +5016,110 @@
           "shop": "OleOle",
           "price": 2999,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1422690)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fasus-karta-graf-asus-dual-rtx5060-o8g-a.bhtml%3Ffrom%3Dtd%26p%3D2999.00)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/asus-dual-geforce-rtx-5060-oc-advanced-8gb-gddr7-dlss4-dual-rtx5060-o8g-a",
-          "checkedAt": 1798754316,
+          "checkedAt": 1798839714,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
           "price": 2901,
           "url": "https://foxkomputer.pl/ASUS-Karta-graf-ASUS-DUAL-RTX-5060-8GB-OC-Advanced-p159941",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/asus-dual-geforce-rtx-5060-oc-advanced-8gb-gddr7-dlss4-dual-rtx5060-o8g-a",
-          "checkedAt": 1798754316,
+          "checkedAt": 1798839714,
           "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
           "price": 3149,
           "url": "https://www.komputronik.pl/product/1018155/asus-geforce-rtx-5060-dual-oc-advanced-8gb-dlss-4.html",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/asus-dual-geforce-rtx-5060-oc-advanced-8gb-gddr7-dlss4-dual-rtx5060-o8g-a",
-          "checkedAt": 1798754316,
+          "checkedAt": 1798839714,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
           "price": 2820.03,
           "url": "https://www.morele.net/karta-graficzna-asus-dual-geforce-rtx-5060-oc-advanced-8gb-gddr7-dlss4-dual-rtx5060-o8g-a-600163028/?sprzedawca=m",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/asus-dual-geforce-rtx-5060-oc-advanced-8gb-gddr7-dlss4-dual-rtx5060-o8g-a",
-          "checkedAt": 1798754316,
+          "checkedAt": 1798839714,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
           "price": 2819.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-749336)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fkarta-graf-asus-dual-rtx-5060-8gb-oc-advanced-i749336)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/asus-dual-geforce-rtx-5060-oc-advanced-8gb-gddr7-dlss4-dual-rtx5060-o8g-a",
-          "checkedAt": 1798754316,
+          "checkedAt": 1798839714,
           "group": "sferis"
         },
         {
           "shop": "Media Expert",
           "price": 2849,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/karty-graficzne/karta-graficzna-asus-geforce-rtx-5060-dual-oc-edition-advanced-8gb-dlss-4-5",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/asus-dual-geforce-rtx-5060-oc-advanced-8gb-gddr7-dlss4-dual-rtx5060-o8g-a",
-          "checkedAt": 1798754316,
+          "checkedAt": 1798839714,
           "group": "TERG"
         },
         {
           "shop": "OleOle",
           "price": 3049,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1370334)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fgigabyte-karta-graf-giga-rtx5060ti-wind-max-oc-8.bhtml%3Ffrom%3Dtd%26p%3D3049.00)",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5060-ti-windforce-max-oc-8gb-gddr7-dlss4-gv-n506twf2max-oc-8gd",
-          "checkedAt": 1798753305,
+          "checkedAt": 1798839716,
           "group": "EURO"
         },
         {
           "shop": "Morele.net",
-          "price": 3079.75,
+          "price": 3095.33,
           "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-ti-windforce-max-oc-8gb-gddr7-dlss4-gv-n506twf2max-oc-8gd-15482412/?sprzedawca=m",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5060-ti-windforce-max-oc-8gb-gddr7-dlss4-gv-n506twf2max-oc-8gd",
-          "checkedAt": 1798753305,
+          "checkedAt": 1798839716,
           "group": "morelenet"
         },
         {
           "shop": "Media Expert",
           "price": 2799,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/karty-graficzne/karta-graficzna-gigabyte-geforce-rtx-5060-ti-windforce-max-oc-8gb-dlss-4",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5060-ti-windforce-max-oc-8gb-gddr7-dlss4-gv-n506twf2max-oc-8gd",
-          "checkedAt": 1798753305,
+          "checkedAt": 1798839716,
           "group": "TERG"
         },
         {
           "shop": "OleOle",
           "price": 4099,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1351337)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fmsi-geforce-rtx-5060-ti-ventus-2x-oc-plus-16gb-gddr7-128bit-dlss-4.bhtml%3Ffrom%3Dtd%26p%3D4099.00)",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/msi-geforce-rtx-5060-ti-ventus-2x-oc-plus-16gb-gddr7-dlss4-geforce-rtx-5060-ti-16g-ventus-2x-oc-plus",
-          "checkedAt": 1798753307,
+          "checkedAt": 1798839717,
           "group": "EURO"
         },
         {
           "shop": "Komputronik",
           "price": 4099,
           "url": "https://www.komputronik.pl/product/964536/karta-graficzna-msi-geforce-rtx-5060-ti-16g-ventus-2x-oc-plus-dlss-4.html",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/msi-geforce-rtx-5060-ti-ventus-2x-oc-plus-16gb-gddr7-dlss4-geforce-rtx-5060-ti-16g-ventus-2x-oc-plus",
-          "checkedAt": 1798753307,
+          "checkedAt": 1798839717,
           "group": "komputronik"
         },
         {
@@ -5100,90 +5186,90 @@
           "shop": "OleOle",
           "price": 5299,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1342612)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fmsi-karta-graf-msi-rtx5070-12g-ventus-2x-oc.bhtml%3Ffrom%3Dtd%26p%3D5299.00)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/msi-geforce-rtx-5070-ventus-2x-oc-12gb-gddr7-dlss4-geforce-rtx-5070-12g-ventus-2x-oc",
-          "checkedAt": 1798754320,
+          "checkedAt": 1798839719,
           "group": "EURO"
         },
         {
           "shop": "FoxKomputer",
-          "price": 5093,
+          "price": 5160,
           "url": "https://foxkomputer.pl/MSI-Karta-VGA-MSI-GeForce-RTX-5070-12G-VENTUS-2X-OC-12GB-GDDR7-192bit-HDMI-3xDP-PCIe5-0-p161758",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/msi-geforce-rtx-5070-ventus-2x-oc-12gb-gddr7-dlss4-geforce-rtx-5070-12g-ventus-2x-oc",
-          "checkedAt": 1798754320,
+          "checkedAt": 1798839719,
           "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
           "price": 4499,
           "url": "https://www.komputronik.pl/product/957781/karta-graficzna-msi-geforce-rtx-5070-ventus-2x-oc-12gb-dlss-4.html",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/msi-geforce-rtx-5070-ventus-2x-oc-12gb-gddr7-dlss4-geforce-rtx-5070-12g-ventus-2x-oc",
-          "checkedAt": 1798754320,
+          "checkedAt": 1798839719,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
           "price": 4699,
           "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5070-ventus-2x-oc-12gb-gddr7-dlss4-14734500/?sprzedawca=m",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/msi-geforce-rtx-5070-ventus-2x-oc-12gb-gddr7-dlss4-geforce-rtx-5070-12g-ventus-2x-oc",
-          "checkedAt": 1798754320,
+          "checkedAt": 1798839719,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
           "price": 5089.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-565787)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fkarta-graf-msi-rtx-5070-12g-ventus-2x-oc-i565787)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/msi-geforce-rtx-5070-ventus-2x-oc-12gb-gddr7-dlss4-geforce-rtx-5070-12g-ventus-2x-oc",
-          "checkedAt": 1798754320,
+          "checkedAt": 1798839719,
           "group": "sferis"
         },
         {
           "shop": "Media Expert",
           "price": 4599,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/karty-graficzne/karta-graficzna-msi-geforce-rtx-5070-ventus-2x-oc-12gb-dlss-4",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/msi-geforce-rtx-5070-ventus-2x-oc-12gb-gddr7-dlss4-geforce-rtx-5070-12g-ventus-2x-oc",
-          "checkedAt": 1798754320,
+          "checkedAt": 1798839719,
           "group": "TERG"
         },
         {
           "shop": "OleOle",
           "price": 7199,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1340884)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fasus-karta-graf-asus-prime-rtx5070ti-o-16g.bhtml%3Ffrom%3Dtd%26p%3D7199.00)",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-90yv0mf0-m0na00",
-          "checkedAt": 1798753309,
+          "checkedAt": 1798839720,
           "group": "EURO"
         },
         {
           "shop": "Media Expert",
           "price": 6990,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/karty-graficzne/karta-graficzna-asus-prime-geforce-rtx-5070-ti-oc-16gb-dlss4",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-90yv0mf0-m0na00",
-          "checkedAt": 1798753309,
+          "checkedAt": 1798839720,
           "group": "TERG"
         },
         {
           "shop": "OleOle",
           "price": 6890,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1342762)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fkarty-graficzne%2Fgigabyte-karta-graf-giga-rtx5070ti-eagl-oc-sff-16.bhtml%3Ffrom%3Dtd%26p%3D6890.00)",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/karty-graficzne/gigabyte-geforce-rtx-5070-ti-eagle-oc-sff-16gb-gddr7-dlss4-gv-n507teagle-oc-16gd",
-          "checkedAt": 1798753310,
+          "checkedAt": 1798839722,
           "group": "EURO"
         },
         {
@@ -5660,40 +5746,40 @@
           "shop": "Komputronik",
           "price": 479,
           "url": "https://www.komputronik.pl/product/751479/amd-ryzen-5-5500.html",
-          "sourceAt": 1798731660,
+          "sourceAt": 1798817940,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-5-5500-box-100-100000457box",
-          "checkedAt": 1798754323,
+          "checkedAt": 1798839724,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
           "price": 442.68,
           "url": "https://www.morele.net/procesor-amd-ryzen-5-5500-3-6-ghz-16-mb-box-100-100000457box-10120240/?sprzedawca=m",
-          "sourceAt": 1798731660,
+          "sourceAt": 1798817940,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-5-5500-box-100-100000457box",
-          "checkedAt": 1798754323,
+          "checkedAt": 1798839724,
           "group": "morelenet"
         },
         {
           "shop": "Media Expert",
           "price": 419,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/procesory/procesor-amd-ryzen-5-5500",
-          "sourceAt": 1798731660,
+          "sourceAt": 1798817940,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-5-5500-box-100-100000457box",
-          "checkedAt": 1798754323,
+          "checkedAt": 1798839724,
           "group": "TERG"
         },
         {
           "shop": "Neonet",
           "price": 499,
           "url": "https://www.neonet.pl/p/735696-procesor-amd-ryzen-5-5500.html",
-          "sourceAt": 1798731660,
+          "sourceAt": 1798817940,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-5-5500-box-100-100000457box",
-          "checkedAt": 1798754323,
+          "checkedAt": 1798839724,
           "group": "XKOM"
         },
         {
@@ -6070,20 +6156,20 @@
           "shop": "OleOle",
           "price": 1059,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1273238)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fprocesory%2Famd-procesor-amd-ryzen-7-8c-16t-7700x.bhtml%3Ffrom%3Dtd%26p%3D1059.00)",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7700x-45-ghz-32-mb-box-100-100000591wof",
-          "checkedAt": 1798753312,
+          "checkedAt": 1798839725,
           "group": "EURO"
         },
         {
           "shop": "Morele.net",
-          "price": 1290.45,
+          "price": 1275.99,
           "url": "https://www.morele.net/procesor-amd-ryzen-7-7700x-4-5-ghz-32-mb-box-100-100000591wof-11788490/?sprzedawca=m",
-          "sourceAt": 1798731540,
+          "sourceAt": 1798817820,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/amd-ryzen-7-7700x-45-ghz-32-mb-box-100-100000591wof",
-          "checkedAt": 1798753312,
+          "checkedAt": 1798839725,
           "group": "morelenet"
         },
         {
@@ -6504,7 +6590,7 @@
         "Media Expert",
         "Empik"
       ],
-      "sourceAt": 1798731660,
+      "sourceAt": 1798731840,
       "selected": [
         {
           "shop": "Alsen",
@@ -7362,70 +7448,70 @@
           "shop": "FoxKomputer",
           "price": 2182,
           "url": "https://foxkomputer.pl/Intel-Procesor-Intel-i9-14900K-6-0-GHz-LGA-1700-p152841",
-          "sourceAt": 1798731660,
+          "sourceAt": 1798817940,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-core-i9-14900k-32-ghz-36-mb-box-bx8071514900k",
-          "checkedAt": 1798754352,
+          "checkedAt": 1798839727,
           "group": "foxkomputer"
         },
         {
           "shop": "Komputronik",
           "price": 2499,
           "url": "https://www.komputronik.pl/product/863339/procesor-intel-core-i9-14900k.html",
-          "sourceAt": 1798731660,
+          "sourceAt": 1798817940,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-core-i9-14900k-32-ghz-36-mb-box-bx8071514900k",
-          "checkedAt": 1798754352,
+          "checkedAt": 1798839727,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
           "price": 2058,
           "url": "https://www.morele.net/procesor-intel-core-i9-14900k-3-2-ghz-36-mb-box-bx8071514900k-13123067/?sprzedawca=m",
-          "sourceAt": 1798731660,
+          "sourceAt": 1798817940,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-core-i9-14900k-32-ghz-36-mb-box-bx8071514900k",
-          "checkedAt": 1798754352,
+          "checkedAt": 1798839727,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
           "price": 2159,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-351706)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fprocesor-intel-core-i9-14900k-box-i351706)",
-          "sourceAt": 1798731660,
+          "sourceAt": 1798817940,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-core-i9-14900k-32-ghz-36-mb-box-bx8071514900k",
-          "checkedAt": 1798754352,
+          "checkedAt": 1798839727,
           "group": "sferis"
         },
         {
           "shop": "TechLord",
           "price": 2399,
           "url": "https://techlord.pl/intel-core-i9-14900k-box-lga1700-p-13479.html",
-          "sourceAt": 1798731660,
+          "sourceAt": 1798817940,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-core-i9-14900k-32-ghz-36-mb-box-bx8071514900k",
-          "checkedAt": 1798754352,
+          "checkedAt": 1798839727,
           "group": "techlord"
         },
         {
           "shop": "Media Expert",
           "price": 1999,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/procesory/procesor-intel-core-i9-14900k",
-          "sourceAt": 1798731660,
+          "sourceAt": 1798817940,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-core-i9-14900k-32-ghz-36-mb-box-bx8071514900k",
-          "checkedAt": 1798754352,
+          "checkedAt": 1798839727,
           "group": "TERG"
         },
         {
           "shop": "Neonet",
           "price": 2499,
           "url": "https://www.neonet.pl/p/1179896-procesor-intel-core-i9-14900k.html",
-          "sourceAt": 1798731660,
+          "sourceAt": 1798817940,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/procesory/intel-core-i9-14900k-32-ghz-36-mb-box-bx8071514900k",
-          "checkedAt": 1798754352,
+          "checkedAt": 1798839727,
           "group": "XKOM"
         },
         {
@@ -9188,7 +9274,7 @@
     },
     "market_boards": {
       "valid": true,
-      "price": 103.52723237076778,
+      "price": 103.5431662586364,
       "groups": [
         "AB",
         "EURO",
@@ -9221,7 +9307,7 @@
         "Vobis",
         "Empik"
       ],
-      "sourceAt": 1798731600,
+      "sourceAt": 1798731840,
       "selected": [
         {
           "shop": "Alsen",
@@ -9729,40 +9815,40 @@
           "shop": "OleOle",
           "price": 489,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(200365)product(17354-1298658)ttid(3)url(https%3A%2F%2Fwww.oleole.pl%2Fplyty-glowne%2Fasrock-b760m-pro-rs-ddr5.bhtml%3Ffrom%3Dtd%26p%3D489.00)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-b760m-pro-rs",
-          "checkedAt": 1798754386,
+          "checkedAt": 1798839728,
           "group": "EURO"
         },
         {
           "shop": "Morele.net",
           "price": 481.36,
           "url": "https://www.morele.net/plyta-glowna-asrock-b760m-pro-rs-12865858/?sprzedawca=m",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-b760m-pro-rs",
-          "checkedAt": 1798754386,
+          "checkedAt": 1798839728,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
           "price": 567.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-584591)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fplyta-glowna-asrock-b760m-pro-rs-i584591)",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-b760m-pro-rs",
-          "checkedAt": 1798754386,
+          "checkedAt": 1798839728,
           "group": "sferis"
         },
         {
           "shop": "Media Expert",
           "price": 489,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/plyty-glowne/plyta-glowna-asrock-b760m-pro-rs",
-          "sourceAt": 1798731600,
+          "sourceAt": 1798817880,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asrock-b760m-pro-rs",
-          "checkedAt": 1798754386,
+          "checkedAt": 1798839728,
           "group": "TERG"
         },
         {
@@ -9859,60 +9945,60 @@
           "shop": "Empik",
           "price": 739.99,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(289664)product(52029-p1704679736)ttid(3)url(https%3A%2F%2Fwww.empik.com%2Fplyta-glowna-asus-amd-tuf-gaming-b650e-e-wifi-atx-ddr5-inny-producent%2Cp1704679736%2Celektronika-p%3FmpShopId%3D0)",
-          "sourceAt": 1798731840,
+          "sourceAt": 1798818120,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-tuf-gaming-b650e-e-wifi",
-          "checkedAt": 1798753314,
+          "checkedAt": 1798839730,
           "group": "empik"
         },
         {
           "shop": "Komputronik",
-          "price": 719,
+          "price": 729,
           "url": "https://www.komputronik.pl/product/983385/plyta-glowna-asus-tuf-gaming-b650e-e-wifi.html",
-          "sourceAt": 1798731840,
+          "sourceAt": 1798818120,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-tuf-gaming-b650e-e-wifi",
-          "checkedAt": 1798753314,
+          "checkedAt": 1798839730,
           "group": "komputronik"
         },
         {
           "shop": "Morele.net",
           "price": 739,
           "url": "https://www.morele.net/plyta-glowna-asus-tuf-gaming-b650e-e-wifi-14860333/?sprzedawca=m",
-          "sourceAt": 1798731840,
+          "sourceAt": 1798818120,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-tuf-gaming-b650e-e-wifi",
-          "checkedAt": 1798753314,
+          "checkedAt": 1798839730,
           "group": "morelenet"
         },
         {
           "shop": "Sferis",
           "price": 715.9,
           "url": "https://pdt.tradedoubler.com/click?a(3501841)p(253464)product(44153-646000)ttid(3)url(https%3A%2F%2Fwww.sferis.pl%2Fplyta-glowna-asus-tuf-gaming-b650e-e-wifi-i646000)",
-          "sourceAt": 1798731840,
+          "sourceAt": 1798818120,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-tuf-gaming-b650e-e-wifi",
-          "checkedAt": 1798753314,
+          "checkedAt": 1798839730,
           "group": "sferis"
         },
         {
           "shop": "Media Expert",
           "price": 699,
           "url": "https://www.mediaexpert.pl/komputery-i-tablety/podzespoly-komputerowe/plyty-glowne/plyta-glowna-asus-tuf-gaming-b650e-e-wifi",
-          "sourceAt": 1798731840,
+          "sourceAt": 1798818120,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-tuf-gaming-b650e-e-wifi",
-          "checkedAt": 1798753314,
+          "checkedAt": 1798839730,
           "group": "TERG"
         },
         {
           "shop": "al.to",
-          "price": 724.4,
+          "price": 725,
           "url": "https://www.al.to/p/1363000-plyta-glowna-socket-am5-asus-tuf-gaming-b650e-e-wifi.html",
-          "sourceAt": 1798731840,
+          "sourceAt": 1798818120,
           "via": "CenyPC",
           "sourceUrl": "https://cenypc.pl/plyty-glowne/asus-tuf-gaming-b650e-e-wifi",
-          "checkedAt": 1798753314,
+          "checkedAt": 1798839730,
           "group": "XKOM"
         },
         {
