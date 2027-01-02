@@ -1,74 +1,37 @@
 {
-  "generated": 1798864006,
+  "generated": 1798864891,
   "lastSuccess": "02.01.2027, 05:26",
   "run": {
-    "at": 1798864006,
-    "attempted": 11,
-    "success": 7,
-    "status": "partial"
+    "at": 1798864891,
+    "attempted": 5,
+    "success": 0,
+    "status": "error"
   },
   "checks": [
     {
-      "model": "pc_cpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_cpu",
-      "shop": "x-kom",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "x-kom",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_gpu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_ram",
-      "shop": "x-kom",
-      "error": "HTTP 403"
-    },
-    {
-      "model": "pc_board",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
-    },
-    {
-      "model": "pc_board",
-      "shop": "x-kom",
-      "error": "HTTP 403"
+      "model": "m_gpuamd_1",
+      "shop": "FoxKomputer",
+      "error": "Produkt niedostępny"
     },
     {
       "model": "pc_ssd",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "shop": "Proline",
+      "error": "Produkt niedostępny"
     },
     {
-      "model": "pc_psu",
-      "shop": "CTI Store",
-      "status": 200,
-      "offers": 1
+      "model": "pc_cooler",
+      "shop": "FoxKomputer",
+      "error": "Produkt niedostępny"
     },
     {
-      "model": "pc_psu",
-      "shop": "Morele.net",
-      "status": 200,
-      "offers": 1
+      "model": "m_ram4_8",
+      "shop": "CenyPC",
+      "error": "Brak daty obserwacji cen"
+    },
+    {
+      "model": "m_gpuamd_12",
+      "shop": "CenyPC",
+      "error": "Za małe pokrycie: mniej niż 1 grup sklepów"
     }
   ],
   "models": {
@@ -290,7 +253,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798860389
+          "lastAttempt": 1798864881
         },
         {
           "shop": "Media Expert",
@@ -609,7 +572,7 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798860403
+          "lastAttempt": 1798864884
         },
         {
           "shop": "Media Expert",
@@ -634,7 +597,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798860405
+          "lastAttempt": 1798864886
         }
       ]
     },
@@ -1251,7 +1214,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798860389
+          "lastAttempt": 1798864881
         },
         {
           "shop": "Media Expert",
@@ -1286,7 +1249,7 @@
         {
           "shop": "Proline",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798860403
+          "lastAttempt": 1798864884
         },
         {
           "shop": "Media Expert",
@@ -1301,7 +1264,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798860405
+          "lastAttempt": 1798864886
         },
         {
           "shop": "Media Expert",
@@ -2456,7 +2419,7 @@
         {
           "shop": "CenyPC",
           "error": "Brak daty obserwacji cen",
-          "lastAttempt": 1798860413
+          "lastAttempt": 1798864888
         }
       ]
     },
@@ -4496,7 +4459,7 @@
         {
           "shop": "FoxKomputer",
           "error": "Produkt niedostępny",
-          "lastAttempt": 1798860389
+          "lastAttempt": 1798864881
         },
         {
           "shop": "Media Expert",
@@ -4511,7 +4474,7 @@
         {
           "shop": "CenyPC",
           "error": "Za małe pokrycie: mniej niż 1 grup sklepów",
-          "lastAttempt": 1798860415
+          "lastAttempt": 1798864890
         }
       ]
     },
